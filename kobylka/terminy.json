@@ -1,12 +1,8 @@
 {
-"pobrano": "2026-11-22T21:00Z",
+"pobrano": "2026-11-29T21:00Z",
 "zrodlo": "Oficjalne kalendarze Google wywozu odpadów Urzędu Miasta Kobyłka",
 "rejony": {
 "Rejon I": [
-{
-"data": "2026-11-25",
-"frakcja": "Zmieszane (niesegregowane)"
-},
 {
 "data": "2026-12-01",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
@@ -30,10 +26,6 @@
 ],
 "Rejon II": [
 {
-"data": "2026-11-25",
-"frakcja": "Zmieszane (niesegregowane)"
-},
-{
 "data": "2026-12-03",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
 },
@@ -55,10 +47,6 @@
 }
 ],
 "Rejon III": [
-{
-"data": "2026-11-24",
-"frakcja": "Bioodpady"
-},
 {
 "data": "2026-12-02",
 "frakcja": "Zmieszane (niesegregowane)"
@@ -86,10 +74,6 @@
 ],
 "Rejon IV": [
 {
-"data": "2026-11-24",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-12-02",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -116,10 +100,6 @@
 ],
 "Rejon V": [
 {
-"data": "2026-11-25",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-12-07",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -142,10 +122,6 @@
 ],
 "Rejon VI": [
 {
-"data": "2026-11-25",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-12-07",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -167,10 +143,6 @@
 }
 ],
 "Rejon VII": [
-{
-"data": "2026-11-26",
-"frakcja": "Bioodpady"
-},
 {
 "data": "2026-11-30",
 "frakcja": "Zmieszane (niesegregowane)"
@@ -198,10 +170,6 @@
 ],
 "Rejon VIII": [
 {
-"data": "2026-11-26",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-11-30",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -227,10 +195,6 @@
 }
 ],
 "Rejon IX": [
-{
-"data": "2026-11-27",
-"frakcja": "Bioodpady"
-},
 {
 "data": "2026-12-03",
 "frakcja": "Zmieszane (niesegregowane)"
@@ -258,14 +222,6 @@
 ],
 "Rejon X": [
 {
-"data": "2026-11-24",
-"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
-},
-{
-"data": "2026-11-27",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-12-03",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -292,18 +248,6 @@
 ],
 "Rejon XI": [
 {
-"data": "2026-11-25",
-"frakcja": "Bioodpady"
-},
-{
-"data": "2026-11-26",
-"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
-},
-{
-"data": "2026-11-26",
-"frakcja": "Zmieszane (niesegregowane)"
-},
-{
 "data": "2026-12-09",
 "frakcja": "Bioodpady"
 },
@@ -325,14 +269,6 @@
 }
 ],
 "Rejon XII": [
-{
-"data": "2026-11-25",
-"frakcja": "Bioodpady"
-},
-{
-"data": "2026-11-26",
-"frakcja": "Zmieszane (niesegregowane)"
-},
 {
 "data": "2026-11-30",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
