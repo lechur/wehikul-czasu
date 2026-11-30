@@ -1,0 +1,574 @@
+{
+ "stan_na": "2026-11-30",
+ "zrodlo": "https://kobylka.esesja.pl",
+ "na_zywo": "https://esesja.tv/transmisja_na_zywo/193/rada-miasta-kobylka.htm",
+ "sesja": {
+  "data": "2026-11-30",
+  "godzina": "15:00",
+  "url": "https://kobylka.esesja.pl/posiedzenie/d4878037-6b8d-4/XXXII-Sesja-Rady-Miasta-Kobylka.html",
+  "tytul": "XXXII Sesja Rady Miasta Kobyłka",
+  "kiedy": "Poniedziałek, 30 listopada 2026 godz. 15:00",
+  "status": "ZAPLANOWANE",
+  "punktow": 27,
+  "agenda": [
+   {
+    "n": 1,
+    "t": "Otwarcie XXXII sesji Rady Miasta.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 2,
+    "t": "Przyjęcie wniosków do porządku obrad oraz zatwierdzenie porządku obrad.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 3,
+    "t": "Zatwierdzenie protokołu z XXXI Sesji Rady Miasta Kobyłka.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 4,
+    "t": "Sprawozdanie Burmistrza Miasta Kobyłka z działalności między sesjami.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 5,
+    "t": "Sprawozdanie Przewodniczącej Rady Miasta Kobyłka z działalności między sesjami.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 6,
+    "t": "Wnioski Radnych z posiedzeń Komisji Stałych.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 7,
+    "t": "Pytania od mieszkańców.",
+    "tag": "Mieszkańcy",
+    "dok": 1
+   },
+   {
+    "n": 8,
+    "t": "Postulaty, Wnioski i Oświadczenia Radnych.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 9,
+    "t": "Realizacja zadań oświatowych za rok 2025/2026 – pisemnie.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 10,
+    "t": "Działalność Spółdzielni Socjalnej Podkowa.",
+    "tag": "",
+    "dok": 1
+   },
+   {
+    "n": 11,
+    "t": "Omówienie założeń do projektu budżetu na 2027 r. Wnioski do budżetu.",
+    "tag": "Budżet i finanse",
+    "dok": 0
+   },
+   {
+    "n": 12,
+    "t": "Zmiana uchwały: Wieloletniej Prognozy Finansowej Miasta Kobyłka na lata 2026-2045.",
+    "tag": "Budżet i finanse",
+    "dok": 1
+   },
+   {
+    "n": 13,
+    "t": "Uchwała: zmiany budżetu Miasta Kobyłka na 2026 rok.",
+    "tag": "Budżet i finanse",
+    "dok": 1
+   },
+   {
+    "n": 14,
+    "t": "Uchwała: nabycia nieruchomości położonej w Kobyłce przy ul. Granicznej i ul. Belgijskiej.",
+    "tag": "Plan i nieruchomości",
+    "dok": 1
+   },
+   {
+    "n": 15,
+    "t": "Uchwała: wyrażenia zgody na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego dla obszaru \"rejon ul. Nadarzyn w Kobyłce\".",
+    "tag": "Plan i nieruchomości",
+    "dok": 1
+   },
+   {
+    "n": 16,
+    "t": "Uchwała: wyznaczenia przedstawiciela Rady do udziału w negocjacjach poprzedzających zawarcie umowy urbanistycznej",
+    "tag": "Plan i nieruchomości",
+    "dok": 1
+   },
+   {
+    "n": 17,
+    "t": "Uchwała: nadania nazwy ulicy ...... w Kobyłce.",
+    "tag": "Drogi i ulice",
+    "dok": 1
+   },
+   {
+    "n": 18,
+    "t": "Uchwała: udzielenia pomocy finansowej Powiatowi Wołomińskiemu na realizację zadania pn. „Rozbudowa drogi powiatowej nr 4308W w ul. Bolesława Chrobrego, Kazimierza Wielkiego, gm. Kobyłka”",
+    "tag": "Drogi i ulice",
+    "dok": 1
+   },
+   {
+    "n": 19,
+    "t": "Uchwała: określenia wysokości stawek podatku od nieruchomości na rok 2027",
+    "tag": "Podatki i opłaty",
+    "dok": 1
+   },
+   {
+    "n": 20,
+    "t": "Uchwała: określenia wysokości stawek podatku od środków transportowych na rok 2027.",
+    "tag": "Podatki i opłaty",
+    "dok": 1
+   },
+   {
+    "n": 21,
+    "t": "Uchwała: przyjęcia Programu współpracy na 2027 rok z organizacjami pozarządowymi oraz z podmiotami, o których mowa w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.",
+    "tag": "Żłobek, szkoły, pomoc społeczna",
+    "dok": 1
+   },
+   {
+    "n": 22,
+    "t": "Uchwała: przyjęcia Strategii Rozwiązywania Problemów Społecznych Miasta Kobyłka na lata 2027-2032.",
+    "tag": "Żłobek, szkoły, pomoc społeczna",
+    "dok": 1
+   },
+   {
+    "n": 23,
+    "t": "Uchwała: opłaty targowej na rok 2027 na terenie Miasta Kobyłka.",
+    "tag": "Podatki i opłaty",
+    "dok": 1
+   },
+   {
+    "n": 24,
+    "t": "Zmiana uchwały: utworzenia Publicznego Żłobka „Wesoły Konik”.",
+    "tag": "Żłobek, szkoły, pomoc społeczna",
+    "dok": 1
+   },
+   {
+    "n": 25,
+    "t": "Uchwała: przekazania petycji w części według właściwości oraz przedłużenia terminu jej rozpatrzenia w pozostałym zakresie",
+    "tag": "Mieszkańcy",
+    "dok": 1
+   },
+   {
+    "n": 26,
+    "t": "Zmiana uchwały: przyjęcia Programu opieki nad zwierzętami bezdomnymi oraz zapobiegania bezdomności zwierząt na terenie Miasta Kobyłka w 2026 roku",
+    "tag": "Zwierzęta",
+    "dok": 1
+   },
+   {
+    "n": 27,
+    "t": "Zamknięcie XXXII sesji Rady Miasta Kobyłka.",
+    "tag": "",
+    "dok": 0
+   }
+  ]
+ },
+ "nagrania": [
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/91049/XXXI-Sesja-Rady-Miasta-Kobylka-w-dniu-poniedzialek-26-pazdziernika-2026.html",
+   "tytul": "XXXI sesja · poniedziałek, 26 października 2026",
+   "data": "29 października 2026",
+   "czas": "05:55:35",
+   "odslon": 518
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/89510/XXX-Sesja-Rady-Miasta-Kobylka-w-dniu-28-wrzesnia-2026.html",
+   "tytul": "XXX sesja · 28 września 2026",
+   "data": "29 września 2026",
+   "czas": "06:01:33",
+   "odslon": 484
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/88744/XXIX-Sesja-Rady-Miasta-Kobylka-w-dniu-04-wrzesnia-2026.html",
+   "tytul": "XXIX sesja · 04 września 2026",
+   "data": "7 września 2026",
+   "czas": "01:52:03",
+   "odslon": 567
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/88056/XXVIII-Sesja-Rady-Miasta-Kobylka-w-dniu-24-sierpnia-2026-r.html",
+   "tytul": "XXVIII sesja · 24 sierpnia 2026 r.",
+   "data": "25 sierpnia 2026",
+   "czas": "02:22:18",
+   "odslon": 718
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/86726/XXVII-Sesja-Rady-Miasta-Kobylka-w-dniu-czwartek-25-czerwca-2026.html",
+   "tytul": "XXVII sesja · czwartek, 25 czerwca 2026",
+   "data": "3 lipca 2026",
+   "czas": "07:51:55",
+   "odslon": 776
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/84903/XXVI-Sesja-Rady-Miasta-Kobylka-w-dniu-piatek-25-maja-2026-r.html",
+   "tytul": "XXVI sesja · piątek, 25 maja 2026 r.",
+   "data": "29 maja 2026",
+   "czas": "03:05:30",
+   "odslon": 1101
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/83542/XXV-Sesja-Rady-Miasta-Kobylka-w-dniu-27-kwietnia-2026-r.html",
+   "tytul": "XXV sesja · 27 kwietnia 2026 r.",
+   "data": "30 kwietnia 2026",
+   "czas": "04:24:57",
+   "odslon": 1058
+  },
+  {
+   "url": "https://kobylka.esesja.pl/transmisja/82828/Komisja-Wspolna-z-dnia-7-kwietnia-2026.html",
+   "tytul": "Komisja Wspólna z dnia 7 kwietnia 2026",
+   "data": "17 kwietnia 2026",
+   "czas": "04:48:57",
+   "odslon": 1007
+  }
+ ],
+ "radni": {
+  "lukasz-blonski": {
+   "url": "https://kobylka.esesja.pl/radny/118470/Lukasz-Blonski.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    680,
+    704
+   ],
+   "za": 634,
+   "przeciw": 15,
+   "wstrzymal": 31,
+   "wypowiedzi": 11,
+   "wypowiedzi_min": 13
+  },
+  "katarzyna-chmiel": {
+   "url": "https://kobylka.esesja.pl/radny/118471/Katarzyna-Chmiel.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    661,
+    704
+   ],
+   "za": 653,
+   "przeciw": 5,
+   "wstrzymal": 3,
+   "wypowiedzi": 8,
+   "wypowiedzi_min": 3
+  },
+  "magdalena-dybka": {
+   "url": "https://kobylka.esesja.pl/radny/118472/Magdalena-Dybka.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    679,
+    704
+   ],
+   "za": 667,
+   "przeciw": 7,
+   "wstrzymal": 5,
+   "wypowiedzi": 18,
+   "wypowiedzi_min": 29
+  },
+  "barbara-filipczak": {
+   "url": "https://kobylka.esesja.pl/radny/118473/Barbara-Filipczak.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    688,
+    704
+   ],
+   "za": 644,
+   "przeciw": 15,
+   "wstrzymal": 29,
+   "wypowiedzi": 30,
+   "wypowiedzi_min": 39
+  },
+  "monika-janczara": {
+   "url": "https://kobylka.esesja.pl/radny/118474/Monika-Janczara.html",
+   "obecnosc": [
+    24,
+    32
+   ],
+   "glosowania": [
+    410,
+    704
+   ],
+   "za": 399,
+   "przeciw": 4,
+   "wstrzymal": 7,
+   "wypowiedzi": 2,
+   "wypowiedzi_min": 1
+  },
+  "sylwia-jazwinska": {
+   "url": "https://kobylka.esesja.pl/radny/118475/Sylwia-Jazwinska.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    656,
+    704
+   ],
+   "za": 611,
+   "przeciw": 7,
+   "wstrzymal": 38,
+   "wypowiedzi": 24,
+   "wypowiedzi_min": 7
+  },
+  "agnieszka-kibart": {
+   "url": "https://kobylka.esesja.pl/radny/118476/Agnieszka-Kibart.html",
+   "obecnosc": [
+    28,
+    32
+   ],
+   "glosowania": [
+    582,
+    704
+   ],
+   "za": 569,
+   "przeciw": 7,
+   "wstrzymal": 6,
+   "wypowiedzi": 5,
+   "wypowiedzi_min": 5
+  },
+  "aleksandra-korzeniewska": {
+   "url": "https://kobylka.esesja.pl/radny/118477/Aleksandra-Korzeniewska.html",
+   "obecnosc": [
+    29,
+    32
+   ],
+   "glosowania": [
+    645,
+    704
+   ],
+   "za": 613,
+   "przeciw": 6,
+   "wstrzymal": 26,
+   "wypowiedzi": 0,
+   "wypowiedzi_min": 0
+  },
+  "pawel-kostrzewa": {
+   "url": "https://kobylka.esesja.pl/radny/118478/Pawel-Kostrzewa.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    666,
+    704
+   ],
+   "za": 559,
+   "przeciw": 17,
+   "wstrzymal": 90,
+   "wypowiedzi": 65,
+   "wypowiedzi_min": 59
+  },
+  "jacek-lis": {
+   "url": "https://kobylka.esesja.pl/radny/118479/Jacek-Lis.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    678,
+    704
+   ],
+   "za": 666,
+   "przeciw": 7,
+   "wstrzymal": 5,
+   "wypowiedzi": 10,
+   "wypowiedzi_min": 21
+  },
+  "rafal-mianowicz": {
+   "url": "https://kobylka.esesja.pl/radny/118480/Rafal-Mianowicz.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    683,
+    704
+   ],
+   "za": 628,
+   "przeciw": 27,
+   "wstrzymal": 28,
+   "wypowiedzi": 32,
+   "wypowiedzi_min": 25
+  },
+  "andrzej-michalik": {
+   "url": "https://kobylka.esesja.pl/radny/118481/Andrzej-Michalik.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    646,
+    704
+   ],
+   "za": 616,
+   "przeciw": 17,
+   "wstrzymal": 13,
+   "wypowiedzi": 20,
+   "wypowiedzi_min": 31
+  },
+  "artur-grzegorz-rola": {
+   "url": "https://kobylka.esesja.pl/radny/118483/Artur-Rola.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    661,
+    704
+   ],
+   "za": 638,
+   "przeciw": 10,
+   "wstrzymal": 13,
+   "wypowiedzi": 53,
+   "wypowiedzi_min": 67
+  },
+  "lukasz-rostek": {
+   "url": "https://kobylka.esesja.pl/radny/171414/Lukasz-Rostek.html",
+   "obecnosc": [
+    27,
+    28
+   ],
+   "glosowania": [
+    588,
+    619
+   ],
+   "za": 555,
+   "przeciw": 5,
+   "wstrzymal": 28,
+   "wypowiedzi": 3,
+   "wypowiedzi_min": 2
+  },
+  "michal-tabor": {
+   "url": "https://kobylka.esesja.pl/radny/118484/Michal-Tabor.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    688,
+    704
+   ],
+   "za": 661,
+   "przeciw": 13,
+   "wstrzymal": 14,
+   "wypowiedzi": 23,
+   "wypowiedzi_min": 27
+  },
+  "zbigniew-turek": {
+   "url": "https://kobylka.esesja.pl/radny/118485/Zbigniew-Turek.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    700,
+    704
+   ],
+   "za": 668,
+   "przeciw": 8,
+   "wstrzymal": 24,
+   "wypowiedzi": 21,
+   "wypowiedzi_min": 9
+  },
+  "mateusz-walicki": {
+   "url": "https://kobylka.esesja.pl/radny/118486/Mateusz-Walicki.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    689,
+    704
+   ],
+   "za": 604,
+   "przeciw": 25,
+   "wstrzymal": 60,
+   "wypowiedzi": 39,
+   "wypowiedzi_min": 18
+  },
+  "edyta-zbiec": {
+   "url": "https://kobylka.esesja.pl/radny/118487/Edyta-Zbiec.html",
+   "obecnosc": [
+    32,
+    32
+   ],
+   "glosowania": [
+    602,
+    704
+   ],
+   "za": 552,
+   "przeciw": 25,
+   "wstrzymal": 25,
+   "wypowiedzi": 36,
+   "wypowiedzi_min": 34
+  },
+  "andrzej-zbyszynski": {
+   "url": "https://kobylka.esesja.pl/radny/118488/Andrzej-Zbyszynski.html",
+   "obecnosc": [
+    31,
+    32
+   ],
+   "glosowania": [
+    679,
+    704
+   ],
+   "za": 662,
+   "przeciw": 10,
+   "wstrzymal": 7,
+   "wypowiedzi": 8,
+   "wypowiedzi_min": 18
+  },
+  "marcin-zdunek": {
+   "url": "https://kobylka.esesja.pl/radny/118489/Marcin-Zdunek.html",
+   "obecnosc": [
+    30,
+    32
+   ],
+   "glosowania": [
+    659,
+    704
+   ],
+   "za": 596,
+   "przeciw": 31,
+   "wstrzymal": 32,
+   "wypowiedzi": 68,
+   "wypowiedzi_min": 84
+  },
+  "klaudia-zebrowska": {
+   "url": "https://kobylka.esesja.pl/radny/118490/Klaudia-Zebrowska.html",
+   "obecnosc": [
+    30,
+    32
+   ],
+   "glosowania": [
+    553,
+    704
+   ],
+   "za": 519,
+   "przeciw": 6,
+   "wstrzymal": 28,
+   "wypowiedzi": 2,
+   "wypowiedzi_min": 2
+  }
+ }
+}

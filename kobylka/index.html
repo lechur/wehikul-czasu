@@ -161,7 +161,7 @@ header.app .logo{background:linear-gradient(145deg,#1C4170,#14315A);position:rel
 .term{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.term:last-child{border-bottom:0}
 .term .dd{width:52px;text-align:center;flex:none;border-radius:12px;background:var(--soft);padding:6px 0}.term .dd b{display:block;font-size:20px;line-height:1}.term .dd span{font-size:11px;text-transform:uppercase;color:var(--mut)}
 .term .soon{color:var(--acc);font-weight:700;font-size:13px}
-.radny{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.radny:last-child{border-bottom:0}
+.radny{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.radny:last-child{border-bottom:0}
 .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:700;flex:none;background:var(--soft);color:var(--ink)}
 .flow{display:grid;gap:6px;margin-top:12px}.flow-l{font-size:13px;color:var(--mut);margin-top:6px}
 .lbar{display:flex;height:34px;border-radius:10px;overflow:hidden;background:var(--soft)}
@@ -189,6 +189,8 @@ html.big body{zoom:1.15}
 .tag{display:inline-block;font-size:12.5px;font-weight:600;background:var(--soft);border-radius:999px;padding:3px 10px;margin:6px 4px 0 0}
 .stat{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}.stat span{font-size:12.5px;font-weight:600;background:var(--soft);border-radius:999px;padding:3px 9px;white-space:nowrap}.stat span b{font-size:13.5px}
 .stat span.z{color:var(--mut);font-weight:500}
+.radny .rb{display:flex;flex-direction:column;gap:6px;align-items:stretch}.radny .es{flex:0 0 100%;padding-left:56px;margin-top:-6px}.radny .es:empty{display:none}.radny>.grow{flex:1 1 140px;min-width:0}.esd{margin-top:6px}.esd summary{font-size:13px}.esd a{display:inline-block;margin-top:4px;font-size:13px}
+.live{background:var(--soft);border-radius:12px;padding:10px 12px;margin-bottom:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
 #r-sort{grid-template-columns:1fr 1fr;margin:8px 0}
 [hidden]{display:none!important}.dzk{display:flex;align-items:center;gap:10px;margin:18px 0 10px}.dzk:first-child{margin-top:2px}.dzk i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font-style:normal;font-weight:700;font-size:14px;display:grid;place-items:center}.dzf{display:block;border:1.5px dashed var(--line);border-radius:12px;padding:14px;text-align:center;font-weight:600;color:var(--acc);cursor:pointer;margin:0}.dzf.ma{border-style:solid;border-color:var(--acc)}
 .card,.pismo,.mut,.arow b,p{overflow-wrap:anywhere}
@@ -519,6 +521,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
   </div>
   <h3>Sesje Rady</h3>
   <div class="card" id="r-sesje"></div>
+  <div id="r-esesja"></div>
   <h3>Dyżury i budżet obywatelski</h3>
   <div class="card" id="r-bo"></div>
   <div class="flex-wrap"><button class="btn sm" data-go="bo">Budżet obywatelski: mapa i kreator</button><button class="btn sm line" data-go="budzet">Budżet miasta</button></div>
@@ -687,10 +690,34 @@ function adresMenu(){const u=store('ulica'),x=u&&rejonUlicy(u);const e=$('#m-adr
 function okregZNumeru(){const dz=okregDzielony(),nr=parseInt(store('nr')||'',10);if(!dz||!nr)return null;const np=nr%2===1;for(const [ok,op] of dz){const re=/(nieparzyste|parzyste)\s+(?:od\s+)?(\d+)[A-Za-z]?\s*(?:-|–|do)\s*(\d+|końca)/g;let m;while((m=re.exec(op))){if((m[1]==='nieparzyste')!==np)continue;const a=+m[2],b=m[3]==='końca'?1e9:+m[3];if(nr>=a&&nr<=b)return ok;}}return null;}
 function okregUlicy(){const u=store('ulica');const O=DANE&&DANE.rada&&DANE.rada.okregi;if(!u||!Array.isArray(O))return null;const n=nrm(u);const f=O.find(o=>(o.ulice||[]).some(x=>nrm(x)===n));return f?f.nr:okregZNumeru();}
 function okregDzielony(){const u=store('ulica'),D=DANE&&DANE.rada&&DANE.rada.dzielone;if(!u||!D)return null;const k=Object.keys(D).find(x=>nrm(x)===nrm(u));return k?D[k]:null;}
-let OKR=null,OKR_U=null,AKT=null,RSORT='okr';
+let OKR=null,OKR_U=null,AKT=null,ESES=null,RSORT='okr';
 function aktOf(r){const a=AKT&&AKT.radni&&AKT.radni[r.id];if(!a)return null;const i=a.interpelacje,z=a.zapytania;return{i,z,l:(i||0)+(z||0),o:a.ostatnia};}
 const pl=(n,a,b,c)=>n===1?a:(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?b:c;
-function aktHtml(r){const a=aktOf(r);if(!a)return'';const p=[];if(a.i)p.push(`<span><b>${a.i}</b> ${pl(a.i,'interpelacja','interpelacje','interpelacji')}</span>`);if(a.z)p.push(`<span><b>${a.z}</b> ${pl(a.z,'zapytanie','zapytania','zapytań')}</span>`);if(!p.length)p.push('<span class="z">brak imiennych interpelacji i zapytań</span>');if(a.o)p.push(`<span class="z">ostatnie: ${new Date(a.o+'T12:00').toLocaleDateString('pl-PL',{month:'short',year:'numeric'})}</span>`);return `<div class="stat">${p.join('')}</div>`;}
+function aktHtml0(r){const a=aktOf(r);if(!a)return'';const p=[];if(a.i)p.push(`<span><b>${a.i}</b> ${pl(a.i,'interpelacja','interpelacje','interpelacji')}</span>`);if(a.z)p.push(`<span><b>${a.z}</b> ${pl(a.z,'zapytanie','zapytania','zapytań')}</span>`);if(!p.length)p.push('<span class="z">brak imiennych interpelacji i zapytań</span>');if(a.o)p.push(`<span class="z">ostatnie: ${new Date(a.o+'T12:00').toLocaleDateString('pl-PL',{month:'short',year:'numeric'})}</span>`);return `<div class="stat">${p.join('')}</div>`;}
+function esHtml(r){const e=ESES&&ESES.radni&&ESES.radni[r.id];if(!e||!e.obecnosc||!e.glosowania)return'';
+ const u=/^https:\/\/kobylka\.esesja\.pl\//.test(e.url||'')?e.url:'';
+ return `<div class="stat"><span>obecność <b>${e.obecnosc[0]}/${e.obecnosc[1]}</b></span><span>głosowania <b>${e.glosowania[0]}/${e.glosowania[1]}</b></span></div><details class="esd"><summary class="mut">Głosy i wypowiedzi</summary><div class="stat"><span>za <b>${e.za}</b></span><span>przeciw <b>${e.przeciw}</b></span><span>wstrzymane <b>${e.wstrzymal}</b></span><span>wypowiedzi <b>${e.wypowiedzi}</b>${e.wypowiedzi_min?` (ok. ${e.wypowiedzi_min} min)`:''}</span></div>${u?`<a class="mut" href="${u}" target="_blank" rel="noopener">Profil radnego w eSesji</a>`:''}</details>`;}
+function aktHtml(r){return aktHtml0(r)+esHtml(r);}
+const esOk=u=>/^https:\/\/(kobylka\.esesja\.pl|esesja\.tv)\//.test(u||'')?u:'';
+const esCzas=c=>{const m=String(c||'').match(/^(\d+):(\d+):/);return m?`${+m[1]} h ${m[2]} min`:'';};
+function renderEsesja(){const el=$('#r-esesja');if(!el)return;const E=ESES;if(!E||(!E.sesja&&!(E.nagrania||[]).length)){el.innerHTML='';return;}
+ const S=E.sesja,live=esOk(E.na_zywo);let h='';
+ if(S&&Array.isArray(S.agenda)&&S.agenda.length){const t=today(),dzis=S.data===t,przysz=S.data>t;
+  const eti=dzis?'Dziś':przysz?'Najbliższa sesja':'Ostatnia sesja';
+  const grp={};S.agenda.forEach(a=>{if(a.tag){(grp[a.tag]=grp[a.tag]||[]).push(a);}});
+  const chips=Object.keys(grp).map(k=>`<span class="tag">${esc(k)} · ${grp[k].length}</span>`).join(' ');
+  const other=S.agenda.filter(a=>!a.tag);
+  h+=`<h3>${eti}: porządek obrad</h3><div class="card">${dzis&&live?`<div class="live">Dziś o ${esc(S.godzina||'')} sesja Rady Miasta. <a class="btn sm gold" href="${live}" target="_blank" rel="noopener">Oglądaj na żywo</a></div>`:''}
+  <b>${esc(S.tytul)}</b><div class="mut">${esc(S.kiedy)} · ${S.punktow} ${pl(S.punktow,'punkt','punkty','punktów')} porządku</div>
+  ${chips?`<div style="margin-top:6px">${chips}</div>`:''}
+  <details style="margin-top:10px"><summary><b>Cały porządek obrad</b></summary>
+  ${Object.keys(grp).map(k=>`<h4 style="margin:12px 0 2px">${esc(k)}</h4>${grp[k].map(a=>`<div class="step"><span>${a.n}. ${esc(a.t)}</span></div>`).join('')}`).join('')}
+  ${other.length?`<h4 style="margin:12px 0 2px">Pozostałe punkty</h4>${other.map(a=>`<div class="step"><span>${a.n}. ${esc(a.t)}</span></div>`).join('')}`:''}</details>
+  <div class="flex-wrap" style="margin-top:10px">${esOk(S.url)?`<a class="btn sm" href="${esOk(S.url)}" target="_blank" rel="noopener">Dokumenty i głosowania</a>`:''}${live&&!dzis?`<a class="btn sm line" href="${live}" target="_blank" rel="noopener">Transmisja na żywo</a>`:''}</div>
+  <p class="mut" style="margin:8px 0 0">Porządek publikuje Biuro Rady w eSesji i może się zmienić na sesji. Projekty uchwał i inne dokumenty są przy punktach na stronie sesji. Etykiety tematów dodała aplikacja.</p></div>`;}
+ const N=(E.nagrania||[]).filter(n=>esOk(n.url)).slice(0,5);
+ if(N.length){h+=`<h3>Ostatnie nagrania</h3><div class="card">${N.map(n=>`<div class="step"><a href="${esOk(n.url)}" target="_blank" rel="noopener"><b>${esc(n.tytul)}</b></a><span class="mut">${esc(n.data)}${esCzas(n.czas)?' · '+esCzas(n.czas):''}${n.odslon?' · '+n.odslon+' odsłon':''}</span></div>`).join('')}<p class="mut" style="margin:8px 0 0">Nagrania mają polskie napisy i pojawiają się kilka dni po sesji. <a href="${esOk('https://kobylka.esesja.pl/transmisje_z_obrad')}" target="_blank" rel="noopener">Wszystkie nagrania</a>. Źródło: portal Rady Miasta w eSesji, stan na ${esc(new Date(E.stan_na+'T12:00').toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'}))}. To nie jest serwis Rady ani Urzędu.</p></div>`;}
+ el.innerHTML=h;}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){store('rp',b.dataset.rp);go('radny');}});
 function renderRadny(){const R=(DANE&&DANE.radni)||RADNI||[];const r=R.find(x=>x.id===store('rp'))||R.find(x=>x.profil);const el=$('#rp');if(!r||!r.profil){el.innerHTML='<div class="card mut">Ten radny nie ma jeszcze swojej strony.</div>';return;}
  const p=r.profil,a=aktOf(r),ini=r.imie.split(' ').filter(Boolean).map(w=>w[0]).slice(0,2).join('');
@@ -704,7 +731,7 @@ function renderRadny(){const R=(DANE&&DANE.radni)||RADNI||[];const r=R.find(x=>x
 function renderRada(){const R=(DANE&&DANE.radni&&DANE.radni.length?DANE.radni:(window.RADNI||[]));const nums=[...new Set(R.map(r=>r.okreg))].sort((a,b)=>a-b);
  const auto=okregUlicy();const cu=store('ulica')||'';if(OKR_U!==cu){OKR=null;OKR_U=cu;}if(OKR===null)OKR=auto||(okregDzielony()?null:store('okreg'))||null;
  const ini=n=>n.split(' ').filter(Boolean).map(w=>w[0]).slice(0,2).join('');
- const RB=(DANE&&DANE.rada)||{};const card=r=>`<div class="radny"><div class="av">${ini(r.imie)}</div><div class="grow"><b>${r.imie}</b><div class="mut">${r.funkcja&&r.funkcja!=='BRAK'?r.funkcja:'okręg nr '+r.okreg}</div>${aktHtml(r)}</div>${r.profil?`<button class="btn sm" data-rp="${r.id}">Strona</button> `:''}${r.email?`<a class="btn sm line" href="mailto:${r.email}">Napisz</a>`:r.kontakt?`<a class="btn sm line" href="${r.kontakt}" target="_blank" rel="noopener">Kontakt</a>`:RB.biuro_email?`<a class="btn sm line" href="mailto:${RB.biuro_email}?subject=${encodeURIComponent('Prośba o kontakt z radnym: '+r.imie)}">Napisz</a>`:''}</div>`;
+ const RB=(DANE&&DANE.rada)||{};const card=r=>`<div class="radny"><div class="av">${ini(r.imie)}</div><div class="grow"><b>${r.imie}</b><div class="mut">${r.funkcja&&r.funkcja!=='BRAK'?r.funkcja:'okręg nr '+r.okreg}</div>${aktHtml0(r)}</div><div class="rb">${r.profil?`<button class="btn sm" data-rp="${r.id}">Strona</button>`:''}${r.email?`<a class="btn sm line" href="mailto:${r.email}">Napisz</a>`:r.kontakt?`<a class="btn sm line" href="${r.kontakt}" target="_blank" rel="noopener">Kontakt</a>`:RB.biuro_email?`<a class="btn sm line" href="mailto:${RB.biuro_email}?subject=${encodeURIComponent('Prośba o kontakt z radnym: '+r.imie)}">Napisz</a>`:''}</div><div class="es">${esHtml(r)}</div></div>`;
  const pick=`<div class="okr">${nums.map(n=>`<button data-ok="${n}" class="${n===OKR?'on':''}">Okręg ${n}</button>`).join('')}</div>`;
  const twoi=OKR?R.filter(r=>r.okreg===OKR):[];
  const dz=okregDzielony(),src=DANE&&DANE.rada&&DANE.rada.okregi_zrodlo;
@@ -716,7 +743,9 @@ function renderRada(){const R=(DANE&&DANE.radni&&DANE.radni.length?DANE.radni:(w
  if(hasA&&RSORT==='akt'){$('#r-lista').innerHTML='<div class="card">'+R.slice().sort((x,y)=>((aktOf(y)||{l:-1}).l-(aktOf(x)||{l:-1}).l)||x.imie.localeCompare(y.imie,'pl')).map(card).join('')+'</div>';}else $('#r-lista').innerHTML=nums.map(n=>`<div class="card"><b>Okręg nr ${n}</b>${R.filter(r=>r.okreg===n).map(card).join('')}</div>`).join('');
  const se=(DANE&&DANE.rada)||{};
  const bo=se.budzet_obywatelski;$('#r-bo').innerHTML=bo?`<b>Budżet obywatelski</b><p style="margin:6px 0">${bo.opis}</p><a class="btn sm" href="${bo.url}" target="_blank" rel="noopener">budzet.kobylka.pl</a>`:'';
- $('#r-sesje').innerHTML=`<div>Sesje są jawne: możesz przyjść do sali konferencyjnej Urzędu albo obejrzeć transmisję.</div>${se.przewodniczaca?`<div class="mut">Przewodnicząca Rady: ${se.przewodniczaca}</div>`:''}${Array.isArray(se.sesje_daty)&&se.sesje_daty.some(d=>d>=today())?`<div style="margin-top:6px">Najbliższa sesja: <b>${fmtD(se.sesje_daty.find(d=>d>=today()))}</b></div>`:''}<div class="flex-wrap" style="margin-top:10px">${se.transmisje?`<a class="btn sm" href="${se.transmisje}" target="_blank" rel="noopener">Transmisje i nagrania</a>`:''}${se.biuro_tel?`<a class="btn sm line" href="tel:${se.biuro_tel.replace(/\s/g,'')}">Biuro Rady</a>`:''}${se.biuro_email?`<a class="btn sm line" href="mailto:${se.biuro_email}">E-mail do Biura Rady</a>`:''}</div>${se.dyzury?`<p class="mut">${se.dyzury}</p>`:''}`;}
+ $('#r-sesje').innerHTML=`<div>Sesje są jawne: możesz przyjść do sali konferencyjnej Urzędu albo obejrzeć transmisję.</div>${se.przewodniczaca?`<div class="mut">Przewodnicząca Rady: ${se.przewodniczaca}</div>`:''}${Array.isArray(se.sesje_daty)&&se.sesje_daty.some(d=>d>=today())?`<div style="margin-top:6px">Najbliższa sesja: <b>${fmtD(se.sesje_daty.find(d=>d>=today()))}</b></div>`:''}<div class="flex-wrap" style="margin-top:10px">${se.transmisje?`<a class="btn sm" href="${se.transmisje}" target="_blank" rel="noopener">Transmisje i nagrania</a>`:''}${se.biuro_tel?`<a class="btn sm line" href="tel:${se.biuro_tel.replace(/\s/g,'')}">Biuro Rady</a>`:''}${se.biuro_email?`<a class="btn sm line" href="mailto:${se.biuro_email}">E-mail do Biura Rady</a>`:''}</div>${se.dyzury?`<p class="mut">${se.dyzury}</p>`:''}`;
+ if(ESES&&ESES.radni)$('#r-akt-info').insertAdjacentHTML('beforeend',`<p class="mut">Obecność na posiedzeniach, udział w głosowaniach imiennych i wypowiedzi pochodzą z portalu Rady w <a href="https://kobylka.esesja.pl/radni" target="_blank" rel="noopener">eSesji</a>, kadencja 2024–2029, stan na ${new Date(ESES.stan_na+'T12:00').toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'})}. To same liczby, bez ocen i rankingu. Podstawę (mianownik) podaje eSesja i może być inna, gdy radny objął mandat później.</p>`);
+ renderEsesja();}
 /* ===== lokalnie ===== */
 const zl=v=>Math.round(v).toLocaleString('pl-PL');
 function lok(){const kw=+$('#lk-kw').value,n=+$('#lk-n').value,doch=+$('#lk-doch').value;
@@ -1103,6 +1132,7 @@ async function init(){
  FIRMY=await fetch('firmy.json').then(r=>r.ok?r.json():[]).catch(()=>[]);
  const RD=await fetch('radni.json').then(r=>r.ok?r.json():null).catch(()=>null);if(RD&&d)d.radni=RD;
  AKT=await fetch('radni_aktywnosc.json').then(r=>r.ok?r.json():null).catch(()=>null);
+ ESES=await fetch('esesja.json').then(r=>r.ok?r.json():null).catch(()=>null);
  SKY=s;MAPA=m;MAPA._r=m.roads.map(cl=>cl.map(dec));MAPA._w=m.water.map(dec);MAPA._f=m.forest.map(dec);DANE=d;
  if(d&&d.urzad)Object.assign(URZAD,d.urzad);
  RADNI=(d&&d.radni&&d.radni.length)?d.radni:[{id:'edyta-zbiec',imie:'Edyta Zbieć'}];

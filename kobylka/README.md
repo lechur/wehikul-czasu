@@ -24,5 +24,11 @@ Radni: adres e-mail do przyjmowania spraw dopisuje się w `radni.json`.
 - `bo.json`: budżet obywatelski (budzet.kobylka.pl): zasady, edycje, projekty ze współrzędnymi i statusem.
 - W cotygodniowej aktualizacji sprawdzaj: nowy projekt budżetu (do 15 XI), zmiany planu, ogłoszenie nowej edycji BO, statusy realizacji projektów BO, zmiany rozkładów.
 
+## Dane z eSesji (kobylka.esesja.pl)
+- `esesja.json`: porządek obrad najbliższej lub ostatniej sesji (z etykietami tematów), 8 ostatnich nagrań, link do transmisji na żywo oraz dla każdego radnego: obecność, udział w głosowaniach imiennych, głosy za/przeciw/wstrzymane i wypowiedzi (same liczby, bez rankingu). Widać je w zakładce Rada.
+- Cotygodniowa aktualizacja (WebFetch tej domeny jest odrzucany, działa tylko przeglądarka): 1) otwórz https://kobylka.esesja.pl/ w przeglądarce, 2) uruchom `scripts/esesja_pobierz.js` (zwraca JSON), zapisz wynik jako `scripts/esesja_surowe_RRRR-MM-DD.json`, 3) `python3 scripts/esesja_scal.py scripts/esesja_surowe_RRRR-MM-DD.json esesja.json`, 4) podnieś wersję w `sw.js`.
+- Pobieramy tylko ścieżki dozwolone w robots.txt eSesji (strony, nie `/pobierz/`, `/posiedzenie/*/materialy/`, `/api/`). Dokumentów PDF (np. pytań mieszkańców z odpowiedziami UM) nie scrapujemy: potrzebna zgoda miasta lub eSesji.
+- Rejestr uchwał na portalu jest pusty (0 uchwał), uchwały są w BIP. Wykonanie budżetu za 2025 jest na `kobylka.esesja.pl/budzet-miasta` (dochody 217,05 mln zł, wydatki 225,52 mln zł).
+
 ## Adres publiczny: https://chiawiem.pl/stacja-kobylka/
 Od 15.11.2026 aplikacja jest udostępniana pod adresem chiawiem.pl/stacja-kobylka/ (kopia plików w repo `lechur/chiawiem`, folder `stacja-kobylka/`; wdrożenie na Hostinger następuje po pushu do `main`). Ten folder pozostaje źródłem. Po KAŻDEJ zmianie (także cotygodniowej aktualizacji danych) skopiuj pliki do `chiawiem/stacja-kobylka/` (bez `scripts/` i `README.md`, zachowaj tamtejszy `.htaccess`) i wypchnij oba repozytoria. Stary adres lechur.github.io/wehikul-czasu/kobylka/ działa dalej (zainstalowane ikony), ale w postach i kodzie QR podajemy nowy.
