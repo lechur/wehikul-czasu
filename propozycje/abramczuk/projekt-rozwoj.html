@@ -1,204 +1,698 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Projekt Rozwój – szkolenia i dofinansowania – projekt poglądowy</title>
-
+<title>Projekt Rozwój – kursy online dla księgowych i dofinansowania</title>
+<meta name="description" content="Projekt poglądowy nowej strony: kursy online dla księgowych z podatków, VAT, CIT oraz kadr i płac, pomoc w dofinansowaniu KFS i BUR.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F6F5F1}
-a{color:#13294B}a:hover{color:#B5541A}
-</style>
+:root{
+  --ink:#0f2a30;--teal:#1b5b5f;--paper:#f5f7f3;--white:#fff;--mist:#e3ece6;--line:#cfd9d2;
+  --gold:#ecb53f;--gold-d:#d99f22;--muted:#4a5d60;--err:#a3271c;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 var(--sans);padding-bottom:68px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.18;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(1.8rem,6.6vw,3.25rem)}
+h2{font-size:clamp(1.5rem,4.6vw,2.2rem)}
+h3{font-size:1.2rem}
+p{margin:0}
+a{color:var(--teal);text-underline-offset:.18em}
+a:hover{color:var(--ink)}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--gold);border-radius:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.num{font-variant-numeric:tabular-nums}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;z-index:50;background:var(--white);padding:10px 14px}
 
+.notice{background:var(--mist);font-size:.78rem;line-height:1.4;color:var(--muted);padding:6px 0;text-align:center}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 20px;border-radius:6px;border:2px solid var(--ink);font:600 1rem/1.2 var(--sans);text-decoration:none;cursor:pointer;text-align:center}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-d);color:var(--ink)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--mist)}
+.on-dark .btn-line{color:var(--white);border-color:#9fb9b6}
+.on-dark .btn-line:hover{background:#1c4148;color:var(--white)}
+
+/* header */
+.top{background:var(--white);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+.brand img{height:40px;width:auto;display:block}
+.wordmark{font:600 1.3rem/1 var(--serif);letter-spacing:-.01em}
+.top nav{display:none}
+.tel{font-weight:600;white-space:nowrap;text-decoration:none;color:var(--ink);padding:10px 0;font-variant-numeric:tabular-nums}
+.tel:hover{text-decoration:underline}
+
+/* hero */
+.hero{background:var(--ink);color:var(--white);padding:28px 0 26px}
+.hero h1{max-width:19ch}
+.hero .lead{margin-top:12px;color:#d5e2df;max-width:54ch;font-size:1.03rem}
+.cta{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.proof{margin:24px 0 0;border-top:1px solid #3a5a5f}
+.proof div{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid #3a5a5f}
+.proof dt{font:600 1.5rem/1 var(--serif);min-width:4.4ch;color:var(--gold);font-variant-numeric:tabular-nums}
+.proof dd{margin:0;font-size:.92rem;color:#d5e2df}
+.soon{display:none}
+
+section{padding:44px 0}
+.sec-lead{margin-top:10px;color:var(--muted);max-width:62ch}
+
+/* catalogue */
+.chips{display:flex;gap:8px;margin:20px -18px 0;padding:4px 18px 8px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:8px 16px;border-radius:22px;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);font:500 .95rem/1 var(--sans);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.group{margin-top:28px}
+.group>h3{padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.course{background:var(--white);border:1px solid var(--line);border-top:0;display:grid}
+.when{background:var(--mist);padding:12px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-bottom:3px double #9fb3a8}
+.when .d{font:600 1.55rem/1 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.when .y{font-weight:600;font-variant-numeric:tabular-nums}
+.when .w{font-size:.88rem;color:var(--muted);flex-basis:100%;font-variant-numeric:tabular-nums}
+.cbody{padding:16px}
+.cbody h4{font-size:1.18rem}
+.who{margin-top:8px;font-size:.96rem}
+.facts{margin-top:10px;font-size:.9rem;color:var(--muted)}
+.facts li{padding-left:14px;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:2px;background:var(--teal)}
+details{margin-top:12px;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;color:var(--teal)}
+details ul{padding:0 0 6px 18px;list-style:disc;font-size:.93rem}
+details li{margin-bottom:4px}
+.buy{padding:0 16px 18px;display:grid;gap:10px}
+.price{font:600 1.35rem/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.price small{font:400 .85rem var(--sans);color:var(--muted)}
+.notify{font-size:.9rem;padding:6px 0;display:inline-block}
+.fineprint{margin-top:16px;font-size:.85rem;color:var(--muted)}
+.empty{padding:18px 0;color:var(--muted)}
+[hidden]{display:none!important}
+
+/* signup */
+.signup{background:var(--ink);color:var(--white)}
+.signup h2{max-width:22ch}
+.signup .sec-lead{color:#d5e2df}
+.guide{margin-top:18px;padding:14px 16px;border-left:4px solid var(--gold);background:#16373e;font-size:.96rem}
+.guide strong{display:block;font:600 1.08rem/1.3 var(--serif)}
+.guide small{display:block;margin-top:6px;color:#b9cdc9;font-size:.8rem}
+.form{margin-top:22px;background:var(--white);color:var(--ink);padding:20px 16px;border-radius:8px}
+.row{display:grid;gap:14px}
+label.f{display:block;font-weight:600;font-size:.94rem}
+label.f span{font-weight:400;color:var(--muted)}
+input[type=email],input[type=text]{width:100%;margin-top:6px;min-height:48px;padding:10px 12px;border:1.5px solid #7d9189;border-radius:6px;font:400 1rem var(--sans);color:var(--ink);background:var(--white)}
+input[aria-invalid=true]{border-color:var(--err)}
+fieldset{border:0;margin:16px 0 0;padding:0}
+legend{font-weight:600;font-size:.94rem;padding:0;margin-bottom:6px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:.94rem;cursor:pointer}
+.ck input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--teal)}
+.consent{margin-top:10px;font-size:.86rem;line-height:1.45}
+.err{color:var(--err);font-size:.86rem;font-weight:500;margin-top:4px}
+.form .btn{width:100%;margin-top:14px}
+.after{margin-top:10px;font-size:.84rem;color:var(--muted)}
+.ok{border:2px solid var(--teal);background:var(--mist);color:var(--ink);padding:16px;border-radius:6px}
+.ok strong{display:block;font:600 1.12rem var(--serif);margin-bottom:4px}
+
+/* funding */
+.fund{display:grid;gap:14px;margin-top:22px}
+.fund article{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--teal);padding:18px 16px}
+.fund .pct{font:600 1.05rem var(--sans);color:var(--teal);margin-top:2px}
+.fund p{margin-top:8px;font-size:.96rem}
+.steps{margin-top:26px;counter-reset:s;display:grid;gap:0}
+.steps li{counter-increment:s;position:relative;padding:14px 0 14px 50px;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--white);font:600 1rem/34px var(--serif);text-align:center}
+.steps strong{display:block}
+.steps span{color:var(--muted);font-size:.94rem}
+.actions{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+
+.closed{background:var(--mist)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags li{background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:4px;font-weight:500}
+
+.people{display:grid;gap:0;margin-top:20px}
+.people li{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.av{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--gold);font:600 1.15rem/56px var(--serif);text-align:center}
+.people strong{display:block;font:600 1.1rem var(--serif)}
+.people div span{font-size:.94rem;color:var(--muted)}
+
+.rating{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:14px}
+.score b{font:600 clamp(3.4rem,15vw,5.5rem)/1 var(--serif);font-variant-numeric:tabular-nums;color:var(--teal)}
+.score span{max-width:24ch;color:var(--muted)}
+.themes{margin-top:18px}
+.rating h3{margin-top:22px}
+.themes li{padding:11px 0 11px 22px;border-top:1px solid var(--line);position:relative}
+.themes li::before{content:"";position:absolute;left:0;top:1.25em;width:10px;height:2px;background:var(--gold-d)}
+.rating .lnk{display:inline-block;margin-top:14px;font-weight:600;padding:8px 0}
+
+.quality{padding:26px 0}
+.quality ul{display:grid;gap:8px;font-size:.93rem;color:var(--muted)}
+.quality strong{color:var(--ink)}
+
+.contact{background:var(--ink);color:var(--white);padding:44px 0 30px}
+.contact a{color:var(--white)}
+.contact .form a{color:var(--teal)}
+.cgrid{display:grid;gap:26px;margin-top:20px}
+.cgrid address{font-style:normal;line-height:1.7}
+.cgrid .big{font:600 1.5rem var(--serif);text-decoration:none;display:inline-block;padding:4px 0;font-variant-numeric:tabular-nums}
+.mini h3{color:var(--white)}
+.mini p{color:#d5e2df;font-size:.93rem;margin-top:6px}
+.mini .form{margin-top:12px;padding:16px}
+.foot{margin-top:30px;padding-top:16px;border-top:1px solid #3a5a5f;font-size:.86rem;color:#b9cdc9;display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot a{padding:6px 0}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(15,42,48,.12)}
+.bar .btn{min-height:48px;padding:8px}
+
+@media(min-width:620px){
+  .cta,.actions{flex-direction:row;flex-wrap:wrap}
+  .fund{grid-template-columns:1fr 1fr}
+  .people{grid-template-columns:1fr 1fr;column-gap:32px}
+  .row{grid-template-columns:1fr 1fr}
+  .checks{grid-template-columns:repeat(4,auto);justify-content:start;column-gap:22px}
+  .form .btn{width:auto}
+  .form{padding:26px}
+}
+@media(min-width:900px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .wrap{padding:0 28px}
+  .top{position:sticky;top:0;z-index:20}
+  .top .wrap{min-height:72px}
+  .top nav{display:block}
+  .top nav ul{display:flex;gap:24px}
+  .top nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:8px 0}
+  .top nav a:hover{text-decoration:underline}
+  .tel{border:2px solid var(--ink);border-radius:6px;padding:9px 14px}
+  [id]{scroll-margin-top:86px}
+  .hero{padding:60px 0 52px}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+  .soon{display:block;background:#16373e;border-top:4px solid var(--gold);padding:20px 22px}
+  .soon h2{font:600 1.05rem var(--sans);letter-spacing:0}
+  .soon li{border-top:1px solid #3a5a5f;margin-top:14px;padding-top:14px}
+  .soon a{color:var(--white);text-decoration:none;display:block}
+  .soon a:hover span{text-decoration:underline}
+  .soon b{font:600 1.5rem/1 var(--serif);color:var(--gold);font-variant-numeric:tabular-nums;display:block;margin-bottom:6px}
+  .soon span{font-size:.95rem;line-height:1.4;display:block}
+  .soon p{margin-top:14px;font-size:.85rem;color:#b9cdc9}
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:0;margin-top:36px}
+  .proof div{display:block;border-bottom:0;border-top:1px solid #3a5a5f;padding:14px 0 0}
+  .proof dt{font-size:2rem;margin-bottom:6px}
+  section{padding:72px 0}
+  .chips{margin:24px 0 0;padding:4px 0;flex-wrap:wrap}
+  .course{grid-template-columns:190px 1fr 220px}
+  .when{display:block;border-bottom:0;border-right:3px double #9fb3a8;padding:22px 18px}
+  .when .d{display:block;font-size:1.6rem}
+  .when .y{display:block;margin-top:4px}
+  .when .w{display:block;margin-top:10px}
+  .cbody{padding:22px 24px}
+  .cbody h4{font-size:1.3rem}
+  .buy{padding:22px 22px 22px 0;align-content:start}
+  .signup .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+  .signup .form{margin-top:0}
+  .steps{grid-template-columns:repeat(4,1fr);gap:24px}
+  .steps li{padding:50px 0 0;border-top:1px solid var(--line)}
+  .steps li::before{top:8px}
+  .steps{margin-top:44px}
+  .people{grid-template-columns:repeat(4,1fr)}
+  .people li{flex-direction:column;align-items:flex-start;border-top:2px solid var(--ink);padding-top:18px}
+  .rating .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .themes{margin-top:0}
+  .rating h3{margin-top:0}
+  .quality ul{grid-template-columns:repeat(3,1fr);gap:24px}
+  .cgrid{grid-template-columns:1fr 1fr;gap:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
-<div style="background:#FFF4D6;color:#5A4300;font-family:system-ui,sans-serif;font-size:14px;padding:10px 16px;text-align:center">Projekt poglądowy przygotowany przez Urban Lab Polska (Lech Urbanowski) – propozycja nowej strony, nie oficjalna witryna firmy.</div>
+<a class="skip" href="#kursy">Przejdź do kursów</a>
+<p class="notice"><span class="wrap" style="display:block">Projekt poglądowy nowej strony przygotowany przez Urban Lab Polska – nie jest to oficjalna witryna firmy.</span></p>
 
-<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F27; background: #F6F5F1; width: 100%">
-
-<header style="background: #13294B; color: #fff">
-<div style="max-width: 1180px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="#start" style="color: #fff; text-decoration: none; display: flex; gap: 10px; align-items: center">
-<span style="width: 36px; height: 36px; border-radius: 8px; background: #F0A35E; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #13294B">PR</span>
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Projekt Rozwój</span>
-</a>
-<nav aria-label="Menu główne" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 15px">
-<a href="#szkolenia" style="color: #E6EAF2; text-decoration: none">Szkolenia</a>
-<a href="#dofinansowania" style="color: #E6EAF2; text-decoration: none">Dofinansowania</a>
-<a href="#dla-firm" style="color: #E6EAF2; text-decoration: none">Szkolenia zamknięte</a>
-<a href="#o-nas" style="color: #E6EAF2; text-decoration: none">O nas</a>
-<a href="#kontakt" style="color: #E6EAF2; text-decoration: none">Kontakt</a>
-</nav>
-<a href="tel:+48727930045" style="background: #F0A35E; color: #13294B; font-weight: 600; text-decoration: none; padding: 12px 18px; border-radius: 8px; font-size: 15px">727 930 045</a>
-</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#start">
+      <img src="https://projektrozwoj.eu/wp-content/uploads/2022/02/cropped-projekt_gotowy_rozwoj-221x89.png" alt="Projekt Rozwój" width="221" height="89" onerror="this.nextElementSibling.hidden=false;this.remove()">
+      <span class="wordmark" hidden>Projekt Rozwój</span>
+    </a>
+    <nav aria-label="Główna nawigacja">
+      <ul>
+        <li><a href="#kursy">Kursy</a></li>
+        <li><a href="#dofinansowanie">Dofinansowanie</a></li>
+        <li><a href="#trenerzy">Trenerzy</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="tel" href="tel:+48727930045" aria-label="Zadzwoń: 727 930 045">727 930 045</a>
+  </div>
 </header>
 
-<section id="start" style="background: #13294B; color: #fff; padding: 56px 24px 72px">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0">
-<p style="margin: 0 0 14px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: #F2C79B">Szkolenia dla księgowych, kadr i MŚP · Biała Podlaska i online</p>
-<h1 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.08">Szkolimy i doradzamy. Pomagamy też uzyskać dofinansowanie – nawet do 100%.</h1>
-<p style="margin: 0 0 28px; font-size: 18px; line-height: 1.6; color: #D5DCE8; max-width: 620px">Kursy eksperckie z podatków, VAT, CIT i kadr oraz szkolenia zamknięte z prawa, negocjacji, finansów i zarządzania. Prowadzimy formalności KFS i BUR, żeby szkolenie kosztowało Twoją firmę jak najmniej.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#szkolenia" style="background: #F0A35E; color: #13294B; font-weight: 600; text-decoration: none; padding: 15px 22px; border-radius: 8px">Zobacz terminy szkoleń</a>
-<a href="#kalkulator" style="border: 1.5px solid #8FA3C4; color: #fff; font-weight: 600; text-decoration: none; padding: 14px 22px; border-radius: 8px">Sprawdź, ile dofinansowania dostaniesz</a>
+<main id="start">
+<div class="hero on-dark">
+  <div class="wrap">
+    <div>
+      <h1>Kursy online dla księgowych: podatki, VAT, CIT, kadry i płace</h1>
+      <p class="lead">Zajęcia na żywo w godz. 9:00–15:00. Pomagamy też uzyskać dofinansowanie szkolenia z KFS i BUR – nawet do 100% kosztów.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#kursy">Zobacz terminy kursów</a>
+        <a class="btn btn-line" href="#zapis">Powiadom mnie o nowych terminach</a>
+      </div>
+      <dl class="proof">
+        <div><dt>4,9/5</dt><dd>średnia z 2 599 ocen w Bazie Usług Rozwojowych PARP</dd></div>
+        <div><dt>431</dt><dd>zrealizowanych usług w BUR</dd></div>
+        <div><dt>100%</dt><dd>dofinansowanie nawet do 100% (KFS)</dd></div>
+      </dl>
+    </div>
+    <aside class="soon" aria-labelledby="soon-h">
+      <h2 id="soon-h">Najbliższe szkolenia</h2>
+      <ul>
+        <li><a href="#k-zamkniecie"><b>16.12.2026</b><span>Zamknięcie roku 2026 w estońskim CIT i zmiany 2027</span></a></li>
+        <li><a href="#k-zmiany"><b>17.12.2026</b><span>Zmiany CIT / VAT / PIT / KSeF / JPK – tylko pewne przepisy</span></a></li>
+      </ul>
+      <p>Jeden dzień, 9:00–15:00, 500 zł netto, nagranie po szkoleniu.</p>
+    </aside>
+  </div>
 </div>
-</div>
-<div style="flex: 1 1 320px; background: #1D3763; border-radius: 16px; padding: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px">
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F2C79B">4,7/5</div><div style="font-size: 14px; color: #C8D2E3">średnia z 83 ocen w Bazie Usług Rozwojowych PARP</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F2C79B">do 100%</div><div style="font-size: 14px; color: #C8D2E3">dofinansowania z KFS, bez wkładu własnego</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700">RIS 2.06/00046/2019</div><div style="font-size: 14px; color: #C8D2E3">wpis do Rejestru Instytucji Szkoleniowych</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700">ISO 9001 · ICVC-SURE</div><div style="font-size: 14px; color: #C8D2E3">certyfikaty jakości usług rozwojowych</div></div>
-</div>
-</div>
+
+<section id="kursy" aria-labelledby="kursy-h">
+  <div class="wrap">
+    <h2 id="kursy-h">Kursy i terminy</h2>
+    <p class="sec-lead">Wszystkie kursy odbywają się online na żywo, w godz. 9:00–15:00. Zapis prowadzi do strony kursu w obecnym sklepie Projekt Rozwój.</p>
+
+    <div class="chips" role="group" aria-label="Filtruj kursy według tematu">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">Wszystkie</button>
+      <button class="chip" type="button" data-f="podatki" aria-pressed="false">Podatki i CIT</button>
+      <button class="chip" type="button" data-f="vat" aria-pressed="false">VAT</button>
+      <button class="chip" type="button" data-f="kadry" aria-pressed="false">Kadry i płace</button>
+      <button class="chip" type="button" data-f="jednodniowe" aria-pressed="false">Jednodniowe</button>
+    </div>
+    <p class="vh" aria-live="polite" id="count"></p>
+
+    <div class="group" data-group>
+      <h3>Najbliższe: szkolenia jednodniowe</h3>
+
+      <article class="course" id="k-zamkniecie" data-cat="podatki jednodniowe">
+        <p class="when"><span class="d">16.12</span><span class="y">2026</span><span class="w">środa, 9:00–15:00</span></p>
+        <div class="cbody">
+          <h4>Zamknięcie roku 2026 w estońskim CIT i zmiany 2027</h4>
+          <p class="who">Dla księgowych spółek na estońskim CIT (także tych, które go utraciły), głównych księgowych, biur rachunkowych i właścicieli spółek.</p>
+          <ul class="facts">
+            <li>1 dzień, 9:00–15:00, online na żywo</li>
+            <li>Nagrania po szkoleniu</li>
+            <li>Prowadzi: Hubert Grzyb</li>
+          </ul>
+          <details>
+            <summary>Program</summary>
+            <ul>
+              <li>Uporządkowane zamknięcie roku 2026</li>
+              <li>Stanowisko fiskusa i sądów</li>
+              <li>Zmiany od 1.01.2027</li>
+            </ul>
+          </details>
+        </div>
+        <div class="buy">
+          <p class="price">500 zł <small>netto</small></p>
+          <a class="btn btn-gold" href="https://projektrozwoj.eu/produkt/zamkniecie-roku-2026-w-estonskim-cit-2026-i-zmiany-2027/" target="_blank" rel="noopener">Zapisz się<span class="vh"> na szkolenie: Zamknięcie roku 2026 w estońskim CIT (otwiera nową kartę)</span></a>
+          <a class="notify" href="#zapis" data-topic="podatki">Powiadom mnie o kolejnym terminie</a>
+        </div>
+      </article>
+
+      <article class="course" id="k-zmiany" data-cat="podatki vat jednodniowe">
+        <p class="when"><span class="d">17.12</span><span class="y">2026</span><span class="w">czwartek, 9:00–15:00</span></p>
+        <div class="cbody">
+          <h4>Zmiany CIT / VAT / PIT / KSeF / JPK – IV kw. 2026/2027 (tylko pewne przepisy)</h4>
+          <p class="who">Dla księgowych. Omawiamy wyłącznie zmiany już uchwalone – to, co trzeba wiedzieć na początku nowego roku.</p>
+          <ul class="facts">
+            <li>1 dzień, 9:00–15:00, online na żywo</li>
+            <li>Nagrania po szkoleniu</li>
+            <li>Prowadzi: Hubert Grzyb</li>
+          </ul>
+          <details>
+            <summary>Program</summary>
+            <ul>
+              <li>VAT: mechanizm podzielonej płatności (MPP), biała lista</li>
+              <li>KSeF: oznaczanie płatności od 2027</li>
+              <li>JPK_CIT i JPK_PIT</li>
+              <li>Ordynacja podatkowa</li>
+            </ul>
+          </details>
+        </div>
+        <div class="buy">
+          <p class="price">500 zł <small>netto</small></p>
+          <a class="btn btn-gold" href="https://projektrozwoj.eu/produkt/zmiany-cit-vat-pit-ksef-jpk-iv-q-2026-2027-tylko-pewne-przepisy-wszystko-co-ksiegowi-powinni-wiedziec-w-nowym-roku/" target="_blank" rel="noopener">Zapisz się<span class="vh"> na szkolenie: Zmiany CIT / VAT / PIT / KSeF / JPK (otwiera nową kartę)</span></a>
+          <a class="notify" href="#zapis" data-topic="podatki vat">Powiadom mnie o kolejnym terminie</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="group" data-group>
+      <h3>Kursy eksperckie 2027</h3>
+
+      <article class="course" id="k-estonski" data-cat="podatki">
+        <p class="when"><span class="d">19.02–23.03</span><span class="y">2027</span><span class="w">5 spotkań, 9:00–15:00</span></p>
+        <div class="cbody">
+          <h4>Ekspert Estońskiego CIT – kurs podatkowo-bilansowy</h4>
+          <p class="who">Estoński CIT od strony podatkowej i bilansowej: od warunków wejścia po utratę prawa do opodatkowania i deklarację CIT-8E.</p>
+          <ul class="facts">
+            <li>5 spotkań, 35 godz. lekcyjnych, online na żywo</li>
+            <li>Prowadzą: Hubert Grzyb i dr Agnieszka Wencel</li>
+          </ul>
+          <details>
+            <summary>Program</summary>
+            <ul>
+              <li>Warunki wejścia w estoński CIT</li>
+              <li>Ukryte zyski</li>
+              <li>Bilans</li>
+              <li>Nieujawnione operacje</li>
+              <li>Utrata estońskiego CIT</li>
+              <li>CIT-8E</li>
+            </ul>
+          </details>
+        </div>
+        <div class="buy">
+          <p class="price">3 000 zł <small>netto</small></p>
+          <a class="btn btn-gold" href="https://projektrozwoj.eu/produkt/ekspert-estonskiego-cit-2026-kurs-podatkowo-bilansowy/" target="_blank" rel="noopener">Zapisz się<span class="vh"> na kurs: Ekspert Estońskiego CIT (otwiera nową kartę)</span></a>
+          <a class="notify" href="#zapis" data-topic="podatki">Powiadom mnie o kolejnym terminie</a>
+        </div>
+      </article>
+
+      <article class="course" id="k-vat" data-cat="vat">
+        <p class="when"><span class="d">07.05–01.06</span><span class="y">2027</span><span class="w">5 spotkań, 9:00–15:00</span></p>
+        <div class="cbody">
+          <h4>Ekspert podatku VAT</h4>
+          <p class="who">Dla księgowych. VAT od sprzedaży i faktur w KSeF, przez odliczenia, po transakcje międzynarodowe.</p>
+          <ul class="facts">
+            <li>5 spotkań, 35 godz. lekcyjnych, online na żywo</li>
+            <li>Prowadzi: Hubert Grzyb</li>
+          </ul>
+          <details>
+            <summary>Program</summary>
+            <ul>
+              <li>Sprzedaż</li>
+              <li>Faktury i KSeF</li>
+              <li>Odliczenia</li>
+              <li>Biała lista i split payment</li>
+              <li>JPK_VAT</li>
+              <li>Transakcje międzynarodowe, OSS</li>
+            </ul>
+          </details>
+        </div>
+        <div class="buy">
+          <p class="price">3 000 zł <small>netto</small></p>
+          <a class="btn btn-gold" href="https://projektrozwoj.eu/produkt/ekspert-podatku-vat/" target="_blank" rel="noopener">Zapisz się<span class="vh"> na kurs: Ekspert podatku VAT (otwiera nową kartę)</span></a>
+          <a class="notify" href="#zapis" data-topic="vat">Powiadom mnie o kolejnym terminie</a>
+        </div>
+      </article>
+
+      <article class="course" id="k-kadry" data-cat="kadry">
+        <p class="when"><span class="d">10.05–14.06</span><span class="y">2027</span><span class="w">5 spotkań, 9:00–15:00</span></p>
+        <div class="cbody">
+          <h4>Ekspert Kadr i Płac – kompleksowe ujęcie procesów zatrudnienia</h4>
+          <p class="who">Dla działów kadr i płac, kadry zarządzającej i biur rachunkowych. Cały proces zatrudnienia: od dokumentacji po rozliczenie wynagrodzeń.</p>
+          <ul class="facts">
+            <li>5 spotkań, 35 godz. lekcyjnych, online na żywo</li>
+            <li>Prowadzi: Paweł Ziółkowski</li>
+          </ul>
+          <details>
+            <summary>Program</summary>
+            <ul>
+              <li>Dokumentacja i RODO</li>
+              <li>Prawo pracy</li>
+              <li>Umowy cywilne a B2B</li>
+              <li>ZUS</li>
+              <li>Wynagrodzenia i świadczenia</li>
+            </ul>
+          </details>
+        </div>
+        <div class="buy">
+          <p class="price">3 000 zł <small>netto</small></p>
+          <a class="btn btn-gold" href="https://projektrozwoj.eu/produkt/ekspert-kadr-i-plac-2026-kompleksowe-ujecie-procesow-zatrudnienia/" target="_blank" rel="noopener">Zapisz się<span class="vh"> na kurs: Ekspert Kadr i Płac (otwiera nową kartę)</span></a>
+          <a class="notify" href="#zapis" data-topic="kadry">Powiadom mnie o kolejnym terminie</a>
+        </div>
+      </article>
+
+      <article class="course" id="k-dochodowy" data-cat="podatki">
+        <p class="when"><span class="d">04.06–30.06</span><span class="y">2027</span><span class="w">5 spotkań, 9:00–15:00</span></p>
+        <div class="cbody">
+          <h4>Ekspert podatku dochodowego</h4>
+          <p class="who">Dla księgowych i biur rachunkowych. Podatek dochodowy od przychodów i kosztów po odpowiedzialność karną skarbową.</p>
+          <ul class="facts">
+            <li>5 spotkań, 35 godz. lekcyjnych, online na żywo</li>
+            <li>Prowadzi: Hubert Grzyb</li>
+          </ul>
+          <details>
+            <summary>Program</summary>
+            <ul>
+              <li>Przychody i koszty</li>
+              <li>Amortyzacja i JPK_ST</li>
+              <li>WHT</li>
+              <li>Podatek minimalny</li>
+              <li>Fundacje rodzinne</li>
+              <li>Estoński CIT</li>
+              <li>Odpowiedzialność karna skarbowa</li>
+            </ul>
+          </details>
+        </div>
+        <div class="buy">
+          <p class="price">3 000 zł <small>netto</small></p>
+          <a class="btn btn-gold" href="https://projektrozwoj.eu/produkt/ekspert-podatku-dochodowego/" target="_blank" rel="noopener">Zapisz się<span class="vh"> na kurs: Ekspert podatku dochodowego (otwiera nową kartę)</span></a>
+          <a class="notify" href="#zapis" data-topic="podatki">Powiadom mnie o kolejnym terminie</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="fineprint">Ceny netto. Przy finansowaniu ze środków publicznych szkolenie jest zwolnione z VAT. Termin Ci nie pasuje? <a href="#zapis">Zostaw e-mail</a> – damy znać o kolejnym.</p>
+  </div>
 </section>
 
-<section id="szkolenia" style="padding: 72px 24px">
-<div style="max-width: 1180px; margin: 0 auto">
-<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: end; margin-bottom: 28px">
-<div><h2 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 36px; color: #13294B">Najbliższe kursy eksperckie</h2><p style="margin: 0; color: #4A5263">Online, na żywo. Ceny netto za osobę. Każdy kurs można sfinansować z KFS lub BUR.</p></div>
-<div role="group" aria-label="Filtr tematu" style="display: flex; flex-wrap: wrap; gap: 8px">
-<button style="font: inherit; font-size: 14px; padding: 10px 16px; border-radius: 999px; border: 1.5px solid #13294B; background: #13294B; color: #fff">Wszystkie</button>
-<button style="font: inherit; font-size: 14px; padding: 10px 16px; border-radius: 999px; border: 1.5px solid #B9C1CF; background: #fff; color: #1B1F27">Podatki</button>
-<button style="font: inherit; font-size: 14px; padding: 10px 16px; border-radius: 999px; border: 1.5px solid #B9C1CF; background: #fff; color: #1B1F27">Kadry i płace</button>
-</div>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px">
-
-<article style="background: #fff; border: 1px solid #E1E3E8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #8A3D0F; background: #FBE9DA; padding: 5px 10px; border-radius: 6px">Podatki</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.25; color: #13294B">Ekspert Estońskiego CIT – kurs podatkowo-bilansowy</h3>
-<p style="margin: 0; font-size: 14px; color: #4A5263">19.02–23.03.2027 · online</p>
-<div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 10px; border-top: 1px solid #EEF0F3">
-<span style="font-weight: 600">3 000 zł netto</span>
-<a href="#kontakt" style="font-size: 14px; font-weight: 600; color: #13294B">Zapisz się →</a>
-</div>
-</article>
-
-<article style="background: #fff; border: 1px solid #E1E3E8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #8A3D0F; background: #FBE9DA; padding: 5px 10px; border-radius: 6px">Podatki</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.25; color: #13294B">Ekspert podatku VAT</h3>
-<p style="margin: 0; font-size: 14px; color: #4A5263">07.05–01.06.2027 · online</p>
-<div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 10px; border-top: 1px solid #EEF0F3">
-<span style="font-weight: 600">3 000 zł netto</span>
-<a href="#kontakt" style="font-size: 14px; font-weight: 600; color: #13294B">Zapisz się →</a>
-</div>
-</article>
-
-<article style="background: #fff; border: 1px solid #E1E3E8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #8A3D0F; background: #FBE9DA; padding: 5px 10px; border-radius: 6px">Kadry i płace</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.25; color: #13294B">Ekspert Kadr i Płac – procesy zatrudnienia</h3>
-<p style="margin: 0; font-size: 14px; color: #4A5263">10.05–14.06.2027 · online</p>
-<div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 10px; border-top: 1px solid #EEF0F3">
-<span style="font-weight: 600">3 000 zł netto</span>
-<a href="#kontakt" style="font-size: 14px; font-weight: 600; color: #13294B">Zapisz się →</a>
-</div>
-</article>
-
-<article style="background: #fff; border: 1px solid #E1E3E8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #8A3D0F; background: #FBE9DA; padding: 5px 10px; border-radius: 6px">Podatki</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.25; color: #13294B">Ekspert podatku dochodowego</h3>
-<p style="margin: 0; font-size: 14px; color: #4A5263">04.06–30.06.2027 · online</p>
-<div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 10px; border-top: 1px solid #EEF0F3">
-<span style="font-weight: 600">3 000 zł netto</span>
-<a href="#kontakt" style="font-size: 14px; font-weight: 600; color: #13294B">Zapisz się →</a>
-</div>
-</article>
-
-</div>
-<p style="margin: 18px 0 0; font-size: 14px; color: #4A5263">Prowadzący, program i liczba godzin: [DO UZUPEŁNIENIA przez Projekt Rozwój]. Lista synchronizowana z Bazą Usług Rozwojowych.</p>
-</div>
+<section class="signup on-dark" id="zapis" aria-labelledby="zapis-h">
+  <div class="wrap">
+    <div>
+      <h2 id="zapis-h">Nie przegap kolejnych terminów i naborów na dofinansowanie</h2>
+      <p class="sec-lead">Zostaw e-mail. Napiszemy, gdy pojawi się nowy termin kursu albo ruszy nabór wniosków – bez codziennych wiadomości.</p>
+      <div class="guide">
+        Po zapisie wyślemy bezpłatny poradnik
+        <strong>„Dofinansowanie szkolenia krok po kroku (KFS i BUR)”</strong>
+        <small>Poradnik to propozycja w ramach projektu – do przygotowania.</small>
+      </div>
+    </div>
+    <form class="form" id="f-main" novalidate data-signup>
+      <div class="row">
+        <div>
+          <label class="f" for="m-email">E-mail</label>
+          <input type="email" id="m-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="m-email-e">
+          <p class="err" id="m-email-e" hidden>Wpisz poprawny adres e-mail, np. anna@biuro.pl.</p>
+        </div>
+        <div>
+          <label class="f" for="m-name">Imię <span>(opcjonalnie)</span></label>
+          <input type="text" id="m-name" name="imie" autocomplete="given-name">
+        </div>
+      </div>
+      <fieldset>
+        <legend>Co Cię interesuje?</legend>
+        <div class="checks">
+          <label class="ck"><input type="checkbox" name="temat" value="podatki"> Podatki i CIT</label>
+          <label class="ck"><input type="checkbox" name="temat" value="vat"> VAT</label>
+          <label class="ck"><input type="checkbox" name="temat" value="kadry"> Kadry i płace</label>
+          <label class="ck"><input type="checkbox" name="temat" value="dofinansowania"> Dofinansowania</label>
+        </div>
+      </fieldset>
+      <label class="ck consent"><input type="checkbox" name="zgoda" required aria-describedby="m-zgoda-e"><span>Zgadzam się na otrzymywanie e-maili od Projekt Rozwój o kursach i dofinansowaniach. Szczegóły w <a href="https://projektrozwoj.eu/polityka-prywatnosci/" target="_blank" rel="noopener">polityce prywatności</a>.</span></label>
+      <p class="err" id="m-zgoda-e" hidden>Zaznacz zgodę – bez niej nie możemy wysyłać wiadomości.</p>
+      <button class="btn btn-gold" type="submit">Zapisz mnie na listę</button>
+      <p class="after">Potwierdzenie zapisu przyjdzie e-mailem. Wypisać się można jednym kliknięciem.</p>
+      <div class="ok" role="status" tabindex="-1" hidden><strong>Formularz działa poprawnie.</strong>To projekt poglądowy – w wersji docelowej formularz zapisze Cię na listę w programie mailingowym Projekt Rozwój.</div>
+    </form>
+  </div>
 </section>
 
-<section id="dofinansowania" style="background: #fff; padding: 72px 24px">
-<div style="max-width: 1180px; margin: 0 auto">
-<h2 style="margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 36px; color: #13294B">Szkolenie za darmo albo prawie za darmo</h2>
-<p style="margin: 0 0 30px; color: #4A5263; max-width: 720px">Znamy procedury i przygotowujemy dokumenty. Ty wybierasz szkolenie, my sprawdzamy, z którego programu skorzystasz.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px">
-<div style="border: 1px solid #E1E3E8; border-radius: 14px; padding: 26px; background: #F6F5F1">
-<h3 style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">KFS</h3>
-<p style="margin: 0 0 12px; font-weight: 600; color: #8A3D0F">do 100% kosztów, bez wkładu własnego</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4252">Krajowy Fundusz Szkoleniowy przez powiatowy urząd pracy. Warunek: firma zatrudnia co najmniej jedną osobę na umowę o pracę.</p>
-</div>
-<div style="border: 1px solid #E1E3E8; border-radius: 14px; padding: 26px; background: #F6F5F1">
-<h3 style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">BUR</h3>
-<p style="margin: 0 0 12px; font-weight: 600; color: #8A3D0F">do 80% kosztów, zależnie od województwa</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4252">Baza Usług Rozwojowych PARP. Programy regionalne – sprawdzimy, czy w Twoim województwie trwa nabór.</p>
-</div>
-<div style="border: 1px solid #E1E3E8; border-radius: 14px; padding: 26px; background: #F6F5F1">
-<h3 style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Akademia Menedżera MŚP</h3>
-<p style="margin: 0 0 12px; font-weight: 600; color: #8A3D0F">[ZAKRES DO POTWIERDZENIA]</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4252">Program rozwoju kompetencji kadry zarządzającej małych i średnich firm.</p>
-</div>
-</div>
-
-<form id="kalkulator" aria-label="Sprawdź dofinansowanie" style="margin-top: 28px; background: #13294B; color: #fff; border-radius: 16px; padding: 28px; display: flex; flex-wrap: wrap; gap: 18px; align-items: end">
-<div style="flex: 1 1 220px"><label for="woj" style="display: block; font-size: 14px; margin-bottom: 6px; color: #D5DCE8">Województwo firmy</label><select id="woj" style="width: 100%; font: inherit; padding: 12px; border-radius: 8px; border: 0"><option>lubelskie</option><option>mazowieckie</option><option>podlaskie</option></select></div>
-<div style="flex: 1 1 220px"><label for="umowa" style="display: block; font-size: 14px; margin-bottom: 6px; color: #D5DCE8">Czy zatrudniasz kogoś na umowę o pracę?</label><select id="umowa" style="width: 100%; font: inherit; padding: 12px; border-radius: 8px; border: 0"><option>Tak</option><option>Nie</option></select></div>
-<div style="flex: 1 1 220px"><label for="osoby" style="display: block; font-size: 14px; margin-bottom: 6px; color: #D5DCE8">Ile osób chcesz przeszkolić?</label><input id="osoby" type="number" value="2" style="width: 100%; box-sizing: border-box; font: inherit; padding: 12px; border-radius: 8px; border: 0"></div>
-<button type="button" style="flex: 0 0 auto; font: inherit; font-weight: 600; background: #F0A35E; color: #13294B; border: 0; padding: 14px 22px; border-radius: 8px">Sprawdź możliwości</button>
-</form>
-</div>
+<section id="dofinansowanie" aria-labelledby="dof-h">
+  <div class="wrap">
+    <h2 id="dof-h">Dofinansowanie szkolenia</h2>
+    <p class="sec-lead">Szkolenie można sfinansować ze środków publicznych – z KFS lub BUR. Sprawdzamy, z którego programu możesz skorzystać, i pomagamy z dokumentami.</p>
+    <div class="fund">
+      <article>
+        <h3>KFS – Krajowy Fundusz Szkoleniowy</h3>
+        <p class="pct">Mikrofirmy do 100% kosztów, pozostałe do 80%</p>
+        <p>Wniosek składa się w powiatowym urzędzie pracy. Dla pracodawców, którzy zatrudniają co najmniej 1 osobę na umowę o pracę.</p>
+      </article>
+      <article>
+        <h3>BUR – Baza Usług Rozwojowych PARP</h3>
+        <p class="pct">Zwykle do 80% kosztów</p>
+        <p>Dla mikro, małych i średnich firm, także bez pracowników. Wysokość wsparcia zależy od województwa (programy regionalne). Dofinansowanie jest dostępne nie we wszystkich województwach, np. obecnie nie w mazowieckim i pomorskim.</p>
+      </article>
+    </div>
+    <h3 style="margin-top:34px">Jak to działa</h3>
+    <ol class="steps">
+      <li><strong>Wybierasz kurs</strong><span>Z katalogu albo dzwonisz i mówisz, czego potrzebujesz.</span></li>
+      <li><strong>Sprawdzamy program</strong><span>Ustalamy, czy w Twoim przypadku właściwy będzie KFS, czy BUR.</span></li>
+      <li><strong>Pomagamy z dokumentami</strong><span>Przygotowujemy z Tobą to, czego wymaga urząd lub operator.</span></li>
+      <li><strong>Szkolenie i rozliczenie</strong><span>Bierzesz udział w kursie, a potem rozliczasz dofinansowanie.</span></li>
+    </ol>
+    <div class="actions">
+      <a class="btn btn-gold" href="https://projektrozwoj.eu/formularz-kontaktowy/" target="_blank" rel="noopener">Zapytaj o dofinansowanie</a>
+      <a class="btn btn-line num" href="tel:+48727930045">Zadzwoń: 727 930 045</a>
+    </div>
+  </div>
 </section>
 
-<section id="dla-firm" style="padding: 72px 24px">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px">
-<div style="flex: 1 1 420px">
-<h2 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; color: #13294B">Szkolenia zamknięte i doradztwo dla firm</h2>
-<p style="margin: 0 0 18px; line-height: 1.65; color: #3B4252">Dobieramy trenera do zadania, nie odwrotnie. Nasi trenerzy łączą przygotowanie szkoleniowe z praktyką biznesową. Opiekujemy się szkoleniem od diagnozy potrzeb po rozliczenie dofinansowania.</p>
-<ul style="margin: 0; padding-left: 20px; line-height: 1.9; color: #3B4252">
-<li>prawo i przepisy dla działów finansowych</li>
-<li>negocjacje, komunikacja, autoprezentacja</li>
-<li>finanse i zarządzanie zespołem</li>
-<li>usprawnianie sprzedaży i obiegu zadań w MŚP</li>
-</ul>
-</div>
-<div style="flex: 1 1 420px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
-<div style="background: #fff; border-radius: 12px; padding: 20px; border: 1px solid #E1E3E8"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #13294B">1. Diagnoza</div><p style="margin: 6px 0 0; font-size: 14px; color: #4A5263">rozmowa i ankieta przed szkoleniem</p></div>
-<div style="background: #fff; border-radius: 12px; padding: 20px; border: 1px solid #E1E3E8"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #13294B">2. Dofinansowanie</div><p style="margin: 6px 0 0; font-size: 14px; color: #4A5263">wniosek KFS lub zapis przez BUR</p></div>
-<div style="background: #fff; border-radius: 12px; padding: 20px; border: 1px solid #E1E3E8"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #13294B">3. Szkolenie</div><p style="margin: 6px 0 0; font-size: 14px; color: #4A5263">u Ciebie w firmie lub online</p></div>
-<div style="background: #fff; border-radius: 12px; padding: 20px; border: 1px solid #E1E3E8"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #13294B">4. Rozliczenie</div><p style="margin: 6px 0 0; font-size: 14px; color: #4A5263">dokumenty i zaświadczenia</p></div>
-</div>
-</div>
+<section class="closed" id="zamkniete" aria-labelledby="zam-h">
+  <div class="wrap">
+    <h2 id="zam-h">Szkolenia zamknięte dla firm</h2>
+    <p class="sec-lead">Organizujemy szkolenia dla jednego zespołu – termin i program ustalamy z zamawiającym.</p>
+    <ul class="tags">
+      <li>Prawo</li><li>Negocjacje</li><li>Finanse</li><li>Zarządzanie</li><li>Komunikacja</li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-line" href="https://projektrozwoj.eu/formularz-kontaktowy/" target="_blank" rel="noopener">Zapytaj o szkolenie dla firmy</a>
+    </div>
+  </div>
 </section>
 
-<section id="o-nas" style="background: #fff; padding: 72px 24px">
-<div style="max-width: 1180px; margin: 0 auto">
-<h2 style="margin: 0 0 24px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; color: #13294B">Co mówią uczestnicy</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px">
-<figure style="margin: 0; background: #F6F5F1; border-radius: 14px; padding: 24px"><blockquote style="margin: 0 0 14px; line-height: 1.6">[Opinia uczestnika z obecnej strony lub BUR – za zgodą autora]</blockquote><figcaption style="font-size: 14px; color: #4A5263">Imię, firma · szkolenie z VAT</figcaption></figure>
-<figure style="margin: 0; background: #F6F5F1; border-radius: 14px; padding: 24px"><blockquote style="margin: 0 0 14px; line-height: 1.6">[Opinia uczestnika]</blockquote><figcaption style="font-size: 14px; color: #4A5263">Imię, firma · kurs kadr i płac</figcaption></figure>
-<figure style="margin: 0; background: #13294B; color: #fff; border-radius: 14px; padding: 24px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #F2C79B">4,7 / 5</div><p style="margin: 6px 0 0; color: #D5DCE8">83 oceny w Bazie Usług Rozwojowych PARP</p></figure>
-</div>
-<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
-<div style="width: 96px; height: 96px; border-radius: 50%; background: #D9DEE7; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #4A5263; text-align: center">zdjęcie</div>
-<div style="flex: 1 1 400px"><h3 style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Adam Abramczuk</h3><p style="margin: 0; color: #4A5263; line-height: 1.6">Prezes Projekt Rozwój sp. z o.o. Firma z Białej Podlaskiej, działa od 2023 roku. [Krótki biogram do uzupełnienia]</p></div>
-</div>
-</div>
+<section id="trenerzy" aria-labelledby="tr-h">
+  <div class="wrap">
+    <h2 id="tr-h">Kto prowadzi i organizuje kursy</h2>
+    <ul class="people">
+      <li><span class="av" aria-hidden="true">HG</span><div><strong>Hubert Grzyb</strong><span>Adwokat, doradca podatkowy</span></div></li>
+      <li><span class="av" aria-hidden="true">AW</span><div><strong>dr Agnieszka Wencel</strong><span>Rachunkowość, Uniwersytet Łódzki</span></div></li>
+      <li><span class="av" aria-hidden="true">PZ</span><div><strong>Paweł Ziółkowski</strong><span>Prawnik, trener, publicysta. Ponad 20 lat doświadczenia</span></div></li>
+      <li><span class="av" aria-hidden="true">AA</span><div><strong>Adam Abramczuk</strong><span>Właściciel, organizator szkoleń i dofinansowań</span></div></li>
+    </ul>
+  </div>
 </section>
 
-<section id="kontakt" style="background: #13294B; color: #fff; padding: 64px 24px">
-<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px">
-<div style="flex: 1 1 360px">
-<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: 34px">Zapytaj o szkolenie lub dofinansowanie</h2>
-<p style="margin: 0 0 6px; font-size: 20px"><a href="tel:+48727930045" style="color: #fff">727 930 045</a></p>
-<p style="margin: 0 0 18px; font-size: 18px"><a href="mailto:biuro@projektrozwoj.eu" style="color: #F2C79B">biuro@projektrozwoj.eu</a></p>
-<p style="margin: 0; color: #C8D2E3; line-height: 1.7">Projekt Rozwój sp. z o.o.<br>ul. Księcia Witolda 21 lok. D, 21-500 Biała Podlaska<br>NIP 5372678468 · KRS 0001075849</p>
-</div>
-<form aria-label="Formularz kontaktowy" style="flex: 1 1 420px; background: #fff; color: #1B1F27; border-radius: 16px; padding: 26px; display: grid; gap: 14px">
-<div><label for="f-imie" style="display: block; font-size: 14px; margin-bottom: 6px">Imię i firma</label><input id="f-imie" style="width: 100%; box-sizing: border-box; font: inherit; padding: 12px; border: 1px solid #B9C1CF; border-radius: 8px"></div>
-<div><label for="f-tel" style="display: block; font-size: 14px; margin-bottom: 6px">Telefon lub e-mail</label><input id="f-tel" style="width: 100%; box-sizing: border-box; font: inherit; padding: 12px; border: 1px solid #B9C1CF; border-radius: 8px"></div>
-<div><label for="f-temat" style="display: block; font-size: 14px; margin-bottom: 6px">Czego dotyczy</label><select id="f-temat" style="width: 100%; font: inherit; padding: 12px; border: 1px solid #B9C1CF; border-radius: 8px"><option>Kurs ekspercki (podatki, kadry)</option><option>Szkolenie zamknięte dla firmy</option><option>Pomoc w dofinansowaniu</option></select></div>
-<button type="button" style="font: inherit; font-weight: 600; background: #F0A35E; color: #13294B; border: 0; padding: 14px; border-radius: 8px">Wyślij – oddzwonimy w 1 dzień roboczy</button>
-</form>
-</div>
-<p style="max-width: 1180px; margin: 40px auto 0; font-size: 13px; color: #8FA3C4">© 2026 Projekt Rozwój sp. z o.o. · Regulaminy · Polityka prywatności</p>
+<section class="rating" id="opinie" aria-labelledby="op-h">
+  <div class="wrap">
+    <div>
+      <h2 id="op-h">Opinie uczestników</h2>
+      <p class="score"><b>4,9/5</b><span>średnia z 2 599 ocen w Bazie Usług Rozwojowych PARP</span></p>
+      <a class="lnk" href="https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/dostawca-uslug/podglad?id=30758" target="_blank" rel="noopener">Zobacz profil w BUR</a>
+    </div>
+    <div>
+      <h3>Uczestnicy najczęściej chwalą</h3>
+      <ul class="themes" style="margin-top:14px">
+        <li>praktyczne omówienie przepisów,</li>
+        <li>dobrą organizację szkoleń,</li>
+        <li>pomoc z dokumentami do urzędu pracy.</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
+<section class="quality" aria-labelledby="q-h">
+  <div class="wrap">
+    <h2 id="q-h" class="vh">Jakość</h2>
+    <ul>
+      <li><strong>Rejestr Instytucji Szkoleniowych</strong><br>wpis RIS 2.06/00046/2019</li>
+      <li><strong>Certyfikat ICVC-SURE</strong><br>nr S-2405-09</li>
+      <li><strong>ISO 9001:2015</strong><br>system zarządzania jakością</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="contact on-dark" id="kontakt">
+  <div class="wrap">
+    <h2>Kontakt</h2>
+    <div class="cgrid">
+      <address>
+        <a class="big" href="tel:+48727930045">727 930 045</a><br>
+        <a href="mailto:biuro@projektrozwoj.eu">biuro@projektrozwoj.eu</a><br>
+        ul. Terebelska 45/28<br>21-500 Biała Podlaska
+      </address>
+      <div class="mini">
+        <h3>Powiadomienia o terminach i naborach</h3>
+        <p>Zostaw e-mail – napiszemy, gdy pojawi się nowy kurs lub nabór na dofinansowanie.</p>
+        <form class="form" id="f-foot" novalidate data-signup>
+          <label class="f" for="s-email">E-mail</label>
+          <input type="email" id="s-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="s-email-e">
+          <p class="err" id="s-email-e" hidden>Wpisz poprawny adres e-mail, np. anna@biuro.pl.</p>
+          <label class="ck consent"><input type="checkbox" name="zgoda" required aria-describedby="s-zgoda-e"><span>Zgadzam się na e-maile od Projekt Rozwój o kursach i dofinansowaniach (<a href="https://projektrozwoj.eu/polityka-prywatnosci/" target="_blank" rel="noopener">polityka prywatności</a>).</span></label>
+          <p class="err" id="s-zgoda-e" hidden>Zaznacz zgodę – bez niej nie możemy wysyłać wiadomości.</p>
+          <button class="btn btn-gold" type="submit">Zapisz mnie na listę</button>
+          <div class="ok" role="status" tabindex="-1" hidden><strong>Formularz działa poprawnie.</strong>To projekt poglądowy – w wersji docelowej formularz zapisze Cię na listę w programie mailingowym Projekt Rozwój.</div>
+        </form>
+      </div>
+    </div>
+    <p class="foot">
+      <span>© 2026 Projekt Rozwój</span>
+      <a href="https://projektrozwoj.eu/regulamin-strony-i-zamawiania-szkolen-poprzez-strone-www-projektrozwoj-eu/" target="_blank" rel="noopener">Regulamin</a>
+      <a href="https://projektrozwoj.eu/polityka-prywatnosci/" target="_blank" rel="noopener">Polityka prywatności</a>
+    </p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-gold" href="#kursy">Zobacz kursy</a>
+  <a class="btn btn-line" href="tel:+48727930045">Zadzwoń</a>
 </div>
 
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip')),
+      courses=[].slice.call(document.querySelectorAll('.course')),
+      groups=[].slice.call(document.querySelectorAll('[data-group]')),
+      count=document.getElementById('count');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      var f=c.getAttribute('data-f'),n=0;
+      chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+      courses.forEach(function(el){
+        var show=f==='all'||(' '+el.getAttribute('data-cat')+' ').indexOf(' '+f+' ')>-1;
+        el.hidden=!show;if(show)n++;
+      });
+      groups.forEach(function(g){g.hidden=!g.querySelector('.course:not([hidden])')});
+      count.textContent='Liczba kursów na liście: '+n+'.';
+    });
+  });
+
+  var main=document.getElementById('f-main');
+  [].slice.call(document.querySelectorAll('.notify')).forEach(function(a){
+    a.addEventListener('click',function(){
+      var t=(a.getAttribute('data-topic')||'').split(' ');
+      [].slice.call(main.querySelectorAll('input[name=temat]')).forEach(function(i){
+        if(t.indexOf(i.value)>-1)i.checked=true;
+      });
+      setTimeout(function(){var e=main.querySelector('input[type=email]');if(e)e.focus({preventScroll:true})},50);
+    });
+  });
+
+  var re=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  [].slice.call(document.querySelectorAll('form[data-signup]')).forEach(function(form){
+    var email=form.querySelector('input[type=email]'),
+        zgoda=form.querySelector('input[name=zgoda]'),
+        eErr=document.getElementById(email.getAttribute('aria-describedby')),
+        zErr=document.getElementById(zgoda.getAttribute('aria-describedby')),
+        ok=form.querySelector('.ok');
+    function check(){
+      var e=re.test(email.value.trim()),z=zgoda.checked;
+      eErr.hidden=e;zErr.hidden=z;
+      email.setAttribute('aria-invalid',e?'false':'true');
+      zgoda.setAttribute('aria-invalid',z?'false':'true');
+      return e?(z?null:zgoda):email;
+    }
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault(); /* wersja poglądowa: dane nie są nigdzie wysyłane */
+      var bad=check();
+      if(bad){bad.focus();return}
+      [].slice.call(form.children).forEach(function(ch){if(ch!==ok)ch.hidden=true});
+      ok.hidden=false;ok.focus();
+    });
+    email.addEventListener('input',function(){if(!eErr.hidden)check()});
+    zgoda.addEventListener('change',function(){if(!zErr.hidden)check()});
+  });
+})();
+</script>
 </body>
 </html>
