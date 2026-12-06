@@ -529,108 +529,6 @@
  },
  "wydarzenia": [
   {
-   "data": "2026-11-29",
-   "godzina": "09:00",
-   "tytul": "Multipokoleniowe zajęcia sportowe z Akcja Aktywacja",
-   "miejsce": "ul. Radzymińska 45",
-   "opis": "Plenerowe zajęcia ruchowe z instruktorem dla całych rodzin. W niedzielę 29.11 w programie marsz z wąsem dla początkujących.",
-   "url": "https://kobylka.pl/wydarzenie-778-multipokoleniowe_zajecia_sportowe_z-szczegoly-2435.html",
-   "adres": "ul. Radzymińska 45, 05-230 Kobyłka",
-   "organizator": "Stowarzyszenie Akcja Aktywacja",
-   "dla_kogo": "rodziny, dzieci od 7. roku życia, młodzież, dorośli i seniorzy",
-   "kategoria": "sport",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_778/zajawki/poster_6a065b7ef6eb2e26ca6cc88816ca5c5fdffa7627.jpg"
-  },
-  {
-   "data": "2026-11-29",
-   "godzina": "17:00",
-   "tytul": "Wąsaty listopad - miesiąc świadomości męskich nowotworów",
-   "opis": "Spotkanie w sali kinowej MOK o profilaktyce raka jąder i prostaty z dr. Tadeuszem Oleszczukiem. W programie także rozmowa o osobistych historiach i panel o proszeniu o pomoc.",
-   "url": "https://kobylka.pl/wydarzenie-793-wasaty_listopad_miesiac_swiadomosci-szczegoly-3096.html",
-   "miejsce": "Miejski Ośrodek Kultury im. J. Turka",
-   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
-   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
-   "wstep": "bezpłatnie",
-   "kategoria": "inne",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_793/zajawki/poster_8439eb85a8493404df33b48d9e09b7f1e3119b3a.png"
-  },
-  {
-   "data": "2026-11-30",
-   "godzina": "18:00",
-   "tytul": "Sztos - Kobyłkowski Klub Młodzieżowy - warsztaty psychoedukacyjne",
-   "opis": "Kolejne spotkanie cyklu warsztatów psychoedukacyjnych dla młodzieży od 12. roku życia o pewności siebie, presji i relacjach.",
-   "url": "https://kobylka.pl/wydarzenie-772-sztos_kobylkowski_klub_mlodziezowy-szczegoly-2466.html",
-   "miejsce": "Qźnia",
-   "godzina_do": "21:00",
-   "organizator": "Qźnia Stowarzyszenie",
-   "zapisy": "e-mailem na adres a.debek@qznia.org.pl",
-   "dla_kogo": "młodzież od 12. roku życia",
-   "kategoria": "edukacja",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_772/zajawki/poster_65609c0691609f2c747398a940223e5ce9e54202.jpg"
-  },
-  {
-   "data": "2026-12-01",
-   "godzina": "18:40",
-   "tytul": "Kijki idą po złoto. Bezpłatne zajęcia fitness nordic walking",
-   "url": "https://kobylka.pl/wydarzenie-802-kijki_ida_po_zloto_bezplatne_zajecia-szczegoly-3111.html",
-   "adres": "ul. Radzymińska 45, Kobyłka"
-  },
-  {
-   "data": "2026-12-05",
-   "godzina": "",
-   "tytul": "Mecz siatkówki: SwK KARTPOL Kobyłka vs REA CIRRO BAS Białystok",
-   "miejsce": "PSP nr 3 im. K. Wojtyły",
-   "opis": "Mecz siatkówki drużyny SwK KARTPOL Kobyłka z zespołem REA CIRRO BAS Białystok w hali szkoły nr 3 w Kobyłce. Termin: sobota 5.12.2026; godziny nie są podane.",
-   "url": "https://www.kobylka.pl/wydarzenie-768-mecz_siatkowki_swk_kartpol_kobylka_vs-szczegoly-2412.html",
-   "adres": "ul. Księdza Marcina Załuskiego 57, 05-230 Kobyłka",
-   "organizator": "SwK KARTPOL Kobyłka",
-   "kategoria": "sport",
-   "obraz": "http://www.kobylka.pl/uploads/pub/kali/impr_768/zajawki/60f920f8432968e1dd5fc825a73521751fd00fae.jpg"
-  },
-  {
-   "data": "2026-12-05",
-   "godzina": "10:00",
-   "tytul": "V Charytatywny Bieg Mikołajkowy PSONI o Puchar Burmistrza Miasta Kobyłka",
-   "url": "https://kobylka.pl/wydarzenie-806-v_charytatywny_bieg_mikolajkowy_psoni_o-szczegoly-3117.html",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_806/zajawki/poster_b8ef24353d7c257b8d6a023bef20f07d5972756b.jpg"
-  },
-  {
-   "data": "2026-12-05",
-   "godzina": "10:00",
-   "tytul": "Sobotnie Aktywności z Organizatorem Społeczności Lokalnej",
-   "url": "https://kobylka.pl/wydarzenie-791-sobotnie_aktywnosci_z_organizatorem-szczegoly-3090.html",
-   "miejsce": "Qźnia",
-   "adres": "ul. Fałata 4a, 05-230 Kobyłka",
-   "organizator": "Ośrodek Pomocy Społecznej w Kobyłce",
-   "kategoria": "inne",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_791/zajawki/poster_8e36fc4ec1e09ee456c75072de9bc6caac53c9a1.jpg"
-  },
-  {
-   "data": "2026-12-05",
-   "godzina": "13:00",
-   "tytul": "Kiermasz świąteczny SP1",
-   "url": "https://kobylka.pl/wydarzenie-799-kiermasz_swiateczny_sp1-szczegoly-3107.html",
-   "miejsce": "Publiczna Szkoła Podstawowa z Oddziałami Dwujęzycznymi nr 1 im. Zofii Nałkowskiej",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_799/zajawki/poster_4a5cba8959d9d5577ac08db3d51b1e043e97c806.jpg"
-  },
-  {
-   "data": "2026-12-05",
-   "opis": "Drugie z trzech bezpłatnych spotkań dla rodziców i opiekunów o rozmowach z dziećmi.",
-   "url": "https://kobylka.pl/wydarzenie-798-mocna_rodzina_bezpieczne_dziecko-szczegoly-3105.html",
-   "miejsce": "Szkoła nr 4",
-   "adres": "ul. Dworkowa 5, 05-230 Kobyłka",
-   "organizator": "Fundacja Przeplot",
-   "wstep": "bezpłatnie, obowiązują wejściówki",
-   "zapisy": "przez formularz online, liczba miejsc ograniczona",
-   "zapisy_url": "https://app.evenea.pl/event/mocna-rodzina-kobylka/",
-   "dla_kogo": "rodzice i opiekunowie",
-   "kategoria": "inne",
-   "obraz": "https://kobylka.pl/uploads/pub/kali/impr_798/zajawki/poster_e68a34b339fcb4189406b7c6252158f5d2ddb190.jpg",
-   "godzina": "16:00",
-   "godzina_do": "18:30",
-   "tytul": "Mocna rodzina, bezpieczne dziecko - bezpłatne spotkania"
-  },
-  {
    "data": "2026-12-06",
    "godzina": "16:00",
    "godzina_do": "19:00",
@@ -1402,7 +1300,8 @@
    "2026-09-04",
    "2026-09-28",
    "2026-10-26",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-08"
   ],
   "transmisje": "https://esesja.tv/transmisje_z_obrad/193/rada-miasta-kobylka.htm",
   "materialy": "https://kobylka.esesja.pl",
