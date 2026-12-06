@@ -452,6 +452,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
 <section class="view" id="v-miasto">
   <h2>Miasto</h2>
   <div class="qa">
+   <button data-go="srodowisko"><span class="ico c2"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Wyłączenia prądu</b><small>planowane wyłączenia i jakość powietrza</small></span></button>
    <button data-go="urzad"><span class="ico c2"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6M9 10.5h.01M15 10.5h.01"/></svg></span><span><b>Urząd</b><small>godziny, płatności, sprawy</small></span></button>
    <button data-go="rada"><span class="ico c4"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg></span><span><b>Rada i radni</b><small>Twój okręg, sesje, dyżury</small></span></button>
    <button data-go="mapazgl"><span class="ico c3"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg></span><span><b>Mapa zgłoszeń</b><small>dziury i awarie: ile czekają</small></span></button>
@@ -464,7 +465,6 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
    <button data-go="lokalnie"><span class="ico c1"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="2.6"/><path d="M3 7v4c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6V7"/><path d="M3 11v4c0 1.4 2.7 2.6 6 2.6 1 0 1.9-.1 2.7-.3"/><circle cx="17" cy="16" r="4"/></svg></span><span><b>Twoje pieniądze</b><small>zakupy lokalne i PIT</small></span></button>
    <button data-go="dziki"><span class="ico c3"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.5" ry="3.6"/><circle cx="5.5" cy="11" r="1.8"/><circle cx="9.5" cy="6.5" r="1.8"/><circle cx="14.5" cy="6.5" r="1.8"/><circle cx="18.5" cy="11" r="1.8"/></svg></span><span><b>Dziki</b><small>zgłoś obserwację</small></span></button>
    <button onclick="location.href='zwierzeta.html'"><span class="ico c1"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="10" r="1.8"/><circle cx="10" cy="6" r="1.8"/><circle cx="14" cy="6" r="1.8"/><circle cx="18" cy="10" r="1.8"/><path d="M8 17c0-2.5 1.8-4.5 4-4.5s4 2 4 4.5c0 1.5-1.2 2.5-2.5 2.5-.8 0-1-.5-1.5-.5s-.7.5-1.5.5C9.2 19.5 8 18.5 8 17z"/></svg></span><span><b>Zwierzęta</b><small>czip, kastracja, adopcje</small></span></button>
-   <button data-go="srodowisko"><span class="ico c2"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Powietrze i prąd</b><small>smog, wyłączenia prądu</small></span></button>
    <button data-go="odkryj"><span class="ico c6"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span><b>Odkrywaj</b><small>mapy, historia, niebo</small></span></button>
   </div>
 </section>
@@ -534,11 +534,11 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
 
 <section class="view" id="v-radny"><div id="rp"></div></section>
 <section class="view" id="v-srodowisko">
-  <h2>Powietrze i prąd</h2>
-  <h3>Jakość powietrza</h3>
-  <div id="sr-pow"><div class="card mut">Wczytuję…</div></div>
+  <h2>Wyłączenia prądu i powietrze</h2>
   <h3>Planowane wyłączenia prądu</h3>
   <div id="sr-prad"><div class="card mut">Wczytuję…</div></div>
+  <h3>Jakość powietrza</h3>
+  <div id="sr-pow"><div class="card mut">Wczytuję…</div></div>
 </section>
 <section class="view" id="v-lokalnie">
   <h2>Twoje pieniądze w Kobyłce</h2>
@@ -772,24 +772,27 @@ function agenda(){const u=store('ulica'),x=u&&rejonUlicy(u),H=$('#hero'),A=$('#a
 
 
 /* ===== powietrze i prąd (dane: zyciepw.pl – GIOŚ i operatorzy sieci) ===== */
-const SR_POW='https://www.zyciepw.pl/wp-json/zr/v1/powietrze',SR_PRAD='https://www.zyciepw.pl/wp-json/zdr/v1/wylaczenia?gmina=Koby%C5%82ka';let SR=null,SR_T=0;
+const SR_POW='https://www.zyciepw.pl/wp-json/zr/v1/powietrze',SR_PRAD='https://www.zyciepw.pl/wp-json/zdr/v1/wylaczenia?gmina=Koby%C5%82ka',SR_PRAD_WWW='https://www.zyciepw.pl/wylaczenia-pradu/mazowieckie/wolominski/kobylka/',SR_PRAD_POW='https://www.zyciepw.pl/wylaczenia-pradu/mazowieckie/wolominski';let SR=null,SR_T=0;
 const SR_IDX=[['Bardzo dobry','#1a9850','Dobry dzień na spacer i przewietrzenie domu.'],['Dobry','#66bd63','Możesz normalnie spędzać czas na zewnątrz.'],['Umiarkowany','#d9a400','Osoby wrażliwe: ogranicz długi wysiłek na zewnątrz.'],['Dostateczny','#f46d43','Ogranicz wysiłek na zewnątrz, szczególnie dzieci, seniorzy i osoby z astmą.'],['Zły','#d73027','Unikaj wysiłku na zewnątrz i nie wietrz długo mieszkania.'],['Bardzo zły','#7a0177','Zostań w domu, jeśli możesz. Osoby chore: miej pod ręką leki.']];
 async function srodowisko(full){if(!SR||Date.now()-SR_T>15*60e3){const [a,b]=await Promise.all([fetch(SR_POW).then(r=>r.ok?r.json():null).catch(()=>null),fetch(SR_PRAD).then(r=>r.ok?r.json():null).catch(()=>null)]);if(a||b){SR={a,b};SR_T=Date.now();}}
  const a=SR&&SR.a&&SR.a.gminy&&SR.a.gminy.kobylka&&SR.a.gminy.kobylka.w,b=SR&&SR.b,W=(b&&b.wylaczenia)||[],u=(store('ulica')||'').toLowerCase();
  const moje=o=>u&&((o.ulice||'')+' '+(o.miejsc||'')).toLowerCase().includes(u.replace(/^(ul\.|al\.)\s*/,''));
  const fd=(x,o)=>new Date(x.replace(' ','T')).toLocaleString('pl-PL',o||{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
  const blisko=W.filter(o=>!o.odwolane&&new Date(o.od.replace(' ','T'))-Date.now()<7*864e5);
- const t=$('#sr-teaser');if(t){const ix=a&&a.aktualne&&a.idx!=null?SR_IDX[a.idx]:null,mj=blisko.filter(moje);
-  if(mj.length||(ix&&a.idx>=3)||blisko.length){t.hidden=false;t.innerHTML=`<span class="ico c2">⚡</span><span class="grow"><b>${mj.length?'Wyłączenie prądu na Twojej ulicy: '+fd(mj[0].od):blisko.length?blisko.length+' '+pl(blisko.length,'planowane wyłączenie','planowane wyłączenia','planowanych wyłączeń')+' prądu w 7 dni':'Powietrze: '+ix[0].toLowerCase()}</b><small>${ix?'Jakość powietrza: '+ix[0].toLowerCase():''}</small></span>`;}else t.hidden=true;}
+ const stare=b&&b.aktualizacja&&Date.now()-new Date(b.aktualizacja.replace(' ','T'))>2*864e5;
+ const t=$('#sr-teaser');if(t){const ix=a&&a.aktualne&&a.idx!=null?SR_IDX[a.idx]:null,mj=blisko.filter(moje),pw=ix?'Jakość powietrza: '+ix[0].toLowerCase():'';
+  const glowny=mj.length?'Wyłączenie prądu na Twojej ulicy: '+fd(mj[0].od):blisko.length?blisko.length+' '+pl(blisko.length,'planowane wyłączenie','planowane wyłączenia','planowanych wyłączeń')+' prądu w Kobyłce w 7 dni':W.filter(o=>!o.odwolane).length?'Planowane wyłączenia prądu: '+W.filter(o=>!o.odwolane).length+' w Kobyłce':b?'Prąd: brak planowanych wyłączeń w Kobyłce':'Wyłączenia prądu: nie udało się sprawdzić';
+  const pod=b?(stare?'Dane mogą być nieaktualne (z '+fd(b.aktualizacja,{day:'numeric',month:'long'})+')':b.aktualizacja?'Sprawdzone '+fd(b.aktualizacja,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'')+(pw?' · '+pw:''):'Stuknij, aby zobaczyć szczegóły'+(pw?' · '+pw:'');
+  t.hidden=false;t.style.background=(mj.length||blisko.length)?'var(--warnbg)':'';t.innerHTML=`<span class="ico c2">⚡</span><span class="grow"><b>${glowny}</b><small>${pod}</small></span>`;}
  if(!full)return;
  const P=$('#sr-pow');if(!a)P.innerHTML='<div class="card mut">Nie udało się pobrać danych o powietrzu. Spróbuj później.</div>';else{const ix=a.idx!=null?SR_IDX[a.idx]:null;
   P.innerHTML=`<div class="card"><div style="display:flex;align-items:center;gap:12px"><div style="width:56px;height:56px;border-radius:50%;background:${ix?ix[1]:'#9aa3b2'};flex:none"></div><div><b style="font-size:20px">${ix?ix[0]:'Brak indeksu'}</b><div class="mut">${a.aktualne?'pomiar z '+fd(a.t,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'dane nieaktualne'}</div></div></div>${ix?`<p style="margin:10px 0 0">${ix[2]}</p>`:''}
   <div class="stat" style="margin-top:10px">${a.pm10?`<span>PM10 <b>${Math.round(a.pm10.v)}</b> µg/m³</span>`:''}${a.pm25?`<span>PM2,5 <b>${Math.round(a.pm25.v)}</b> µg/m³</span>`:''}${a.pm10&&a.pm10.avg24!=null?`<span class="z">PM10 średnio 24 h: ${Math.round(a.pm10.avg24)} (norma 50)</span>`:''}</div>
   <p class="mut" style="margin:8px 0 0">Najbliższa stacja Głównego Inspektoratu Ochrony Środowiska: ${esc(a.stacja)}, ok. ${String(a.km).replace('.',',')} km od Kobyłki. W Kobyłce nie ma państwowej stacji pomiarowej, więc odczyt pokazuje tło dla okolicy, nie Twoją ulicę.</p></div>`;}
- const D=$('#sr-prad');if(!b)D.innerHTML='<div class="card mut">Nie udało się pobrać wyłączeń prądu. Spróbuj później.</div>';else{
+ const D=$('#sr-prad');if(!b)D.innerHTML=`<div class="card">Nie udało się teraz pobrać wyłączeń prądu (brak internetu albo przerwa w serwisie). Sprawdź listę bezpośrednio: <a href="${SR_PRAD_WWW}" target="_blank" rel="noopener">wyłączenia prądu w Kobyłce na zyciepw.pl</a>.</div>`;else{
   const L=W.slice().sort((x,y)=>moje(y)-moje(x)||(x.od<y.od?-1:1));
   D.innerHTML=(L.length?L.map(o=>`<div class="card"${moje(o)?' style="border:2px solid var(--gold,#d9a400)"':''}><b>${fd(o.od)} – ${fd(o.do,{hour:'2-digit',minute:'2-digit'})}</b>${o.odwolane?' <span class="tag">odwołane</span>':''}${moje(o)?' <span class="tag">Twoja ulica</span>':''}<div>${esc(o.miejsc||'Kobyłka')}</div>${o.ulice?`<div class="mut">${esc(o.ulice)}</div>`:''}<div class="mut" style="margin-top:4px">Operator: ${esc((o.op||'').toUpperCase())}</div></div>`).join(''):`<div class="card">W Kobyłce nie ma zaplanowanych wyłączeń prądu.${u?'':' <span class="mut">Ustaw swoją ulicę w zakładce Odpady, a zaznaczę wyłączenia, które Cię dotyczą.</span>'}</div>`)+
-  `<p class="mut">Źródło: komunikaty operatorów sieci (PGE Dystrybucja i inni), zbierane codziennie przez <a href="${b.url}" target="_blank" rel="noopener">zyciepw.pl</a>${b.aktualizacja?', aktualizacja '+fd(b.aktualizacja,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):''}. Awarie zgłaszaj pod numerem 991.</p>`;}}
+  `<p class="mut">Źródło: komunikaty operatorów sieci (PGE Dystrybucja i inni), zbierane codziennie przez <a href="${b.url}" target="_blank" rel="noopener">zyciepw.pl</a>${b.aktualizacja?', aktualizacja '+fd(b.aktualizacja,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):''}.${stare?' <b>Uwaga: dane mogą być nieaktualne.</b>':''} Wyłączenia w sąsiednich gminach: <a href="${SR_PRAD_POW}" target="_blank" rel="noopener">cały powiat wołomiński</a>. Awarie zgłaszaj pod numerem 991.</p>`;}}
 /* ===== dziki ===== */
 function dzikiKontakt(){const a=(DANE&&DANE.awarie||[]).find(x=>/dzik/i.test(x.kategoria||''))||{};return{tel:a.telefon||'22 760 70 16',uw:a.uwagi||''};}
 function dzikiLista(){const L=(Array.isArray(store('dziki'))?store('dziki'):[]);$('#dz-lista').innerHTML=L.length?'<div class="card">'+L.slice(0,20).map((o,i)=>`<div class="dzr"><div class="grow"><b>${esc(o.gdzie)}</b><div class="mut">${new Date(o.kiedy).toLocaleString('pl-PL',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})} · ${esc(o.ile)}, ${esc(o.co)}${o.wyslano?' · wysłano do Urzędu':''}</div></div><button class="btn sm line" data-dzx="${i}" aria-label="Usuń obserwację">Usuń</button></div>`).join('')+(L.length>=3?`<p class="mut" style="margin:8px 0 0">Masz ${L.length} obserwacje. Powtarzające się wizyty dzików w jednym miejscu to dobry powód, by przekazać sprawę radnemu.</p><button class="btn sm" data-go="zglos" style="margin-top:8px">Przygotuj sprawę</button>`:'')+'</div>':'<div class="card mut">Nie masz jeszcze zapisanych obserwacji.</div>';
@@ -1121,7 +1124,7 @@ $('#baslider').oninput=e=>$('#batop').style.width=e.target.value+'%';
 /* ===== więcej ===== */
 function wiecej(){const aw=(DANE&&DANE.awarie)||[];$('#w-awarie').innerHTML=`<div class="card"><b>${URZAD.nazwa}</b><div class="mut">${URZAD.adres} · <a href="tel:227607000">${URZAD.tel}</a>${URZAD.email?' · '+URZAD.email:''}${URZAD.epuap?' · ePUAP: '+URZAD.epuap:''}</div></div>`+
  aw.map(a=>`<div class="card"><div class="row"><div class="grow"><b>${a.kto||a.kategoria}</b><div class="mut">${a.kategoria}${a.uwagi?' · '+a.uwagi:''}${a.www?` · <a href="${a.www}">strona</a>`:''}</div></div>${a.telefon?`<a class="btn sm" href="tel:${a.telefon.replace(/\s/g,'')}">${a.telefon}</a>`:''}</div></div>`).join('')+
- `<div class="card"><b>Alarmowy</b><div class="mut">Pogotowie, policja, straż: <a href="tel:112">112</a> · pogotowie energetyczne 991 · gazowe 992</div></div>`;
+ `<button class="card lok-teaser" data-go="srodowisko" style="box-shadow:none"><span class="ico c2">⚡</span><span class="grow"><b>Planowane wyłączenia prądu</b><small>lista dla Kobyłki z ulicami i godzinami</small></span></button>`+`<div class="card"><b>Alarmowy</b><div class="mut">Pogotowie, policja, straż: <a href="tel:112">112</a> · pogotowie energetyczne 991 · gazowe 992</div></div>`;
  if(DANE&&DANE.pszok)$('#o-pszok').innerHTML='<b>PSZOK</b><div class="mut">'+DANE.pszok+'</div>';else $('#o-pszok').innerHTML='<b>PSZOK</b><div class="mut">ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.</div>';}
 
 /* ===== start ===== */
@@ -1138,7 +1141,7 @@ async function init(){
  RADNI=(d&&d.radni&&d.radni.length)?d.radni:[{id:'edyta-zbiec',imie:'Edyta Zbieć'}];
  EVS=e.map(x=>({d:x.d,t:x.allday?'':x.t,title:x.title,desc:x.desc,kind:x.cat==='niebo'?'niebo':'miasto',allday:x.allday,alarm:x.alarm?('-'+x.alarm).slice(1):null}));
  if(d&&d.wydarzenia)EVS=EVS.concat(d.wydarzenia.map(x=>({d:x.data,t:x.godzina||'',tDo:x.godzina_do||'',dDo:x.data_do||'',title:'🎭 '+x.tytul,desc:x.opis||'',miejsce:x.miejsce||'',adres:x.adres||'',org:x.organizator||'',wstep:x.wstep||'',zapisy:x.zapisy||'',zapisyUrl:x.zapisy_url||'',dla:x.dla_kogo||'',kat:x.kategoria||'',img:x.obraz||'',url:x.url||x.zrodlo,kind:'miasto'})));
- cats();odpady();kalendarz();wiecej();firmy();renderTerminy();renderUrzad();renderRada();adresMenu();agenda();(async()=>{try{if(store('ulica')){if(!UGEO)UGEO=await fetch('ulice_geo.json').then(r=>r.json());await dzWczytaj();}}catch(e){}})();skyTick();setInterval(skyTick,60000);
+ cats();odpady();kalendarz();wiecej();firmy();renderTerminy();renderUrzad();renderRada();adresMenu();agenda();srodowisko(false);(async()=>{try{if(store('ulica')){if(!UGEO)UGEO=await fetch('ulice_geo.json').then(r=>r.json());await dzWczytaj();}}catch(e){}})();skyTick();setInterval(skyTick,60000);
  const zap=store('dane');if(zap){$('#z-imie').value=zap.imie||'';$('#z-adres').value=zap.adres||'';$('#z-kontakt').value=zap.kontakt||'';}
  {const v=store('sprawy');SPRAWY=Array.isArray(v)?v.filter(x=>x&&typeof x==='object'&&x.id&&typeof x.opis==='string'):[];if(typeof store('ulica')!=='string')store('ulica',null);}renderSprawy();
  const h=(location.hash||'').slice(1);const md=store('mojdzien');if(md){$('#my-d').value=md[0];$('#my-t').value=md[1];}
