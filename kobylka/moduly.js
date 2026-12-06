@@ -367,6 +367,7 @@ async function budzetInit(){
  const P=B.procedura||{};
  box.innerHTML=`<h2>Budżet miasta ${E(B.rok)}</h2>
  <p class="mut">Skąd Kobyłka ma pieniądze i na co je wydaje. Liczby z uchwały budżetowej${B.uchwala&&B.uchwala.url?` (<a href="${E(B.uchwala.url)}" target="_blank" rel="noopener">źródło w BIP</a>)`:''}.</p>
+ ${B.projekt_nastepny?`<div class="card" style="border-left:4px solid #d9a400"><b>Projekt budżetu na ${E(B.projekt_nastepny.rok)} jest już w BIP</b><div class="mut">${E(B.projekt_nastepny.zarzadzenie)}, opublikowany ${new Date(B.projekt_nastepny.opublikowano).toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'})}. Rada uchwala budżet do 31 stycznia. <a href="${E(B.projekt_nastepny.url)}" target="_blank" rel="noopener">Zobacz w BIP</a>.${B.projekt_nastepny.uwaga?' '+E(B.projekt_nastepny.uwaga):''}</div></div>`:''}
  <div class="bhero"><div><small>Miasto wyda w ${E(B.rok)} r.</small><b>${mln(W)}</b>${lm?`<span>to około ${zl(Math.round(W/lm/10)*10)} zł na jednego mieszkańca, czyli ${zl(Math.round(W/lm/12/10)*10)} zł miesięcznie</span>`:''}</div></div>
  <div class="btiles"><div><small>Dochody</small><b>${mln(D)}</b></div><div><small>Wydatki</small><b>${mln(W)}</b></div><div class="${wyn<0?'minus':'plus'}"><small>${wyn<0?'Deficyt':'Nadwyżka'}</small><b>${mln(Math.abs(wyn))}</b></div></div>
  ${wyn<0?`<p class="mut" style="margin:6px 2px 0">Deficyt oznacza, że miasto wydaje więcej, niż zarabia. Różnicę pokrywa z kredytów, obligacji albo oszczędności z poprzednich lat.</p>`:''}
