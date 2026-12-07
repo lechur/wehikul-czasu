@@ -35,7 +35,7 @@ nav a{flex:none;color:var(--mist);text-decoration:none;font-weight:500;font-size
 nav a:hover,nav a:focus-visible{color:var(--bone);border-color:var(--line)}
 </style>
 <nav aria-label="Wróżby"><div>
-<a href="#karta-dnia">Karta dnia</a><a href="#tak-nie">Tarot tak/nie</a><a href="#trzy-karty">Trzy karty</a><a href="#numerologia">Numerologia</a><a href="#astrologia">Astrologia</a><a href="#kula">Kula</a><a href="#godziny">Godziny lustrzane</a>
+<a href="#karta-dnia">Karta dnia</a><a href="#tak-nie">Tarot tak/nie</a><a href="#trzy-karty">Trzy karty</a><a href="#pelny-rozklad" style="color:var(--brass)">Krzyż celtycki</a><a href="#numerologia">Numerologia</a><a href="#astrologia">Astrologia</a><a href="#kula">Kula</a><a href="#godziny">Godziny lustrzane</a>
 </div></nav>
 
 <style>
@@ -120,6 +120,36 @@ input[type=text],input[type=date],select{background:var(--ink);border:1px solid 
 label{font-size:15px;color:var(--mist);display:block;margin-bottom:4px}
 .field{flex:1 1 200px;min-width:0}.field input{width:100%}
 </style>
+<style>
+.ten{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:26px}
+.ten>div{min-width:0;text-align:center}
+.ten .card{width:100%;display:block;cursor:default}
+.ten small{display:block;font:700 11px var(--body);color:var(--brass);margin-bottom:4px}
+.ten .lock .card{filter:saturate(.4) brightness(.55)}
+#fullRead>div{margin-top:16px}#fullRead>div:has(.lk){margin-top:8px}
+#fullRead h3{font-size:22px;font-style:italic}
+#fullRead small{color:var(--brass);font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase}
+#fullRead .lk{color:var(--mist);filter:blur(4px);user-select:none}
+.pay{margin-top:24px;padding:20px;border:1px solid var(--brass);border-radius:16px;background:rgba(17,37,42,.85)}
+.pay b{font:italic 400 26px/1.15 var(--display);display:block;margin-bottom:6px}
+.note{color:var(--mist);font-size:15px;margin-top:10px}
+.ovl{position:fixed;inset:0;z-index:20;background:radial-gradient(circle at 50% 30%,#16343a,#0a1416 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;overflow:auto}
+.ovl[hidden]{display:none}
+.ovl .x{position:absolute;top:12px;right:14px;background:none;border:1px solid var(--line);border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer}
+#shImg{max-height:62vh;max-width:100%;border-radius:12px;border:1px solid var(--line)}
+#stName{font-size:clamp(34px,10vw,54px);font-style:italic;min-height:1.2em}
+#stKw{color:var(--brass);font-weight:500;min-height:1.5em}
+</style>
+<section id="pelny-rozklad">
+<p class="eyebrow">Rozkład pogłębiony</p>
+<h2>Krzyż celtycki</h2>
+<p class="lead">Dziesięć kart na jedną ważną sprawę: skąd się wzięła, co ją blokuje i dokąd zmierza. Trzy pierwsze karty odkrywasz bezpłatnie.</p>
+<div class="row"><input type="text" id="fQ" placeholder="O jaką sprawę pytasz?" aria-label="Twoja sprawa"><button class="btn" id="fBtn">Rozłóż karty</button></div>
+<div class="ten" id="ten"></div>
+<div id="fullRead"></div>
+<div class="pay" id="pay" hidden><b>Odkryj pozostałe 7 kart i podsumowanie</b><p class="lead">Zobaczysz najbliższą przyszłość, wpływ otoczenia, swoje nadzieje i obawy oraz wynik sprawy.</p><div class="row"><button class="btn" id="payBtn"></button></div><p class="note" id="payNote"></p></div>
+</section>
+
 <section id="numerologia">
 <p class="eyebrow">Liczby z daty urodzenia</p>
 <h2>Numerologia</h2>
@@ -177,18 +207,24 @@ background:radial-gradient(circle at 34% 28%,#3f6f78 0,#16343a 38%,#071012 78%);
 .soon span{color:var(--mist);font-size:16px}
 footer{position:relative;max-width:760px;margin:0 auto;padding:24px 20px 60px;color:var(--mist);font-size:15px;border-top:1px solid var(--line)}
 </style>
-<section id="wkrotce">
-<p class="eyebrow">W przygotowaniu</p>
-<h2>Wkrótce</h2>
-<div class="soon">
-<div><b>Pełna talia 78 kart</b><span>Małe Arkana i rozkład krzyża celtyckiego.</span></div>
-<div><b>Portret numerologiczny</b><span>Rozbudowana analiza daty i imienia do pobrania.</span></div>
-<div><b>Karta dnia na e-mail</b><span>Codzienna karta i faza Księżyca każdego ranka.</span></div>
-</div>
+<section id="newsletter">
+<p class="eyebrow">Codziennie rano</p>
+<h2>Karta dnia na e-mail</h2>
+<p class="lead">Jedna karta i faza Księżyca w Twojej skrzynce każdego ranka.</p>
+<form class="row" id="nlForm" method="post" target="_blank"><input type="email" id="nlMail" required placeholder="Twój e-mail" aria-label="Adres e-mail" style="flex:1 1 200px;min-width:0;background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 14px"><button class="btn">Zapisz mnie</button></form>
+<p class="note" id="nlNote"></p>
 </section>
-<footer>Wróżnia ma charakter rozrywkowy. Treści nie zastępują porady lekarza, prawnika, psychologa ani doradcy finansowego. Ważne decyzje podejmuj samodzielnie.</footer>
+<footer>Wróżnia ma charakter rozrywkowy. Treści nie zastępują porady lekarza, prawnika, psychologa ani doradcy finansowego. Ważne decyzje podejmuj samodzielnie.<br><a href="#studio" id="stOpen" style="color:var(--brass)">Tryb nagrywania na TikTok i Instagram</a></footer>
+
+<div class="ovl" id="shareBox" hidden><button class="x" id="shX" aria-label="Zamknij">×</button><img id="shImg" alt="Karta dnia jako obraz na Stories"><div class="row" style="justify-content:center;margin-top:0"><button class="btn" id="shGo">Udostępnij</button><a class="btn ghost" id="shDl" download="karta-dnia.png" style="text-decoration:none">Pobierz</a></div><p class="note">Możesz też przytrzymać obraz i zapisać go w galerii.</p></div>
+<div class="ovl" id="studio" hidden><button class="x" id="stX" aria-label="Zamknij">×</button><p class="eyebrow">Wróżnia · karta dla Ciebie</p><div id="stCard"></div><h3 id="stName"></h3><p id="stKw"></p><p class="hint" id="stHint"></p></div>
 
 <script>
+/* USTAWIENIA: uzupełnij, gdy konta będą gotowe.
+   platnosc: link do płatności (np. Stripe Payment Link). Po opłaceniu ma wracać na adres strony z dopiskiem ?kod=TWOJ_KOD
+   kod: to samo słowo, które jest w adresie powrotu. zapisy: adres formularza z narzędzia do newslettera, zapisyPole: nazwa pola e-mail.
+   adres: adres strony drukowany na obrazach do Stories. */
+const CFG={platnosc:"",kod:"",cena:"29\u00a0zł",zapisy:"",zapisyPole:"email",adres:""};
 const $=id=>document.getElementById(id), R=n=>Math.floor(Math.random()*n);
 const ROM=["0","I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX","XXI"];
 const GL="♅☿☽♀♈♉♊♋♌♍♃♎♆♏♐♑♂♒♓☉♇♄";
@@ -263,7 +299,7 @@ const fan=$("fan");
 for(let k=0;k<7;k++){const b=mkCard();b.style.setProperty("--r",(k-3)*11+"deg");b.onclick=()=>pickDay(b);fan.append(b)}
 function showDay(b,d){reveal(b,d.i,d.rev);b.classList.add("pick");fan.classList.add("done");const c=T[d.i];
 $("fanHint").textContent="Twoja karta na dziś. Jutro czeka nowa.";
-const r=$("dayRead");r.hidden=false;r.innerHTML=`<h3>${c.n}${revTag(d.rev)}</h3><p class="kw">${c.k}</p><p>${d.rev?c.r:c.u}</p><p class="love">W miłości: ${c.l}</p>`}
+const r=$("dayRead");r.hidden=false;r.innerHTML=`<h3>${c.n}${revTag(d.rev)}</h3><p class="kw">${c.k}</p><p>${d.rev?c.r:c.u}</p><p class="love">W miłości: ${c.l}</p><div class="row"><button class="btn ghost" id="shareBtn">Zapisz kartę jako obraz na Stories</button></div>`;$("shareBtn").onclick=()=>shareCard(d)}
 function pickDay(b){const d=draw(1)[0];try{localStorage.setItem("wroznia-dzien",JSON.stringify({k:dkey,...d}))}catch(e){}showDay(b,d)}
 try{const s=JSON.parse(localStorage.getItem("wroznia-dzien")||"null");if(s&&s.k===dkey)showDay(fan.children[3],s)}catch(e){}
 
@@ -284,6 +320,52 @@ const t=topic==="u"?(d.rev?c.r:c.u):(d.rev?"Energia tej karty jest przyblokowana
 return `<div><small>${POS[k]}</small><h3>${c.n}${revTag(d.rev)}</h3><p>${t}</p></div>`}).join("")}
 $("topic").onclick=e=>{const b=e.target.closest("button");if(!b)return;topic=b.dataset.t;[...$("topic").children].forEach(x=>x.setAttribute("aria-pressed",x===b));readTri()};
 $("triNew").onclick=layTri;layTri();
+
+/* Krzyż celtycki (płatny) */
+const FP=["Sytuacja","Wyzwanie","Korzenie sprawy","Przeszłość","Możliwy cel","Najbliższa przyszłość","Ty w tej sprawie","Otoczenie","Nadzieje i obawy","Wynik"],esc=t=>t.replace(/[<>&"]/g,"");
+let full=null;
+const saveFull=()=>{try{localStorage.setItem("wroznia-pelny",JSON.stringify(full))}catch(e){}};
+function summary(){const o=full.c[9],rv=full.c.filter(d=>d.rev).length;
+return `<div class="pay"><b>Podsumowanie</b><p>Sedno sprawy pokazuje karta ${T[full.c[0].i].n}, a największą przeszkodą jest ${T[full.c[1].i].n}. ${rv>=4?"Odwróconych kart jest "+rv+", więc sprawa wymaga cierpliwości i rozwiązywania blokad po kolei.":"Większość kart wyszła w pozycji prostej, więc sprawa toczy się bez większych zatorów."} Twoja rola w tej sprawie: ${T[full.c[6].i].k}. Karta wyniku to ${T[o.i].n}. ${o.rev?T[o.i].r:T[o.i].u}</p></div>`}
+function renderFull(anim){const g=$("ten");g.innerHTML="";
+FP.forEach((p,k)=>{const w=document.createElement("div"),open=full&&(k<3||full.paid);w.className=open?"":"lock";w.innerHTML=`<small>${k+1}</small>`;const b=mkCard();b.tabIndex=-1;w.append(b);g.append(w);if(open)setTimeout(()=>reveal(b,full.c[k].i,full.c[k].rev),anim?200+k*220:0)});
+if(!full){$("fullRead").innerHTML="";$("pay").hidden=true;return}
+$("fullRead").innerHTML=(full.q?`<p class="lead" style="margin-top:18px">„${esc(full.q)}”</p>`:"")+FP.map((p,k)=>{const d=full.c[k],c=T[d.i];return k<3||full.paid?`<div><small>${k+1}. ${p}</small><h3>${c.n}${revTag(d.rev)}</h3><p>${d.rev?c.r:c.u}</p></div>`:`<div><small>${k+1}. ${p}</small><p class="lk" aria-hidden="true">Opis tej karty czeka zakryty.</p></div>`}).join("")+(full.paid?summary():"");
+$("pay").hidden=!!full.paid}
+$("payBtn").textContent="Odblokuj pełny rozkład za "+CFG.cena;
+$("fBtn").onclick=()=>{full={q:$("fQ").value.trim(),c:draw(10),paid:false};saveFull();$("payNote").textContent="";renderFull(true)};
+$("payBtn").onclick=()=>{if(CFG.platnosc){saveFull();location.href=CFG.platnosc;return}
+$("payNote").innerHTML='Płatności nie są jeszcze włączone. <button class="btn ghost" id="payTest" style="padding:6px 12px;margin:6px 0 0">Tryb testowy: pokaż całość</button>';$("payTest").onclick=()=>{full.paid=true;saveFull();renderFull(true)}};
+try{full=JSON.parse(localStorage.getItem("wroznia-pelny")||"null")}catch(e){}
+try{if(CFG.kod&&full&&new URLSearchParams(location.search).get("kod")===CFG.kod){full.paid=true;saveFull();history.replaceState(null,"",location.pathname+"#pelny-rozklad")}}catch(e){}
+renderFull(false);
+
+/* Newsletter */
+if(CFG.zapisy){$("nlForm").action=CFG.zapisy;$("nlMail").name=CFG.zapisyPole}
+$("nlForm").onsubmit=e=>{if(!CFG.zapisy){e.preventDefault();$("nlNote").textContent="Zapisy ruszą wkrótce. Twój adres nie został nigdzie zapisany."}else $("nlNote").textContent="Dziękujemy. Sprawdź skrzynkę i potwierdź zapis."};
+
+/* Obraz 9:16 na Stories / TikTok */
+let shBlob=null;
+async function shareCard(d){const c=T[d.i],W=1080,H=1920,cv=document.createElement("canvas");cv.width=W;cv.height=H;const x=cv.getContext("2d");
+x.fillStyle="#0a1416";x.fillRect(0,0,W,H);const gr=x.createRadialGradient(W/2,900,100,W/2,900,1100);gr.addColorStop(0,"#1a3d44");gr.addColorStop(1,"#0a1416");x.fillStyle=gr;x.fillRect(0,0,W,H);
+for(let k=0;k<150;k++){x.globalAlpha=.25+Math.random()*.6;x.fillStyle=Math.random()<.15?"#d6ad52":"#cfe0dc";x.beginPath();x.arc(Math.random()*W,Math.random()*H,Math.random()*3+1,0,7);x.fill()}x.globalAlpha=1;
+try{await document.fonts.ready}catch(e){}
+const img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=no;img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(faceSVG(d.i,d.rev).replace("<svg ",'<svg width="640" height="1024" '))});
+x.textAlign="center";x.fillStyle="#d6ad52";x.font="700 34px 'Alegreya Sans',sans-serif";x.fillText(now.toLocaleDateString("pl-PL",{day:"numeric",month:"long",year:"numeric"}).toUpperCase().split("").join(" "),W/2,220);
+x.fillStyle="#efe4cc";x.font="italic 400 120px 'Bodoni Moda',Didot,serif";x.fillText("Karta dnia",W/2,350);
+x.shadowColor="rgba(0,0,0,.6)";x.shadowBlur=70;x.drawImage(img,(W-640)/2,430,640,1024);x.shadowBlur=0;
+x.font="italic 400 92px 'Bodoni Moda',Didot,serif";x.fillText(c.n+(d.rev?" (odwrócona)":""),W/2,1590,980);
+x.fillStyle="#d6ad52";x.font="500 42px 'Alegreya Sans',sans-serif";x.fillText(c.k,W/2,1660,980);
+x.fillStyle="#93aaa6";x.font="italic 400 56px 'Bodoni Moda',Didot,serif";x.fillText("Wróżnia"+(CFG.adres?"  ·  "+CFG.adres:""),W/2,1800,980);
+shBlob=await new Promise(r=>cv.toBlob(r,"image/png"));const u=URL.createObjectURL(shBlob);$("shImg").src=u;$("shDl").href=u;
+const f=new File([shBlob],"karta-dnia.png",{type:"image/png"});$("shGo").hidden=!(navigator.canShare&&navigator.canShare({files:[f]}));
+$("shGo").onclick=()=>navigator.share({files:[f],title:"Moja karta dnia"}).catch(()=>{});$("shareBox").hidden=false}
+$("shX").onclick=()=>$("shareBox").hidden=true;
+
+/* Tryb nagrywania */
+function stNew(){const h=$("stCard");h.innerHTML="";const b=mkCard();b.style.setProperty("--cw","min(64vw,300px)");h.append(b);$("stName").textContent="";$("stKw").textContent="";$("stHint").textContent="Dotknij karty";let d=null;
+b.onclick=()=>{if(d)return stNew();d=draw(1)[0];reveal(b,d.i,d.rev);setTimeout(()=>{$("stName").innerHTML=T[d.i].n+revTag(d.rev);$("stKw").textContent=T[d.i].k;$("stHint").textContent="Dotknij, aby wylosować kolejną"},700)}}
+$("stOpen").onclick=e=>{e.preventDefault();$("studio").hidden=false;stNew()};$("stX").onclick=()=>$("studio").hidden=true;
 
 /* Numerologia */
 const red=(n,m)=>{while(n>9&&!(m&&(n===11||n===22||n===33)))n=String(n).split("").reduce((a,b)=>a+ +b,0);return n};
