@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wróżnia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: nocny gabinet wróżki. Mosiądz i kość na głębokiej morskiej czerni, jeden żarzący się akcent. Jedna kolumna, talia jako bohater. */
+:root{--night:#0a1416;--ink:#11252a;--line:#25434a;--bone:#efe4cc;--mist:#93aaa6;--brass:#d6ad52;--ember:#e5623f;
+--display:"Bodoni Moda","Didot","Times New Roman",serif;--body:"Alegreya Sans","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--bone);font:400 18px/1.55 var(--body);overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+section{position:relative;max-width:760px;margin:0 auto;padding:56px 20px;scroll-margin-top:56px}
+.eyebrow{font:700 13px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.lead{color:var(--mist);max-width:60ch}
+.btn{background:var(--brass);color:#1a1405;border:0;border-radius:999px;padding:12px 22px;font-weight:700;cursor:pointer}
+.btn.ghost{background:none;color:var(--bone);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none"></canvas>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(10,20,22,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:760px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;color:var(--mist);text-decoration:none;font-weight:500;font-size:16px;padding:6px 12px;border-radius:999px;border:1px solid transparent}
+nav a:hover,nav a:focus-visible{color:var(--bone);border-color:var(--line)}
+</style>
+<nav aria-label="Wróżby"><div>
+<a href="#karta-dnia">Karta dnia</a><a href="#tak-nie">Tarot tak/nie</a><a href="#trzy-karty">Trzy karty</a><a href="#numerologia">Numerologia</a><a href="#astrologia">Astrologia</a><a href="#kula">Kula</a><a href="#godziny">Godziny lustrzane</a>
+</div></nav>
+
+<style>
+#karta-dnia{padding-top:40px;text-align:left}
+#karta-dnia h1{font-size:clamp(64px,19vw,150px);line-height:.86;font-style:italic;letter-spacing:-.02em;margin:10px 0 14px}
+#karta-dnia h1 span{color:var(--brass)}
+.card{width:var(--cw,112px);aspect-ratio:5/8;perspective:900px;background:none;border:0;padding:0;cursor:pointer;flex:none}
+.card .in{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card.open .in{transform:rotateY(180deg)}
+.card .bk,.card .fr{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:9px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.55)}
+.card .fr{transform:rotateY(180deg)}
+.card .fr.rev svg{transform:rotate(180deg)}
+.card svg{display:block;width:100%;height:100%}
+.fan{position:relative;height:300px;margin:34px 0 8px}
+.fan .card{position:absolute;left:50%;bottom:20px;margin-left:calc(var(--cw,112px)/-2);transform-origin:50% 135%;transform:rotate(var(--r));transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .6s}
+.fan .card:hover{transform:rotate(var(--r)) translateY(-12px)}
+.fan.done .card{opacity:.16;pointer-events:none}
+.fan.done .card.pick{opacity:1;transform:rotate(0) translateY(-34px) scale(1.32);z-index:3}
+.read{border-left:2px solid var(--brass);padding:4px 0 4px 18px;margin-top:22px}
+.read h3{font-size:30px;font-style:italic}
+.read .kw{color:var(--brass);font-weight:500;margin:2px 0 10px}
+.read p+p{margin-top:8px}
+.read .love{color:var(--mist)}
+.hint{color:var(--mist);font-size:16px;text-align:center}
+</style>
+<section id="karta-dnia">
+<p class="eyebrow" id="today"></p>
+<h1>Wróż<span>nia</span></h1>
+<p class="lead">Tarot, liczby i gwiazdy w jednym miejscu. Pomyśl o dzisiejszym dniu i wybierz jedną kartę z talii.</p>
+<div class="fan" id="fan"></div>
+<p class="hint" id="fanHint">Dotknij karty, która Cię przyciąga</p>
+<div class="read" id="dayRead" hidden></div>
+</section>
+
+<style>
+h2{font-size:clamp(38px,9vw,60px);line-height:1;font-style:italic;margin:10px 0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px}
+input[type=text],input[type=date],select{background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0;flex:1 1 200px}
+.stage{display:flex;gap:22px;align-items:flex-start;margin-top:28px;flex-wrap:wrap}
+.verdict{font:400 clamp(52px,15vw,96px)/.9 var(--display);font-style:italic;color:var(--brass);min-height:1em}
+.verdict.nie{color:var(--ember)}.verdict.moze{color:var(--mist)}
+.stage .txt{flex:1 1 240px;min-width:0}
+</style>
+<section id="tak-nie">
+<p class="eyebrow">Jedno pytanie, jedna karta</p>
+<h2>Tarot tak czy nie</h2>
+<p class="lead">Zadaj pytanie zamknięte, czyli takie, na które da się odpowiedzieć tak albo nie. Skup się na nim przez chwilę.</p>
+<div class="row"><input type="text" id="ynQ" placeholder="Np. Czy przyjąć tę propozycję?" aria-label="Twoje pytanie"><button class="btn" id="ynBtn">Odkryj kartę</button></div>
+<div class="stage"><div id="ynCard"></div><div class="txt"><div class="verdict" id="ynV"></div><div id="ynT" class="lead">Karta czeka zakryta.</div></div></div>
+</section>
+
+<style>
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-top:20px}
+.seg button{background:none;border:0;border-radius:999px;padding:8px 16px;cursor:pointer;color:var(--mist)}
+.seg button[aria-pressed=true]{background:var(--bone);color:#101a1c;font-weight:700}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.three>div{min-width:0;text-align:center}
+.three .card{width:100%;max-width:150px;margin:0 auto;display:block}
+.three .pos{font:700 12px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:10px}
+#triRead>div{margin-top:18px}
+#triRead h3{font-size:24px;font-style:italic}
+#triRead small{color:var(--brass);font:700 12px var(--body);letter-spacing:.16em;text-transform:uppercase}
+</style>
+<section id="trzy-karty">
+<p class="eyebrow">Rozkład</p>
+<h2>Trzy karty</h2>
+<p class="lead">Przeszłość, teraźniejszość, przyszłość. Wybierz temat i odkrywaj karty po kolei.</p>
+<div class="seg" id="topic" role="group" aria-label="Temat rozkładu"><button aria-pressed="true" data-t="u">Ogólny</button><button aria-pressed="false" data-t="l">Miłość</button><button aria-pressed="false" data-t="w">Praca</button></div>
+<div class="three" id="tri"></div>
+<div id="triRead"></div>
+<div class="row"><button class="btn ghost" id="triNew">Potasuj i rozłóż od nowa</button></div>
+</section>
+
+<style>
+.num{display:flex;gap:20px;align-items:flex-start;margin-top:26px;flex-wrap:wrap}
+.big{font:400 clamp(110px,30vw,180px)/.8 var(--display);color:var(--brass);min-width:1.1ch;font-variant-numeric:lining-nums}
+.num .txt{flex:1 1 260px;min-width:0}
+.num h3{font-size:28px;font-style:italic;margin-bottom:6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px}
+.facts div{background:var(--ink);padding:14px 16px}
+.facts b{display:block;font:400 26px/1.1 var(--display);color:var(--bone)}
+.facts span{color:var(--mist);font-size:15px}
+label{font-size:15px;color:var(--mist);display:block;margin-bottom:4px}
+.field{flex:1 1 200px;min-width:0}.field input{width:100%}
+</style>
+<section id="numerologia">
+<p class="eyebrow">Liczby z daty urodzenia</p>
+<h2>Numerologia</h2>
+<p class="lead">Podaj datę urodzenia, a policzę Twoją liczbę drogi życia i rok osobisty. Imię i nazwisko dodaje liczbę ekspresji.</p>
+<div class="row" style="align-items:flex-end"><div class="field"><label for="nDate">Data urodzenia</label><input type="date" id="nDate"></div><div class="field"><label for="nName">Imię i nazwisko (opcjonalnie)</label><input type="text" id="nName" autocomplete="name"></div><button class="btn" id="nBtn">Oblicz</button></div>
+<div class="num"><div class="big" id="nBig"></div><div class="txt"><p class="eyebrow" id="nLabel"></p><h3 id="nTitle"></h3><p id="nText"></p></div></div>
+<div class="facts" id="nFacts"></div>
+</section>
+
+<style>
+.signs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:22px}
+.signs button{background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 2px;cursor:pointer;min-width:0;font-size:12px;color:var(--mist)}
+.signs button i{display:block;font:400 26px/1.1 serif;font-style:normal;color:var(--bone)}
+.signs button[aria-pressed=true]{border-color:var(--brass);color:var(--brass)}
+.signs button[aria-pressed=true] i{color:var(--brass)}
+.moon{display:flex;gap:18px;align-items:center;margin-top:24px;padding:16px;border:1px solid var(--line);border-radius:14px;background:rgba(17,37,42,.7)}
+.moon svg{width:84px;height:84px;flex:none}
+.moon b{font:400 26px/1.1 var(--display);font-style:italic;display:block}
+#zHead{font-size:34px;font-style:italic;margin-top:26px}
+.match{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.bar{height:8px;border-radius:9px;background:var(--ink);overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ember),var(--brass));transition:width .8s}
+</style>
+<section id="astrologia">
+<p class="eyebrow">Niebo na dziś</p>
+<h2>Astrologia</h2>
+<p class="lead">Wybierz swój znak. Faza Księżyca jest liczona na bieżąco dla dzisiejszej daty.</p>
+<div class="moon"><div id="moonSvg"></div><div><span class="eyebrow">Księżyc dziś</span><b id="moonName"></b><span id="moonTxt" class="lead"></span></div></div>
+<div class="signs" id="signs" role="group" aria-label="Znak zodiaku"></div>
+<h3 id="zHead"></h3>
+<div class="facts" id="zFacts"></div>
+<p id="zDay" style="margin-top:16px"></p>
+<div class="match"><p class="eyebrow">Dopasowanie znaków</p><div class="row"><select id="zB" aria-label="Znak drugiej osoby"></select></div><div class="bar"><i id="mBar" style="width:0"></i></div><p id="mTxt"></p></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+#ball{width:190px;height:190px;border-radius:50%;border:0;cursor:pointer;margin:24px auto 0;display:grid;place-items:center;padding:30px;text-align:center;
+background:radial-gradient(circle at 34% 28%,#3f6f78 0,#16343a 38%,#071012 78%);box-shadow:inset 0 0 40px rgba(214,173,82,.25),0 0 60px rgba(63,111,120,.35);font:italic 400 22px/1.15 var(--display);color:var(--bone)}
+#ball.shake{animation:shake .6s}
+@keyframes shake{20%{transform:translateX(-9px) rotate(-4deg)}40%{transform:translateX(9px) rotate(4deg)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips button{background:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font-variant-numeric:tabular-nums}
+.chips button[aria-pressed=true]{border-color:var(--brass);color:var(--brass)}
+</style>
+<section id="kula" style="max-width:860px"><div class="two">
+<div><p class="eyebrow">Szybka odpowiedź</p><h2>Magiczna kula</h2><p class="lead">Pomyśl pytanie i potrząśnij kulą.</p><button id="ball" aria-live="polite">Dotknij</button></div>
+<div id="godziny" style="scroll-margin-top:70px"><p class="eyebrow">Liczby anielskie</p><h2>Godziny lustrzane</h2><p class="lead">Widzisz na zegarze powtarzające się cyfry? Sprawdź, co mówi tradycja.</p><div class="chips" id="hrs"></div><p id="hrTxt" style="margin-top:16px"></p></div>
+</div></section>
+
+<style>
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.soon div{border:1px dashed var(--line);border-radius:14px;padding:16px}
+.soon b{font:italic 400 22px/1.15 var(--display);display:block;margin-bottom:4px}
+.soon span{color:var(--mist);font-size:16px}
+footer{position:relative;max-width:760px;margin:0 auto;padding:24px 20px 60px;color:var(--mist);font-size:15px;border-top:1px solid var(--line)}
+</style>
+<section id="wkrotce">
+<p class="eyebrow">W przygotowaniu</p>
+<h2>Wkrótce</h2>
+<div class="soon">
+<div><b>Pełna talia 78 kart</b><span>Małe Arkana i rozkład krzyża celtyckiego.</span></div>
+<div><b>Portret numerologiczny</b><span>Rozbudowana analiza daty i imienia do pobrania.</span></div>
+<div><b>Karta dnia na e-mail</b><span>Codzienna karta i faza Księżyca każdego ranka.</span></div>
+</div>
+</section>
+<footer>Wróżnia ma charakter rozrywkowy. Treści nie zastępują porady lekarza, prawnika, psychologa ani doradcy finansowego. Ważne decyzje podejmuj samodzielnie.</footer>
+
+<script>
+const $=id=>document.getElementById(id), R=n=>Math.floor(Math.random()*n);
+const ROM=["0","I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX","XXI"];
+const GL="♅☿☽♀♈♉♊♋♌♍♃♎♆♏♐♑♂♒♓☉♇♄";
+// n: nazwa, k: słowa klucze, u: prosta, r: odwrócona, l: miłość, w: praca, y: 1 tak / 0 może / -1 nie
+const T=[
+{n:"Głupiec",k:"początek, spontaniczność, zaufanie",u:"Czas zrobić krok w nieznane. Nie masz wszystkich odpowiedzi i nie musisz ich mieć.",r:"Uważaj na pochopność. Entuzjazm bez planu może Cię dziś kosztować.",l:"Świeża znajomość albo nowy rozdział w związku. Pozwól sobie na lekkość.",w:"Dobry moment na nowy projekt lub zmianę kierunku.",y:1},
+{n:"Mag",k:"sprawczość, talent, działanie",u:"Masz w rękach wszystko, czego potrzebujesz. Zacznij działać zamiast planować.",r:"Rozproszona energia albo czyjeś gładkie słowa bez pokrycia.",l:"Inicjatywa należy do Ciebie. Powiedz wprost, czego chcesz.",w:"Twoje umiejętności są zauważane. Negocjuj, prezentuj, sprzedawaj.",y:1},
+{n:"Kapłanka",k:"intuicja, tajemnica, cisza",u:"Odpowiedź już w Tobie jest. Posłuchaj przeczucia, zanim zapytasz innych.",r:"Zagłuszasz własny głos albo ktoś nie mówi Ci wszystkiego.",l:"Uczucia dojrzewają po cichu. Nie przyspieszaj wyznań.",w:"Obserwuj i zbieraj informacje. Jeszcze nie czas odkrywać karty.",y:0},
+{n:"Cesarzowa",k:"obfitość, czułość, wzrost",u:"To, o co dbasz, rośnie. Otocz się pięknem i pozwól sobie na przyjemność.",r:"Dajesz innym więcej niż sobie. Zadbaj o własne potrzeby.",l:"Ciepło, zmysłowość, troska. Bardzo dobra karta dla związków.",w:"Projekty dojrzewają i zaczynają przynosić owoce.",y:1},
+{n:"Cesarz",k:"struktura, stabilność, odpowiedzialność",u:"Postaw granice i trzymaj się planu. Porządek daje Ci dziś siłę.",r:"Sztywność albo walka o kontrolę. Sprawdź, gdzie warto odpuścić.",l:"Stałość i lojalność. Mniej słów, więcej konkretnych czynów.",w:"Czas na decyzje, budżet i jasny podział ról.",y:1},
+{n:"Kapłan",k:"tradycja, nauka, mentor",u:"Skorzystaj ze sprawdzonych dróg. Dobra rada od kogoś doświadczonego jest w zasięgu ręki.",r:"Cudze zasady przestają do Ciebie pasować. Możesz iść po swojemu.",l:"Wspólne wartości i poważne zamiary. Rozmowa o przyszłości.",w:"Szkolenie, certyfikat, formalna ścieżka. Ucz się od lepszych.",y:0},
+{n:"Kochankowie",k:"wybór serca, więź, zgodność",u:"Ważny wybór, w którym liczy się to, co naprawdę czujesz. Bądź w zgodzie ze sobą.",r:"Rozdarcie między sercem a rozsądkiem. Nie decyduj z lęku.",l:"Silne przyciąganie i prawdziwa bliskość. Jedna z najlepszych kart miłości.",w:"Współpraca oparta na wspólnych wartościach. Wybierz ludzi, nie tylko stawkę.",y:1},
+{n:"Rydwan",k:"determinacja, zwycięstwo, ruch",u:"Wiesz, dokąd jedziesz. Trzymaj lejce mocno, a dowieziesz to do końca.",r:"Pęd bez kierunku. Zatrzymaj się i sprawdź mapę.",l:"Związek nabiera tempa. Wspólny wyjazd lub odważna decyzja.",w:"Awans, wygrany przetarg, domknięty projekt. Nie zwalniaj.",y:1},
+{n:"Moc",k:"odwaga, łagodność, cierpliwość",u:"Siła, której dziś potrzebujesz, jest spokojna. Opanowanie wygrywa z naciskiem.",r:"Zwątpienie w siebie. Przypomnij sobie, ile już udało Ci się udźwignąć.",l:"Czułość oswaja lęki. Okaż cierpliwość sobie i drugiej osobie.",w:"Wytrwałość przynosi efekt. Trudną rozmowę wygrasz spokojem.",y:1},
+{n:"Pustelnik",k:"samotność, mądrość, wgląd",u:"Wycofaj się na chwilę z hałasu. W ciszy zobaczysz to, co umykało.",r:"Izolacja trwa za długo. Czas wrócić do ludzi.",l:"Czas dla siebie przed kolejnym krokiem. Nie szukaj nikogo na siłę.",w:"Praca w skupieniu, analiza, specjalizacja.",y:0},
+{n:"Koło Fortuny",k:"zmiana, los, szansa",u:"Koło się obraca na Twoją korzyść. Skorzystaj z okazji, gdy się pojawi.",r:"Chwilowy przestój. To faza cyklu, a nie wyrok.",l:"Przypadkowe spotkanie albo nagły zwrot w relacji.",w:"Niespodziewana oferta lub zmiana warunków. Bądź elastyczny.",y:1},
+{n:"Sprawiedliwość",k:"prawda, równowaga, konsekwencje",u:"Dostajesz to, na co zapracowałeś. Decyduj uczciwie i na chłodno.",r:"Coś jest nierówne. Nie bierz na siebie cudzej winy.",l:"Szczera rozmowa i uczciwy podział. Związek potrzebuje równowagi.",w:"Umowy, dokumenty, rozliczenia. Czytaj drobny druk.",y:0},
+{n:"Wisielec",k:"zawieszenie, nowa perspektywa, puszczenie",u:"Nic na siłę. Spójrz na sprawę z zupełnie innej strony.",r:"Zwlekanie stało się wymówką. Czas podjąć decyzję.",l:"Okres czekania. Daj relacji powietrze zamiast naciskać.",w:"Projekt stoi w miejscu. Wykorzystaj pauzę na przemyślenie kierunku.",y:0},
+{n:"Śmierć",k:"koniec, przemiana, odrodzenie",u:"Coś się kończy, żeby zrobić miejsce na nowe. To karta przemiany, nie nieszczęścia.",r:"Trzymasz się tego, co już minęło. Opór przedłuża zmianę.",l:"Zamknięcie starego etapu. Związek zmienia formę albo robi miejsce nowemu.",w:"Koniec roli, firmy lub sposobu pracy. Otwiera się inna droga.",y:-1},
+{n:"Umiarkowanie",k:"harmonia, cierpliwość, złoty środek",u:"Mieszaj składniki powoli. Spokojne tempo daje dziś najlepszy wynik.",r:"Przesada w jedną stronę. Wróć do równowagi.",l:"Dopasowanie i wzajemne zrozumienie. Leczenie dawnych ran.",w:"Dobra współpraca i rozsądne kompromisy.",y:1},
+{n:"Diabeł",k:"pokusa, przywiązanie, cień",u:"Zobacz, co Cię trzyma na łańcuchu. Często da się go zdjąć samemu.",r:"Uwalniasz się z nawyku lub zależności. Dobry znak.",l:"Silna namiętność, ale też zazdrość. Sprawdź, czy to wolny wybór.",w:"Praca wyłącznie dla pieniędzy lub toksyczny układ. Policz prawdziwą cenę.",y:-1},
+{n:"Wieża",k:"wstrząs, prawda, uwolnienie",u:"To, co stało na kruchym fundamencie, pęka. Po burzy zobaczysz jasno.",r:"Kryzys da się złagodzić, jeśli nie będziesz odwracać wzroku.",l:"Nagła prawda lub kłótnia, która oczyszcza atmosferę.",w:"Nieoczekiwana zmiana planów. Ratuj to, co ważne, resztę puść.",y:-1},
+{n:"Gwiazda",k:"nadzieja, uzdrowienie, inspiracja",u:"Po trudnym czasie wraca spokój. Zaufaj, że idziesz w dobrą stronę.",r:"Chwilowa utrata wiary. Światło nadal tam jest.",l:"Czułość, szczerość, marzenie, które ma szansę się spełnić.",w:"Twój pomysł ma przyszłość. Pokaż go światu.",y:1},
+{n:"Księżyc",k:"iluzja, lęk, podświadomość",u:"Nie wszystko jest takie, jak wygląda nocą. Poczekaj z decyzją do rana.",r:"Mgła opada. Wychodzi na jaw to, co było ukryte.",l:"Niedopowiedzenia i domysły. Zapytaj zamiast zgadywać.",w:"Niejasne warunki. Nie podpisuj, dopóki nie znasz szczegółów.",y:-1},
+{n:"Słońce",k:"radość, sukces, witalność",u:"Najjaśniejsza karta talii. Dziś wiele rzeczy udaje się po prostu.",r:"Radość jest, tylko przysłonięta chmurą. Nie umniejszaj swoich sukcesów.",l:"Szczęście, ciepło i otwartość. Świetna karta dla par i rodzin.",w:"Uznanie i dobre wyniki. Pokaż się.",y:1},
+{n:"Sąd Ostateczny",k:"przebudzenie, wezwanie, rozliczenie",u:"Słyszysz wezwanie do czegoś większego. Czas wybaczyć i ruszyć dalej.",r:"Zbyt surowo siebie oceniasz. Stara historia prosi o zamknięcie.",l:"Powrót dawnej sprawy lub osoby. Druga szansa, tym razem świadoma.",w:"Powołanie ważniejsze od posady. Ocena, wynik, decyzja zapada.",y:1},
+{n:"Świat",k:"spełnienie, całość, podróż",u:"Domykasz ważny cykl. Ciesz się tym, zanim zaczniesz następny.",r:"Brakuje ostatniego kroku. Dokończ to, co zaczęte.",l:"Dojrzała, pełna relacja. Poczucie bycia na swoim miejscu.",w:"Sukces, zakończony projekt, współpraca międzynarodowa.",y:1}];
+
+function backSVG(){return `<svg viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="lz" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="20" height="20" fill="#11252a"/><circle cx="10" cy="10" r="1.6" fill="#d6ad52"/><path d="M0 0H20V20" fill="none" stroke="#2c5059" stroke-width="1"/></pattern></defs><rect width="200" height="320" fill="#11252a"/><rect x="10" y="10" width="180" height="300" rx="6" fill="url(#lz)" stroke="#d6ad52" stroke-width="2"/><circle cx="100" cy="160" r="46" fill="#0a1416" stroke="#d6ad52" stroke-width="2"/><path d="M58 160Q100 118 142 160Q100 202 58 160Z" fill="none" stroke="#d6ad52" stroke-width="2"/><circle cx="100" cy="160" r="13" fill="#d6ad52"/><circle cx="100" cy="160" r="5" fill="#0a1416"/></svg>`}
+function faceSVG(i){const c=T[i],rays=8+i%9,sides=3+i%5;let s="";
+for(let k=0;k<rays;k++){const a=k/rays*Math.PI*2,l=k%2?70:58;s+=`<line x1="${100+Math.cos(a)*44}" y1="${150+Math.sin(a)*44}" x2="${100+Math.cos(a)*l}" y2="${150+Math.sin(a)*l}"/>`}
+let poly="";for(let k=0;k<sides;k++){const a=k/sides*Math.PI*2-Math.PI/2;poly+=`${100+Math.cos(a)*40},${150+Math.sin(a)*40} `}
+const fs=c.n.length>12?13:c.n.length>9?15:18;
+return `<svg viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${c.n}"><rect width="200" height="320" fill="#efe4cc"/><rect x="9" y="9" width="182" height="302" rx="5" fill="none" stroke="#11252a" stroke-width="2.5"/><rect x="15" y="15" width="170" height="290" rx="3" fill="none" stroke="#b4882f" stroke-width="1"/><text x="100" y="50" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-size="26" fill="#11252a">${ROM[i]}</text><g stroke="#b4882f" stroke-width="1.6" stroke-linecap="round">${s}</g><circle cx="100" cy="150" r="44" fill="none" stroke="#11252a" stroke-width="1.6" stroke-dasharray="${1+i%4} ${3+i%3}"/><polygon points="${poly}" fill="none" stroke="#11252a" stroke-width="1.2"/><circle cx="100" cy="150" r="24" fill="#11252a"/><text x="100" y="161" text-anchor="middle" font-family="serif" font-size="30" fill="#d6ad52">${GL[i]}︎</text><line x1="50" y1="244" x2="150" y2="244" stroke="#b4882f"/><text x="100" y="274" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-size="${fs}" letter-spacing="2" fill="#11252a">${c.n.toUpperCase()}</text></svg>`}
+function mkCard(){const b=document.createElement("button");b.className="card";b.setAttribute("aria-label","Zakryta karta");b.innerHTML=`<span class="in"><span class="bk">${backSVG()}</span><span class="fr"></span></span>`;return b}
+function reveal(b,i,rev){const f=b.querySelector(".fr");f.innerHTML=faceSVG(i);f.classList.toggle("rev",!!rev);b.classList.add("open");b.setAttribute("aria-label",T[i].n+(rev?" (odwrócona)":""))}
+function draw(n){const d=[...T.keys()];for(let i=d.length-1;i>0;i--){const j=R(i+1);[d[i],d[j]]=[d[j],d[i]]}return d.slice(0,n).map(i=>({i,rev:Math.random()<.3}))}
+const revTag=r=>r?' <span style="color:var(--ember);font-size:.6em;font-style:normal">odwrócona</span>':"";
+
+/* Karta dnia */
+const now=new Date(),dkey=now.toISOString().slice(0,10);
+$("today").textContent=now.toLocaleDateString("pl-PL",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const fan=$("fan");
+for(let k=0;k<7;k++){const b=mkCard();b.style.setProperty("--r",(k-3)*11+"deg");b.onclick=()=>pickDay(b);fan.append(b)}
+function showDay(b,d){reveal(b,d.i,d.rev);b.classList.add("pick");fan.classList.add("done");const c=T[d.i];
+$("fanHint").textContent="Twoja karta na dziś. Jutro czeka nowa.";
+const r=$("dayRead");r.hidden=false;r.innerHTML=`<h3>${c.n}${revTag(d.rev)}</h3><p class="kw">${c.k}</p><p>${d.rev?c.r:c.u}</p><p class="love">W miłości: ${c.l}</p>`}
+function pickDay(b){const d=draw(1)[0];try{localStorage.setItem("wroznia-dzien",JSON.stringify({k:dkey,...d}))}catch(e){}showDay(b,d)}
+try{const s=JSON.parse(localStorage.getItem("wroznia-dzien")||"null");if(s&&s.k===dkey)showDay(fan.children[3],s)}catch(e){}
+
+/* Tak / nie */
+const ynHolder=$("ynCard");let ynC=mkCard();ynC.style.setProperty("--cw","130px");ynHolder.append(ynC);
+function askYN(){ynC.remove();ynC=mkCard();ynC.style.setProperty("--cw","130px");ynHolder.append(ynC);ynC.onclick=askYN;
+const d=draw(1)[0],c=T[d.i];let v=c.y;if(d.rev&&v===1)v=0;
+setTimeout(()=>{reveal(ynC,d.i,d.rev);const V=$("ynV");V.textContent=v>0?"Tak":v<0?"Nie":"Jeszcze nie";V.className="verdict "+(v<0?"nie":v===0?"moze":"");
+const q=$("ynQ").value.trim();$("ynT").className="";$("ynT").innerHTML=(q?`<p class="lead">„${q.replace(/[<>&]/g,"")}”</p>`:"")+`<p><b>${c.n}</b>${d.rev?" (odwrócona)":""}. ${d.rev?c.r:c.u}</p>`},60)}
+$("ynBtn").onclick=askYN;ynC.onclick=askYN;$("ynQ").addEventListener("keydown",e=>{if(e.key==="Enter")askYN()});
+
+/* Trzy karty */
+const POS=["Przeszłość","Teraźniejszość","Przyszłość"];let topic="u",tri=[];
+function layTri(){tri=draw(3);$("tri").innerHTML="";$("triRead").innerHTML="";
+tri.forEach((d,k)=>{const w=document.createElement("div");w.innerHTML=`<div class="pos">${POS[k]}</div>`;const b=mkCard();b.onclick=()=>{if(d.open)return;d.open=1;reveal(b,d.i,d.rev);readTri()};w.append(b);$("tri").append(w)})}
+function readTri(){$("triRead").innerHTML=tri.map((d,k)=>{if(!d.open)return"";const c=T[d.i];
+const t=topic==="u"?(d.rev?c.r:c.u):(d.rev?"Energia tej karty jest przyblokowana albo spóźniona. ":"")+c[topic];
+return `<div><small>${POS[k]}</small><h3>${c.n}${revTag(d.rev)}</h3><p>${t}</p></div>`}).join("")}
+$("topic").onclick=e=>{const b=e.target.closest("button");if(!b)return;topic=b.dataset.t;[...$("topic").children].forEach(x=>x.setAttribute("aria-pressed",x===b));readTri()};
+$("triNew").onclick=layTri;layTri();
+
+/* Numerologia */
+const red=(n,m)=>{while(n>9&&!(m&&(n===11||n===22||n===33)))n=String(n).split("").reduce((a,b)=>a+ +b,0);return n};
+const NUM={1:["Pionier","Niezależność, inicjatywa i odwaga, by iść pierwszym. Uczysz się prowadzić bez dominowania."],2:["Mediator","Wrażliwość, współpraca i dyplomacja. Twoją siłą jest łączenie ludzi."],3:["Twórca","Ekspresja, humor i dar słowa. Rozkwitasz, gdy tworzysz i dzielisz się radością."],4:["Budowniczy","Porządek, wytrwałość i solidne fundamenty. Zamieniasz plany w trwałe rzeczy."],5:["Podróżnik","Wolność, zmiana i ciekawość świata. Rutyna Cię gasi, różnorodność napędza."],6:["Opiekun","Odpowiedzialność, dom i troska. Tworzysz miejsca, w których innym jest dobrze."],7:["Poszukiwacz","Analiza, intuicja i potrzeba głębi. Szukasz sensu pod powierzchnią."],8:["Strateg","Ambicja, organizacja i skuteczność. Uczysz się mądrze obchodzić z władzą i pieniędzmi."],9:["Humanista","Empatia, szeroki horyzont i wielkoduszność. Zamykasz cykle i inspirujesz innych."],11:["Wizjoner","Liczba mistrzowska. Silna intuicja i dar inspirowania, ale też duża wrażliwość nerwowa."],22:["Mistrz Budowniczy","Liczba mistrzowska. Łączysz wizję z praktyką i możesz tworzyć rzeczy dużej skali."],33:["Nauczyciel","Liczba mistrzowska. Służba, współczucie i opieka nad innymi na pierwszym miejscu."]};
+const YEAR=["","nowych początków","cierpliwości i relacji","twórczości i kontaktów","pracy u podstaw","zmian i ruchu","domu i zobowiązań","refleksji i nauki","żniw i finansów","domykania spraw"];
+const lifePath=(y,m,d)=>red(red(d,1)+red(m,1)+red(y,1),1);
+const nameNum=s=>{const t=s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ł/g,"l").replace(/[^a-z]/g,"");if(!t)return 0;return red([...t].reduce((a,ch)=>a+((ch.charCodeAt(0)-97)%9+1),0),1)};
+function showNum(n,label,facts){$("nBig").textContent=n;$("nLabel").textContent=label;$("nTitle").textContent=NUM[n][0];$("nText").textContent=NUM[n][1];
+$("nFacts").innerHTML=facts.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("")}
+const Y=now.getFullYear(),uniDay=red(now.getDate()+now.getMonth()+1+red(Y));
+showNum(uniDay,"Liczba dzisiejszego dnia",[[red(Y),"Rok uniwersalny "+Y+": czas "+YEAR[red(Y)]],[uniDay,"Wibracja dnia: "+NUM[uniDay][0].toLowerCase()]]);
+$("nBtn").onclick=()=>{const v=$("nDate").value;if(!v){$("nLabel").textContent="Najpierw wybierz datę urodzenia";return}
+const [y,m,d]=v.split("-").map(Number),lp=lifePath(y,m,d),py=red(d+m+red(Y)),py2=red(d+m+red(Y+1)),facts=[[py,"Rok osobisty "+Y+": czas "+YEAR[py]],[py2,"Rok osobisty "+(Y+1)+": czas "+YEAR[py2]],[red(d,1),"Liczba dnia urodzenia"]];
+const nn=nameNum($("nName").value);if(nn)facts.push([nn,"Liczba ekspresji: "+NUM[nn][0].toLowerCase()]);
+showNum(lp,"Twoja liczba drogi życia",facts)};
+
+/* Astrologia */
+const Z=[["Baran","♈","21.03–19.04","Ogień","Mars","odwaga, tempo i bezpośredniość"],["Byk","♉","20.04–20.05","Ziemia","Wenus","stałość, zmysłowość i cierpliwość"],["Bliźnięta","♊","21.05–20.06","Powietrze","Merkury","ciekawość, słowo i zwinność umysłu"],["Rak","♋","21.06–22.07","Woda","Księżyc","opiekuńczość, pamięć i intuicja"],["Lew","♌","23.07–22.08","Ogień","Słońce","hojność, duma i potrzeba tworzenia"],["Panna","♍","23.08–22.09","Ziemia","Merkury","precyzja, pomocność i zmysł praktyczny"],["Waga","♎","23.09–22.10","Powietrze","Wenus","takt, poczucie piękna i partnerstwo"],["Skorpion","♏","23.10–21.11","Woda","Pluton","głębia, lojalność i siła przemiany"],["Strzelec","♐","22.11–21.12","Ogień","Jowisz","optymizm, wolność i głód horyzontu"],["Koziorożec","♑","22.12–19.01","Ziemia","Saturn","ambicja, dyscyplina i wytrwałość"],["Wodnik","♒","20.01–18.02","Powietrze","Uran","niezależność, idee i przyjaźń"],["Ryby","♓","19.02–20.03","Woda","Neptun","empatia, wyobraźnia i duchowość"]];
+function signOf(m,d){const v=m*100+d;if(v>=1222||v<120)return 9;if(v<219)return 10;if(v<321)return 11;const t=[321,420,521,621,723,823,923,1023,1122];let k=0;t.forEach((x,i)=>{if(v>=x)k=i});return k}
+const SYN=29.530588853,age=(((now-Date.UTC(2000,0,6,18,14))/864e5)%SYN+SYN)%SYN,ph=age/SYN,lit=Math.round((1-Math.cos(2*Math.PI*ph))/2*100);
+const PH=[["Nów","Czas intencji. Zapisz, co chcesz zacząć."],["Przybywający sierp","Pierwsze kroki. Rób małe rzeczy konsekwentnie."],["Pierwsza kwadra","Moment decyzji. Pokonaj pierwszą przeszkodę."],["Przybywający garb","Dopracowuj szczegóły. Efekt jest blisko."],["Pełnia","Kulminacja i emocje na wierzchu. Świętuj i odpuszczaj."],["Ubywający garb","Dziel się tym, co wiesz. Czas wdzięczności."],["Ostatnia kwadra","Porządki. Zamknij to, co nie działa."],["Ubywający sierp","Odpoczynek i wyciszenie przed nowym cyklem."]];
+const pi=ph<.03||ph>.97?0:ph<.22?1:ph<.28?2:ph<.47?3:ph<.53?4:ph<.72?5:ph<.78?6:7;
+(function(){const q=ph<=.5?ph:1-ph,rx=Math.abs(Math.cos(2*Math.PI*q))*40,sw=q<.25?0:1;
+$("moonSvg").innerHTML=`<svg viewBox="0 0 100 100" role="img" aria-label="${PH[pi][0]}"><circle cx="50" cy="50" r="40" fill="#11252a" stroke="#25434a"/><path d="M50 10A40 40 0 0 1 50 90A${rx.toFixed(1)} 40 0 0 ${sw} 50 10Z" fill="#efe4cc" ${ph>.5?'transform="translate(100 0) scale(-1 1)"':""}/></svg>`;
+$("moonName").textContent=PH[pi][0];$("moonTxt").textContent=`Oświetlenie tarczy ok. ${lit}%. ${PH[pi][1]}`})();
+const EL={Ogień:["Działaj, zanim zgaśnie zapał. Jedna odważna rzecz wystarczy.","Twoja energia zaraża innych. Uważaj tylko na niecierpliwość."],Ziemia:["Zrób dziś coś namacalnego: porządek, rachunek, plan.","Powolny postęp też jest postępem. Zadbaj o ciało i sen."],Powietrze:["Rozmowa otworzy drzwi, których nie otworzy wysiłek. Napisz pierwszy.","Za dużo wątków naraz. Wybierz jeden i doprowadź go do końca."],Woda:["Zaufaj przeczuciu, zwłaszcza w sprawach ludzi.","Nie bierz na siebie cudzych nastrojów. Znajdź chwilę ciszy."]};
+let zi=signOf(now.getMonth()+1,now.getDate());
+$("signs").innerHTML=Z.map((z,i)=>`<button data-i="${i}" aria-pressed="false"><i>${z[1]}︎</i>${z[0]}</button>`).join("");
+$("zB").innerHTML=Z.map((z,i)=>`<option value="${i}">${z[0]}</option>`).join("");$("zB").value=(zi+4)%12;
+function match(a,b){const ea=Z[a][3],eb=Z[b][3],p=[ea,eb].sort().join("+");let s={"Ogień+Powietrze":91,"Woda+Ziemia":89,"Ogień+Ziemia":56,"Ogień+Woda":49,"Powietrze+Ziemia":53,"Powietrze+Woda":58}[p]||84;
+if(a===b)s=80;if(Math.abs(a-b)===6)s=86;s+=(a*7+b*7)%5-2;
+const t=s>=84?"Naturalna zgodność. Rozumiecie się bez tłumaczenia.":s>=70?"Dobre dopasowanie z miejscem na różnice.":"Związek wymagający pracy. Różnice mogą uczyć, jeśli obie strony tego chcą.";return[s,t]}
+function showSign(){const z=Z[zi];[...$("signs").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===zi));
+$("zHead").textContent=z[0]+" "+z[2];
+$("zFacts").innerHTML=`<div><b>${z[3]}</b><span>żywioł</span></div><div><b>${z[4]}</b><span>planeta władająca</span></div><div><b style="font-size:19px;line-height:1.25">${z[5]}</b><span>cechy znaku</span></div>`;
+$("zDay").innerHTML=`<b>Na dziś:</b> ${EL[z[3]][(now.getDate()+zi)%2]} ${PH[pi][1]}`;
+const b=+$("zB").value,[s,t]=match(zi,b);$("mBar").style.width=s+"%";$("mTxt").innerHTML=`<b>${z[0]} i ${Z[b][0]}: ${s}%.</b> ${t}`}
+$("signs").onclick=e=>{const b=e.target.closest("button");if(b){zi=+b.dataset.i;showSign()}};$("zB").onchange=showSign;showSign();
+
+/* Kula i godziny */
+const BALL=["Tak, zdecydowanie","Wszystko na to wskazuje","Raczej tak","Gwiazdy mówią tak","Zapytaj jutro","Trudno teraz powiedzieć","Skup się i zapytaj ponownie","Lepiej nie mówić","Raczej nie","Nie licz na to","Moje źródła mówią nie","Stanowczo nie"];
+$("ball").onclick=()=>{const b=$("ball");b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");b.textContent="…";setTimeout(()=>b.textContent=BALL[R(BALL.length)],600)};
+const HR={"00:00":"Zamknięcie i początek. Dobry moment na życzenie i czystą kartę.","10:10":"Jesteś na dobrej drodze. Zaufaj temu, co już zaczęte.","11:11":"Najsłynniejsza godzina lustrzana. Znak przebudzenia intuicji: zwróć uwagę, o czym właśnie myślisz.","12:12":"Harmonia i domknięcie cyklu. Twoje wysiłki zaczynają się składać w całość.","21:21":"Odwaga zostanie nagrodzona. Zapowiedź powodzenia w ważnej sprawie.","22:22":"Budowanie na trwałe. Cierpliwość przy dużym planie się opłaci."};
+$("hrs").innerHTML=Object.keys(HR).map(h=>`<button aria-pressed="false">${h}</button>`).join("");
+function showHr(h){[...$("hrs").children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===h));$("hrTxt").textContent=HR[h]}
+$("hrs").onclick=e=>{const b=e.target.closest("button");if(b)showHr(b.textContent)};showHr("11:11");
+
+/* Niebo: gwiazdy obracające się wokół bieguna */
+(function(){const c=$("sky"),x=c.getContext("2d"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;let w,h,st=[];
+function size(){const d=Math.min(devicePixelRatio||1,2);w=c.width=innerWidth*d;h=c.height=innerHeight*d;const m=Math.hypot(w,h);st=Array.from({length:170},()=>({r:Math.random()*m,a:Math.random()*6.283,s:Math.random()*1.5*d+.3,g:Math.random()<.12}))}
+function frame(t){x.clearRect(0,0,w,h);const cx=w*.5,cy=-h*.15,rot=t*.000012;
+for(const s of st){const a=s.a+rot,px=cx+Math.cos(a)*s.r,py=cy+Math.sin(a)*s.r;if(py<0||px<0||px>w||py>h)continue;
+x.globalAlpha=.35+.45*Math.abs(Math.sin(t*.0006+s.a*9));x.fillStyle=s.g?"#d6ad52":"#cfe0dc";x.beginPath();x.arc(px,py,s.s,0,6.283);x.fill()}
+if(!still)requestAnimationFrame(frame)}
+size();addEventListener("resize",()=>{size();if(still)frame(0)});requestAnimationFrame(frame)})();
+</script>
+</body>
+</html>
