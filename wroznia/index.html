@@ -93,7 +93,7 @@ input[type=text],input[type=date],select{background:var(--ink);border:1px solid 
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
 .three>div{min-width:0;text-align:center}
 .three .card{width:100%;max-width:150px;margin:0 auto;display:block}
-.three .pos{font:700 12px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:10px}
+.three .pos{font:700 11px/1.2 var(--body);letter-spacing:.1em;white-space:nowrap;text-transform:uppercase;color:var(--brass);margin-bottom:10px}
 #triRead>div{margin-top:18px}
 #triRead h3{font-size:24px;font-style:italic}
 #triRead small{color:var(--brass);font:700 12px var(--body);letter-spacing:.16em;text-transform:uppercase}
@@ -250,7 +250,7 @@ $("ynBtn").onclick=askYN;ynC.onclick=askYN;$("ynQ").addEventListener("keydown",e
 /* Trzy karty */
 const POS=["Przeszłość","Teraźniejszość","Przyszłość"];let topic="u",tri=[];
 function layTri(){tri=draw(3);$("tri").innerHTML="";$("triRead").innerHTML="";
-tri.forEach((d,k)=>{const w=document.createElement("div");w.innerHTML=`<div class="pos">${POS[k]}</div>`;const b=mkCard();b.onclick=()=>{if(d.open)return;d.open=1;reveal(b,d.i,d.rev);readTri()};w.append(b);$("tri").append(w)})}
+tri.forEach((d,k)=>{const w=document.createElement("div");w.innerHTML=`<div class="pos">${["Przeszłość","Teraz","Przyszłość"][k]}</div>`;const b=mkCard();b.onclick=()=>{if(d.open)return;d.open=1;reveal(b,d.i,d.rev);readTri()};w.append(b);$("tri").append(w)})}
 function readTri(){$("triRead").innerHTML=tri.map((d,k)=>{if(!d.open)return"";const c=T[d.i];
 const t=topic==="u"?(d.rev?c.r:c.u):(d.rev?"Energia tej karty jest przyblokowana albo spóźniona. ":"")+c[topic];
 return `<div><small>${POS[k]}</small><h3>${c.n}${revTag(d.rev)}</h3><p>${t}</p></div>`}).join("")}
