@@ -22,6 +22,8 @@ Radni: adres e-mail do przyjmowania spraw dopisuje się w `radni.json`.
 - `komunikacja.json`: linie, przystanki, odjazdy i pociągi. Widok liczy czasy przesiadek, gdy linie mają `kierunki` z `odjazdy`, a `pociagi.stacje` zawiera godziny. Bez nich pokazuje tylko listę linii i bilety. Źródła: GTFS ZTM Warszawa (linie L), tabela R6 Kolei Mazowieckich.
 - `budzet.json`: uchwała budżetowa, plan po zmianach, wykonanie, procedura (BIP: kobylka.bipgmina.pl, dział budżet).
 - `bo.json`: budżet obywatelski (budzet.kobylka.pl): zasady, edycje, projekty ze współrzędnymi i statusem.
+- `budowa.json`: zgłoszenia budowy z terenu Kobyłki (widok „Co się buduje obok”). Źródło: jedna długa strona Starostwa w Wołominie (samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane), nowe wpisy są na końcu. Co tydzień dopisz wpisy z „Kobyłka/Kobyłce” w tytule (data, rodzaj robót, ulica jeśli podana, obręb 4-cyfrowy i numery działek, status dosłownie), uzupełnij status starszych, usuń wpisy starsze niż 6 miesięcy, ustaw `stan`. Nazwisk osób fizycznych nie wpisuj (pole `inwestor` tylko dla firm i instytucji); pomijaj instalacje wewnątrz istniejących domów jednorodzinnych. Działka na mapie: identyfikator `143401_1.<obręb>.<numer>`.
+- Widok „Umowy Urzędu” (przewodnik po Centralnym Rejestrze Umów, rejestrumow.gov.pl) nie ma pliku danych; tekst jest w `moduly.js` (umowyInit).
 - W cotygodniowej aktualizacji sprawdzaj: nowy projekt budżetu (do 15 XI), zmiany planu, ogłoszenie nowej edycji BO, statusy realizacji projektów BO, zmiany rozkładów.
 
 ## Dane z eSesji (kobylka.esesja.pl)

@@ -1,0 +1,131 @@
+{
+ "stan": "2026-12-10",
+ "od": "2026-07-01",
+ "zrodlo": "Starostwo Powiatowe w Wołominie – informacje o zgłoszeniach budowy (art. 30a Prawa budowlanego)",
+ "zrodlo_url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane",
+ "teryt": "143401_1",
+ "wpisy": [
+  {
+   "data": "2026-12-03",
+   "rodzaj": "Budowa sieci elektroenergetycznej niskiego napięcia",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0015",
+     "nr": [
+      "272/3",
+      "272/1",
+      "236/1"
+     ]
+    },
+    {
+     "obreb": "0032",
+     "nr": [
+      "122/1",
+      "379",
+      "132",
+      "124/3"
+     ]
+    }
+   ],
+   "status": "",
+   "inwestor": "PGE Dystrybucja S.A.",
+   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+  },
+  {
+   "data": "2026-12-01",
+   "rodzaj": "Budowa sieci gazowej z przyłączem",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0012",
+     "nr": [
+      "112/8"
+     ]
+    }
+   ],
+   "status": "",
+   "inwestor": "Polska Spółka Gazownictwa sp. z o.o.",
+   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+  },
+  {
+   "data": "2026-11-19",
+   "rodzaj": "Przebudowa sieci elektroenergetycznej średniego napięcia 15 kV",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0003",
+     "nr": [
+      "54/17"
+     ]
+    }
+   ],
+   "status": "",
+   "inwestor": "PIT-RADWAR S.A.",
+   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+  },
+  {
+   "data": "2026-11-18",
+   "rodzaj": "Budowa sieci kanalizacji sanitarnej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0011",
+     "nr": [
+      "39/13"
+     ]
+    }
+   ],
+   "status": "Nie wniesiono sprzeciwu",
+   "inwestor": "",
+   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+  },
+  {
+   "data": "2026-11-17",
+   "rodzaj": "Budowa sieci gazowej",
+   "kat": "gaz",
+   "ulica": "ul. Polna",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "132",
+      "126"
+     ]
+    }
+   ],
+   "status": "Nie wniesiono sprzeciwu",
+   "inwestor": "BDDEVELOPER sp. z o.o.",
+   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+  },
+  {
+   "data": "2026-10-20",
+   "rodzaj": "Budowa sieci wodociągowej Ø125",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0013",
+     "nr": [
+      "130"
+     ]
+    },
+    {
+     "obreb": "0017",
+     "nr": [
+      "1/12",
+      "85/3",
+      "89/4"
+     ]
+    }
+   ],
+   "status": "Nie wniesiono sprzeciwu",
+   "inwestor": "",
+   "url": "https://samorzad.gov.pl/web/powiat-wolominski/budowa-sieci-wodociagowej-w-miejscowosci-kobylka-z-dnia-20102026"
+  }
+ ]
+}
