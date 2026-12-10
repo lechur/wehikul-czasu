@@ -529,12 +529,50 @@
  },
  "wydarzenia": [
   {
+   "data": "2026-12-10",
+   "godzina": "18:40",
+   "tytul": "Kobyłka dla rodziny. Multipokoleniowe zajęcia sportowe",
+   "miejsce": "ul. Radzymińska, Kobyłka",
+   "opis": "Wspólne zajęcia sportowe na świeżym powietrzu pod okiem instruktora: marsze z kijami (nordic walking) i ćwiczenia z gumami.",
+   "url": "https://kobylka.pl/wydarzenie-810-kobylka_dla_rodziny_multipokoleniowe-szczegoly-3181.html",
+   "organizator": "Stowarzyszenie „Akcja Aktywacja”",
+   "dla_kogo": "dzieci od 7 lat, młodzież, dorośli i seniorzy",
+   "kategoria": "sport",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_810/zajawki/c8873ab0d9f199962da3d1131c08dc25edb596f4.jpg"
+  },
+  {
+   "data": "2026-12-10",
+   "godzina": "20:15",
+   "tytul": "Fit Projekt – bezpłatne treningi fitness dla każdego",
+   "miejsce": "Publiczna Szkoła Podstawowa nr 1 im. Zofii Nałkowskiej",
+   "opis": "Bezpłatne treningi fitness finansowane z Budżetu Obywatelskiego: zajęcia Light (zdrowy kręgosłup, pilates, rozciąganie) i Power (wzmacnianie, interwał, cardio). Warto zabrać matę, wodę i strój sportowy.",
+   "url": "https://kobylka.pl/wydarzenie-814-fit_projekt_bezplatne_treningi_fitness-szczegoly-3159.html",
+   "adres": "ul. Jezuicka 1, 05-230 Kobyłka",
+   "organizator": "FitProjekt",
+   "wstep": "bezpłatny",
+   "kategoria": "sport",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_814/zajawki/036f6c446c8b087dad99db39d23da7eb665dd174.png"
+  },
+  {
    "data": "2026-12-11",
    "godzina": "18:00",
    "tytul": "Warsztaty: Świąteczne talerze decoupage",
    "url": "https://kobylka.pl/wydarzenie-804-warsztaty_swiateczne_talerze_decoupage-szczegoly-3115.html",
    "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
    "obraz": "https://kobylka.pl/uploads/pub/kali/impr_804/zajawki/poster_249bf5da5fbceab83bab6e65d990c45dad9f8e2a.jpg"
+  },
+  {
+   "data": "2026-12-12",
+   "godzina": "10:00",
+   "tytul": "Sensoraki 3.0 – zajęcia dla najmłodszych",
+   "miejsce": "Qźnia",
+   "opis": "Zajęcia sensoryczne dla najmłodszych pod hasłem „Pachnące święta”. Obowiązują zapisy, liczba miejsc jest ograniczona.",
+   "url": "https://kobylka.pl/wydarzenie-816-sensoraki_3_0_zajecia_dla_najmlodszych-szczegoly-3164.html",
+   "organizator": "Qźnia Stowarzyszenie",
+   "zapisy": "wymagane, e-mail: qznia@qznia.org.pl",
+   "dla_kogo": "dzieci 0–5 lat z rodzicami lub opiekunami",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_816/zajawki/a686969b14af08aef7dd64c3c98bcd789f5cb121.jpg"
   },
   {
    "data": "2026-12-12",
@@ -558,6 +596,21 @@
    "dla_kogo": "mieszkańcy Kobyłki",
    "kategoria": "inne",
    "obraz": "https://kobylka.pl/uploads/pub/kali/impr_791/zajawki/poster_8e36fc4ec1e09ee456c75072de9bc6caac53c9a1.jpg"
+  },
+  {
+   "data": "2026-12-12",
+   "godzina": "14:30",
+   "godzina_do": "16:00",
+   "tytul": "Muzyczne spotkanie w świątecznym klimacie!",
+   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Koncert tria akordeonowego „Ojciec i Synowie” i spotkanie integracyjne w ramach projektu seniorskiego COOL SENIOR. Obowiązują zapisy, liczba miejsc jest ograniczona.",
+   "url": "https://kobylka.pl/wydarzenie-822-muzyczne_spotkanie_w_swiatecznym-szczegoly-3184.html",
+   "wstep": "płatny, bilety w kasie MOK lub na stronie MOK",
+   "zapisy": "wymagane",
+   "dla_kogo": "seniorzy 60+",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_822/zajawki/bd402165e2cead17ac52c378bd08ee43eabdcf84.png"
   },
   {
    "data": "2026-12-12",
@@ -585,6 +638,18 @@
    "obraz": "https://kobylka.pl/uploads/pub/kali/impr_805/zajawki/poster_5b05a37d0d717e4c93b1a60556f49b1fde0808d2.jpg"
   },
   {
+   "data": "2026-12-12",
+   "data_do": "2026-12-13",
+   "godzina": "",
+   "tytul": "Winter Wicher Cup",
+   "miejsce": "Stadion OSiR „Wicher” w Kobyłce",
+   "opis": "Turniej Winter Wicher Cup na stadionie Wichra w sobotę 12.12 i niedzielę 13.12; godziny nie są podane.",
+   "url": "https://kobylka.pl/wydarzenie-818-winter_wicher_cup-szczegoly-3167.html",
+   "organizator": "MKS Wicher Kobyłka",
+   "kategoria": "sport",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_818/zajawki/173da57f4af293ac3137ab1256d21ed9612dd7ce.jpg"
+  },
+  {
    "data": "2026-12-13",
    "godzina": "09:00",
    "tytul": "Krwiobus przy OSP Kobyłka",
@@ -598,6 +663,102 @@
    "obraz": "http://www.kobylka.pl/uploads/pub/kali/impr_548/zajawki/c5c92252e7363084899a7f5e577de5b4538f2069.png"
   },
   {
+   "data": "2026-12-13",
+   "godzina": "13:00",
+   "godzina_do": "17:00",
+   "tytul": "Kiermasz Świąteczny SP3",
+   "miejsce": "Publiczna Szkoła Podstawowa nr 3 im. Karola Wojtyły",
+   "adres": "ul. ks. Marcina Załuskiego 57, 05-230 Kobyłka",
+   "opis": "Kiermasz przygotowany przez Radę Rodziców z nauczycielami: stoiska z ciastami i ozdobami, konkurs z nagrodami, pokaz iluzjonisty, pokazy taneczne i sportowe, animacje dla dzieci, spotkanie ze Świętym Mikołajem i koncert uczniów.",
+   "url": "https://kobylka.pl/wydarzenie-809-kiermasz_swiateczny_sp3-szczegoly-3130.html",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_809/zajawki/c0957849706173d3463bda7c461fd03e83816af2.jpg"
+  },
+  {
+   "data": "2026-12-15",
+   "godzina": "10:00",
+   "tytul": "Mini disco dla najmłodszych",
+   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Bezpłatne zajęcia Mini Disco dla maluchów w każdy grudniowy wtorek: pierwsza grupa o 10:00, druga o 10:45. Jedna wejściówka uprawnia do wszystkich grudniowych spotkań.",
+   "url": "https://kobylka.pl/wydarzenie-813-mini_disco_dla_najmlodszych-szczegoly-3151.html",
+   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
+   "wstep": "bezpłatny, wejściówki na stronie MOK",
+   "zapisy_url": "https://mok-kobylka.pl/bilety/",
+   "dla_kogo": "dzieci 0–3 lata",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_813/zajawki/5abe0607a6e5e2bdceff1ec5fc6ef2a626039c87.png"
+  },
+  {
+   "data": "2026-12-16",
+   "godzina": "09:30",
+   "godzina_do": "12:30",
+   "tytul": "Świąteczne spotkanie przedsiębiorczych kobiet",
+   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Spotkanie Kobiecej Przestrzeni Kobyłki: poczęstunek, miniwarsztat „Odłóż telefon, nie siebie”, sesja zdjęciowa i prezentacja firm.",
+   "url": "https://kobylka.pl/wydarzenie-812-swiateczne_spotkanie_przedsiebiorczych-szczegoly-3143.html",
+   "wstep": "płatny, bilety 45 zł na stronie MOK",
+   "dla_kogo": "kobiety prowadzące biznes",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_812/zajawki/cf051650a9935fe1967fb7b21e22439a36fc6d05.jpg"
+  },
+  {
+   "data": "2026-12-18",
+   "godzina": "15:00",
+   "godzina_do": "20:00",
+   "tytul": "Jarmark Bożonarodzeniowy Studio Figura Kobyłka",
+   "miejsce": "Studio Figura Kobyłka (teren przed studiem)",
+   "adres": "ul. Słowackiego 1, Kobyłka",
+   "opis": "Jarmark przed studiem: choinka, stoiska, Mikołaj, sanie, grill, koło fortuny i degustacje.",
+   "url": "https://kobylka.pl/wydarzenie-819-jarmark_bozonarodzeniowy_studio_figura-szczegoly-3169.html",
+   "wstep": "wolny",
+   "dla_kogo": "rodziny, mieszkańcy",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_819/zajawki/b7b36d1641090400f5b1a36d1557ec9eff6095d3.jpg"
+  },
+  {
+   "data": "2026-12-18",
+   "godzina": "18:00",
+   "tytul": "Stacja Historia: Kobyłka zapamiętana!",
+   "miejsce": "Miejska Biblioteka Publiczna w Kobyłce im. Stanisława Ryszarda Szpotańskiego",
+   "adres": "ul. Leśna 8, lok. 0.3, 05-230 Kobyłka",
+   "opis": "Wieczór o historii miasta: pokaz nagrań historii mówionej „Głosy Kobyłki”, „Kobyłka oczami młodych”, „Kobyłka oczami moich dziadków”, a od 19:10 wernisaż „Kobyłka w Obiektywie Czasu”.",
+   "url": "https://kobylka.pl/wydarzenie-820-stacja_historia_kobylka_zapamietana-szczegoly-3182.html",
+   "organizator": "Miejska Biblioteka Publiczna w Kobyłce",
+   "dla_kogo": "mieszkańcy",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_820/zajawki/74302d7cc1f6a136bde1a50b6b86d0121b1f3ec8.jpg"
+  },
+  {
+   "data": "2026-12-18",
+   "godzina": "18:00",
+   "tytul": "Kwiat i kawa – spotkanie świąteczne",
+   "miejsce": "Kawiarnia Kwiat i Kawa",
+   "adres": "ul. Rynek 3, Kobyłka",
+   "opis": "Świąteczne spotkanie w lokalnej kawiarni. Na miejscu „Skarbonka Wigilijna” – zbiórka na ciepły posiłek.",
+   "url": "https://kobylka.pl/wydarzenie-821-kwiat_i_kawa_spotkanie_swiateczne-szczegoly-3183.html",
+   "organizator": "Kawiarnia Kwiat i Kawa",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_821/zajawki/c8d0fbbd3f8c127bc0d715773780592985c839f8.jpg"
+  },
+  {
+   "data": "2026-12-19",
+   "godzina": "09:00",
+   "godzina_do": "15:00",
+   "tytul": "Bezpłatna mammografia w Kobyłce",
+   "miejsce": "Przy remizie OSP w Kobyłce",
+   "adres": "ul. ks. Marmo 13, 05-230 Kobyłka",
+   "opis": "Mammobus przy remizie OSP. Badanie jest bezpłatne i bez skierowania, ale wymaga wcześniejszej rejestracji.",
+   "url": "https://kobylka.pl/wydarzenie-817-bezplatna_mammografia_w_kobylce-szczegoly-3166.html",
+   "wstep": "bezpłatny, bez skierowania",
+   "zapisy": "wymagana rejestracja: tel. 58 325 76 02 lub online",
+   "zapisy_url": "https://rejestracja.mammo-med.pl/",
+   "dla_kogo": "kobiety 45–74 lata, które nie miały mammografii w ostatnich 24 miesiącach",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_817/zajawki/73dc0f64c71719a0ee6b63ae5d9bd8a3254bba41.jpg"
+  },
+  {
    "data": "2026-12-19",
    "godzina": "",
    "tytul": "Mecz siatkówki: SwK KARTPOL Kobyłka vs MOS Wola Tramwaje Warszawskie",
@@ -608,6 +769,36 @@
    "organizator": "SwK KARTPOL Kobyłka",
    "kategoria": "sport",
    "obraz": "http://www.kobylka.pl/uploads/pub/kali/impr_769/zajawki/23cbdcd777de09c52f2b14dbd349455101847217.jpg"
+  },
+  {
+   "data": "2026-12-22",
+   "godzina": "10:00",
+   "tytul": "Mini disco dla najmłodszych",
+   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Bezpłatne zajęcia Mini Disco dla maluchów w każdy grudniowy wtorek: pierwsza grupa o 10:00, druga o 10:45. Jedna wejściówka uprawnia do wszystkich grudniowych spotkań.",
+   "url": "https://kobylka.pl/wydarzenie-813-mini_disco_dla_najmlodszych-szczegoly-3151.html",
+   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
+   "wstep": "bezpłatny, wejściówki na stronie MOK",
+   "zapisy_url": "https://mok-kobylka.pl/bilety/",
+   "dla_kogo": "dzieci 0–3 lata",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_813/zajawki/5abe0607a6e5e2bdceff1ec5fc6ef2a626039c87.png"
+  },
+  {
+   "data": "2026-12-29",
+   "godzina": "10:00",
+   "tytul": "Mini disco dla najmłodszych",
+   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Bezpłatne zajęcia Mini Disco dla maluchów w każdy grudniowy wtorek: pierwsza grupa o 10:00, druga o 10:45. Jedna wejściówka uprawnia do wszystkich grudniowych spotkań.",
+   "url": "https://kobylka.pl/wydarzenie-813-mini_disco_dla_najmlodszych-szczegoly-3151.html",
+   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
+   "wstep": "bezpłatny, wejściówki na stronie MOK",
+   "zapisy_url": "https://mok-kobylka.pl/bilety/",
+   "dla_kogo": "dzieci 0–3 lata",
+   "kategoria": "inne",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_813/zajawki/5abe0607a6e5e2bdceff1ec5fc6ef2a626039c87.png"
   }
  ],
  "awarie": [
