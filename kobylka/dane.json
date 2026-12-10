@@ -563,6 +563,22 @@
   },
   {
    "data": "2026-12-12",
+   "godzina": "08:00",
+   "tytul": "Fit Projekt – bezpłatne treningi fitness dla każdego",
+   "miejsce": "PSP nr 1 im. Zofii Nałkowskiej",
+   "opis": "",
+   "url": "https://www.kobylka.pl/wydarzenia-harmonogram-strona-1.html"
+  },
+  {
+   "data": "2026-12-12",
+   "godzina": "09:00",
+   "tytul": "Kobyłka dla rodziny. Multipokoleniowe zajęcia sportowe",
+   "miejsce": "ul. Radzymińska 45",
+   "opis": "",
+   "url": "https://www.kobylka.pl/wydarzenia-harmonogram-strona-1.html"
+  },
+  {
+   "data": "2026-12-12",
    "godzina": "10:00",
    "tytul": "Sensoraki 3.0 – zajęcia dla najmłodszych",
    "miejsce": "Qźnia",
@@ -675,6 +691,13 @@
    "obraz": "http://kobylka.pl/uploads/pub/kali/impr_809/zajawki/c0957849706173d3463bda7c461fd03e83816af2.jpg"
   },
   {
+   "data": "2026-12-13",
+   "tytul": "Winter Wicher Cup",
+   "miejsce": "Stadion OSiR „Wicher”",
+   "opis": "",
+   "url": "https://www.kobylka.pl/wydarzenia-harmonogram-strona-1.html"
+  },
+  {
    "data": "2026-12-15",
    "godzina": "10:00",
    "tytul": "Mini disco dla najmłodszych",
@@ -769,6 +792,14 @@
    "organizator": "SwK KARTPOL Kobyłka",
    "kategoria": "sport",
    "obraz": "http://www.kobylka.pl/uploads/pub/kali/impr_769/zajawki/23cbdcd777de09c52f2b14dbd349455101847217.jpg"
+  },
+  {
+   "data": "2026-12-20",
+   "godzina": "09:00",
+   "tytul": "Kobyłka dla rodziny. Multipokoleniowe zajęcia sportowe",
+   "miejsce": "ul. Radzymińska 45",
+   "opis": "",
+   "url": "https://www.kobylka.pl/wydarzenia-harmonogram-strona-1.html"
   },
   {
    "data": "2026-12-22",
@@ -1076,7 +1107,7 @@
    "email": "zbigniew.turek@kobylka.pl"
   }
  ],
- "pszok": "ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.",
+ "pszok": "ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny. Uwaga: 23 grudnia 2026 r. PSZOK będzie nieczynny.",
  "rada": {
   "okregi": [
    {
