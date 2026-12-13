@@ -1,5 +1,5 @@
 {
-"pobrano": "2026-12-10T16:00Z",
+"pobrano": "2026-12-13T20:50Z",
 "zrodlo": "Oficjalne kalendarze Google wywozu odpadów Urzędu Miasta Kobyłka",
 "rejony": {
 "Rejon I": [
@@ -52,10 +52,6 @@
 ],
 "Rejon V": [
 {
-"data": "2026-12-10",
-"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
-},
-{
 "data": "2026-12-21",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -80,10 +76,6 @@
 ],
 "Rejon VII": [
 {
-"data": "2026-12-10",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-12-14",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -101,10 +93,6 @@
 }
 ],
 "Rejon VIII": [
-{
-"data": "2026-12-10",
-"frakcja": "Bioodpady"
-},
 {
 "data": "2026-12-14",
 "frakcja": "Zmieszane (niesegregowane)"
@@ -124,10 +112,6 @@
 ],
 "Rejon IX": [
 {
-"data": "2026-12-11",
-"frakcja": "Bioodpady"
-},
-{
 "data": "2026-12-17",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -145,10 +129,6 @@
 }
 ],
 "Rejon X": [
-{
-"data": "2026-12-11",
-"frakcja": "Bioodpady"
-},
 {
 "data": "2026-12-17",
 "frakcja": "Zmieszane (niesegregowane)"
@@ -168,10 +148,6 @@
 ],
 "Rejon XI": [
 {
-"data": "2026-12-10",
-"frakcja": "Zmieszane (niesegregowane)"
-},
-{
 "data": "2026-12-23",
 "frakcja": "Zmieszane (niesegregowane)"
 },
@@ -185,10 +161,6 @@
 }
 ],
 "Rejon XII": [
-{
-"data": "2026-12-10",
-"frakcja": "Zmieszane (niesegregowane)"
-},
 {
 "data": "2026-12-23",
 "frakcja": "Zmieszane (niesegregowane)"
