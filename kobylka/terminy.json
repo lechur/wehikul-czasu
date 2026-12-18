@@ -1,6 +1,6 @@
 {
-"pobrano": "2026-12-13T20:50Z",
-"zrodlo": "Oficjalne kalendarze Google wywozu odpadów Urzędu Miasta Kobyłka",
+"pobrano": "2026-12-18T19:39Z",
+"zrodlo": "Oficjalne kalendarze Google wywozu odpadów Urzędu Miasta Kobyłka (2026) oraz harmonogram 2027 z kobylka.pl/strona-4040 (PDF zabudowa jednorodzinna i wielorodzinna)",
 "rejony": {
 "Rejon I": [
 {
@@ -9,6 +9,330 @@
 },
 {
 "data": "2026-12-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-04",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-11",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-01",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-08",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-01",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-13",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-03-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-31",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-01",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-01",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-11",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-09-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-04",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-27",
 "frakcja": "Bioodpady"
 }
 ],
@@ -20,33 +344,997 @@
 {
 "data": "2026-12-28",
 "frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-11",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-08",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-13",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-03-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-31",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-11",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-09-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-04",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-27",
+"frakcja": "Bioodpady"
 }
 ],
 "Rejon III": [
-{
-"data": "2026-12-16",
-"frakcja": "Zmieszane (niesegregowane)"
-},
 {
 "data": "2026-12-29",
 "frakcja": "Bioodpady"
 },
 {
 "data": "2026-12-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-12",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-04",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-09",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-04",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-27",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-10",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-10",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-25",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-09-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-29",
 "frakcja": "Zmieszane (niesegregowane)"
 }
 ],
 "Rejon IV": [
 {
-"data": "2026-12-16",
-"frakcja": "Zmieszane (niesegregowane)"
-},
-{
 "data": "2026-12-29",
 "frakcja": "Bioodpady"
 },
 {
 "data": "2026-12-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-11",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-12",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-09",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-27",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-11",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-10",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-25",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-09-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-11",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-29",
 "frakcja": "Zmieszane (niesegregowane)"
 }
 ],
@@ -58,13 +1346,333 @@
 {
 "data": "2026-12-30",
 "frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-13",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-10",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-01",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-09",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-10-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-29",
+"frakcja": "Bioodpady"
 }
 ],
 "Rejon VI": [
-{
-"data": "2026-12-14",
-"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
-},
 {
 "data": "2026-12-21",
 "frakcja": "Zmieszane (niesegregowane)"
@@ -72,49 +1680,1001 @@
 {
 "data": "2026-12-30",
 "frakcja": "Bioodpady"
-}
-],
-"Rejon VII": [
+},
 {
-"data": "2026-12-14",
+"data": "2027-01-04",
 "frakcja": "Zmieszane (niesegregowane)"
 },
 {
-"data": "2026-12-15",
+"data": "2027-01-13",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-14",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
 },
+{
+"data": "2027-01-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-10",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-11",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-11",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-01",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-17",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-09",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-10-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-29",
+"frakcja": "Bioodpady"
+}
+],
+"Rejon VII": [
 {
 "data": "2026-12-28",
 "frakcja": "Zmieszane (niesegregowane)"
 },
 {
 "data": "2026-12-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-14",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-11",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-10",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-17",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-31",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-17",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-23",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-10-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-30",
 "frakcja": "Bioodpady"
 }
 ],
 "Rejon VIII": [
 {
-"data": "2026-12-14",
-"frakcja": "Zmieszane (niesegregowane)"
-},
-{
-"data": "2026-12-17",
-"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
-},
-{
 "data": "2026-12-28",
 "frakcja": "Zmieszane (niesegregowane)"
 },
 {
 "data": "2026-12-31",
 "frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-14",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-11",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-10",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-31",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-23",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-10-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-30",
+"frakcja": "Bioodpady"
 }
 ],
 "Rejon IX": [
-{
-"data": "2026-12-17",
-"frakcja": "Zmieszane (niesegregowane)"
-},
 {
 "data": "2026-12-21",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
@@ -126,13 +2686,329 @@
 {
 "data": "2026-12-31",
 "frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-15",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-12",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-24",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-05-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-24",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-06",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-11-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-31",
+"frakcja": "Bioodpady"
 }
 ],
 "Rejon X": [
-{
-"data": "2026-12-17",
-"frakcja": "Zmieszane (niesegregowane)"
-},
 {
 "data": "2026-12-28",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
@@ -144,6 +3020,326 @@
 {
 "data": "2026-12-31",
 "frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-15",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-12",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-24",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-04-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-24",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-24",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-06",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-11-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-27",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-31",
+"frakcja": "Bioodpady"
 }
 ],
 "Rejon XI": [
@@ -157,6 +3353,330 @@
 },
 {
 "data": "2026-12-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-13",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-10",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-27",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-22",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-30",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-27",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-20",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-11-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-29",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-29",
 "frakcja": "Bioodpady"
 }
 ],
@@ -172,6 +3692,1372 @@
 {
 "data": "2026-12-30",
 "frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-13",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-01-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-10",
+"frakcja": "Bioodpady + choinki"
+},
+{
+"data": "2027-02-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-29",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-22",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-31",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-29",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-27",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-31",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-20",
+"frakcja": "Gabaryty, elektroodpady, opony"
+},
+{
+"data": "2027-11-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-30",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-30",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+}
+],
+"Zabudowa wielolokalowa": [
+{
+"data": "2027-01-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-01-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-01-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-01-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-02-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-02-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-02-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-03-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-03-30",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-03-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-27",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-04-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-04-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-04-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-11",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-18",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-05-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-05-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-05-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-01",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-04",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-04",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-08",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-11",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-11",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-15",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-18",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-18",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-25",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-25",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-06-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-06-29",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-06-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-06",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-13",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-20",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-27",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-07-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-07-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-07-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-03",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-06",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-06",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-10",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-13",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-13",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-17",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-20",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-20",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-24",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-27",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-08-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-08-31",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-08-31",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-24",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-24",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-09-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-09-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-09-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-01",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-01",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-05",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-08",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-08",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-12",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-15",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-15",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-19",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-22",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-22",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-26",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-10-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-10-29",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-10-29",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-02",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-05",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-05",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-09",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-09",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-09",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-12",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-12",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-16",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-16",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-16",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-19",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-19",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-23",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-26",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-26",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-11-30",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-11-30",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-11-30",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-03",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-03",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-07",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-07",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-07",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-10",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-10",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-14",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-14",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-14",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-17",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-17",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-21",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-27",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2027-12-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-28",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2027-12-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2027-12-31",
+"frakcja": "Zmieszane (niesegregowane)"
 }
 ]
 }
