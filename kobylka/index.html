@@ -605,7 +605,7 @@ let SPRAWY=[]; let RADNA=[];
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600);}
 function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem('mk_'+k));localStorage.setItem('mk_'+k,JSON.stringify(v));}catch(e){if(v!==undefined){setTimeout(()=>toast('Brak miejsca w pamięci telefonu – nie udało się zapisać. Usuń stare sprawy ze zdjęciami.'),50);}return null;}}
 const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmtD=d=>new Date(d+'T12:00').toLocaleDateString('pl-PL',{weekday:'short',day:'numeric',month:'long'});
+const fmtD=d=>{const x=new Date(d+'T12:00'),o={weekday:'short',day:'numeric',month:'long'};if(x.getFullYear()!==new Date().getFullYear())o.year='numeric';return x.toLocaleDateString('pl-PL',o);};
 const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'});
 const addDays=(d,n)=>{const x=new Date(d+'T12:00');x.setDate(x.getDate()+n);return x.toLocaleDateString('sv-SE');};
 const addMonths=(d,n)=>{const x=new Date(d+'T12:00');x.setMonth(x.getMonth()+n);return x.toLocaleDateString('sv-SE');};
