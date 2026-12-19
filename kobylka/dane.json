@@ -63,7 +63,8 @@
     "kalendarz_google": "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FWarsaw&showPrint=0&src=a29ieWxrYS5oYXJtb25vZ3JhbUBnbWFpbC5jb20&src=ODAzNDQzMGI1YmIwYjAyOWZjMGFhOWJjZDFjZjIyNTEzMDQ3Nzg1YTkyZGYwMTNkMzU5ZGEzOTQ1YjJjNWMxN0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23039be5",
     "kalendarz_id": "8034430b5bb0b029fc0aa9bcd1cf22513047785a92df013d359da3945b2c5c17@group.calendar.google.com",
     "ical": "https://calendar.google.com/calendar/ical/8034430b5bb0b029fc0aa9bcd1cf22513047785a92df013d359da3945b2c5c17%40group.calendar.google.com/public/basic.ics",
-    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf"
+    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-i.ics"
    },
    {
     "nazwa": "Rejon II",
@@ -99,7 +100,8 @@
     "kalendarz_id": "163447e59ed3d7782977771f9fa2a717f47946de3633e5f4ef63cd4a2fb3a25e@group.calendar.google.com",
     "ical": "https://calendar.google.com/calendar/ical/163447e59ed3d7782977771f9fa2a717f47946de3633e5f4ef63cd4a2fb3a25e%40group.calendar.google.com/public/basic.ics",
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
-    "ulice_sasiedztwo": []
+    "ulice_sasiedztwo": [],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-ii.ics"
    },
    {
     "nazwa": "Rejon III",
@@ -134,7 +136,8 @@
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
     "ulice_sasiedztwo": [
      "Jacka Soplicy"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-iii.ics"
    },
    {
     "nazwa": "Rejon IV",
@@ -171,7 +174,8 @@
      "Aleja Bohaterów Bitwy Warszawskiej 1920",
      "Borówkowa",
      "Tkaczy Kobyłeckich Pasów Kontuszowych"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-iv.ics"
    },
    {
     "nazwa": "Rejon V",
@@ -202,7 +206,8 @@
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
     "ulice_sasiedztwo": [
      "Pogodna"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-v.ics"
    },
    {
     "nazwa": "Rejon VI",
@@ -226,7 +231,8 @@
     "ulice_sasiedztwo": [
      "Partyzantów",
      "Prosta"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-vi.ics"
    },
    {
     "nazwa": "Rejon VII",
@@ -266,7 +272,8 @@
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
     "ulice_sasiedztwo": [
      "ks. Kazimierza Konowrockiego"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-vii.ics"
    },
    {
     "nazwa": "Rejon VIII",
@@ -301,7 +308,8 @@
     "kalendarz_google": "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FWarsaw&showPrint=0&src=a29ieWxrYS5oYXJtb25vZ3JhbUBnbWFpbC5jb20&src=YzE4ZTdmMTljYWRkN2YyNjFiODZhNjNhZGY1MDA5MzlmYWUwMzZiMzk1ZWRhMWJkNzUwM2FkZjQyMDNkMDE2MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23039be5",
     "kalendarz_id": "c18e7f19cadd7f261b86a63adf500939fae036b395eda1bd7503adf4203d0162@group.calendar.google.com",
     "ical": "https://calendar.google.com/calendar/ical/c18e7f19cadd7f261b86a63adf500939fae036b395eda1bd7503adf4203d0162%40group.calendar.google.com/public/basic.ics",
-    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf"
+    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-viii.ics"
    },
    {
     "nazwa": "Rejon IX",
@@ -346,7 +354,8 @@
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
     "ulice_sasiedztwo": [
      "Osiedlowa"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-ix.ics"
    },
    {
     "nazwa": "Rejon X",
@@ -378,7 +387,8 @@
     "kalendarz_google": "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FWarsaw&showPrint=0&src=a29ieWxrYS5oYXJtb25vZ3JhbUBnbWFpbC5jb20&src=OTBmMTdkNTkyOGFhNmFjY2VkN2Q3Zjc3ZTc0ZmRiMDhmNDFhYWE1NDk4ZmNlODRkMzhiODg3OGMxOTRmMDQ4NkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23039be5",
     "kalendarz_id": "90f17d5928aa6acced7d7f77e74fdb08f41aaa5498fce84d38b8878c194f0486@group.calendar.google.com",
     "ical": "https://calendar.google.com/calendar/ical/90f17d5928aa6acced7d7f77e74fdb08f41aaa5498fce84d38b8878c194f0486%40group.calendar.google.com/public/basic.ics",
-    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf"
+    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-x.ics"
    },
    {
     "nazwa": "Rejon XI",
@@ -413,7 +423,8 @@
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
     "ulice_sasiedztwo": [
      "Królowej Jadwigi"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-xi.ics"
    },
    {
     "nazwa": "Rejon XII",
@@ -451,7 +462,8 @@
     "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf",
     "ulice_sasiedztwo": [
      "Żołnierska"
-    ]
+    ],
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/rejon-xii.ics"
    },
    {
     "nazwa": "Zabudowa wielolokalowa",
@@ -460,7 +472,8 @@
     "kalendarz_google": "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FWarsaw&showPrint=0&src=a29ieWxrYS5oYXJtb25vZ3JhbUBnbWFpbC5jb20&src=NjRlMGFjYTBmMmVlNDJlYzRmOWQ0OWM4YTQxMGEyMTQ5OTNiNmI4YmRhMTY5NDc2MzZlOGIwYmUxYTYwZWZjOUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23039be5",
     "kalendarz_id": "64e0aca0f2ee42ec4f9d49c8a410a214993b6b8bda16947636e8b0be1a60efc9@group.calendar.google.com",
     "ical": "https://calendar.google.com/calendar/ical/64e0aca0f2ee42ec4f9d49c8a410a214993b6b8bda16947636e8b0be1a60efc9%40group.calendar.google.com/public/basic.ics",
-    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf"
+    "pdf": "https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf",
+    "ics": "https://chiawiem.pl/stacja-kobylka/kalendarz/zabudowa-wielolokalowa.ics"
    }
   ],
   "zrodlo": "https://www.kobylka.pl/strona-4040-harmonogram_odbioru_odpadow_2027_r.html",

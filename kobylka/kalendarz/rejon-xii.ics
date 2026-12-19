@@ -1,0 +1,1315 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stacja Kobylka//Wywoz odpadow//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wywóz odpadów Kobyłka – Rejon XII
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Terminy wywozu odpadów\, Rejon XII\, według harmonogramu Urz
+ ędu Miasta Kobyłka. Stacja Kobyłka – inicjatywa radnej Edyty Zbieć\,
+  nie jest usługą Urzędu.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wywoz-20261223-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20261230-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270107-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270113-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Wywóz: Choinki\, Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Choinki\, Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270121-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270127-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270128-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270204-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270210-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Wywóz: Choinki\, Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Choinki\, Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270218-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270224-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270225-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270304-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270310-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270317-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270318-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270324-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270325-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270401-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270407-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270414-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270415-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270421-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270429-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)\, Zmiesza
+ ne
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+ \, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270505-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270512-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270513-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270519-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270522-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Wywóz: Gabaryty i elektroodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Gabaryty i elektroodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270525-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270526-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270531-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270602-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270609-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270610-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270616-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270623-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270624-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270629-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270630-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270707-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270708-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270714-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270721-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270722-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270727-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270728-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270804-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270805-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270811-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270818-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270819-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270825-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270831-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270901-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270902-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270908-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270915-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270916-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270922-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270928-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270929-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270930-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271006-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271013-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271014-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271020-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271027-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271028-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)\, Zmiesza
+ ne
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+ \, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271103-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271109-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271117-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271120-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Wywóz: Gabaryty i elektroodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Gabaryty i elektroodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271124-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271125-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271130-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271208-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271209-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271223-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271229-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271230-rejon-xii@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon XII. Odpady wystaw przed posesję do 6:00 w dniu odbioru.
+  Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d3
+ 227cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1341 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stacja Kobylka//Wywoz odpadow//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wywóz odpadów Kobyłka – Rejon VI
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Terminy wywozu odpadów\, Rejon VI\, według harmonogramu Urz
+ ędu Miasta Kobyłka. Stacja Kobyłka – inicjatywa radnej Edyty Zbieć\,
+  nie jest usługą Urzędu.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wywoz-20261221-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20261230-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270104-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270113-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Wywóz: Choinki\, Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Choinki\, Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270114-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270118-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270127-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270201-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270210-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Wywóz: Choinki\, Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Choinki\, Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270211-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270215-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270224-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270301-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270310-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270311-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270315-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270317-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270324-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270330-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270401-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Wywóz: Gabaryty i elektroodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Gabaryty i elektroodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270407-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270412-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270414-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270415-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270421-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270426-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270505-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270510-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270512-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270514-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270519-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270524-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270526-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270602-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270607-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270609-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270615-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270616-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270621-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270623-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270630-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270705-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270707-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270713-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270714-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270719-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270721-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270728-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270802-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270804-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270811-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270816-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270817-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270818-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270825-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270830-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270901-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270908-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270913-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270914-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270915-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270922-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270927-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270929-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271006-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271009-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Wywóz: Gabaryty i elektroodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Gabaryty i elektroodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271011-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271013-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271014-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271020-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271025-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271027-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271103-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271108-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271116-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271117-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271122-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271124-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271206-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271208-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271214-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Segregowane (tworzywa i metale\, papier\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271220-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271229-rejon-vi@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Wywóz: Bioodpady
+DESCRIPTION:Rejon VI. Odpady wystaw przed posesję do 6:00 w dniu odbioru. 
+ Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium/port_4040/d32
+ 27cf364e454ce2f3a742ae5dc29d1b2808a9b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

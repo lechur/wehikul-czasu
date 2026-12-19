@@ -13,6 +13,7 @@ Radni: adres e-mail do przyjmowania spraw dopisuje się w `radni.json`.
 - `radni_aktywnosc.json`: liczby interpelacji i zapytań z rejestru BIP (kobylka.bipgmina.pl/wiadomosci/dzial/4449).
 - `dane.json` → rada.sesje_daty, rada.dyzury_daty, wydarzenia.
   Dla każdego nowego wydarzenia otwórz jego stronę i uzupełnij pola: `opis` (1–3 zdania własnymi słowami), `godzina_do`, `data_do`, `adres`, `organizator`, `wstep`, `zapisy`, `zapisy_url`, `dla_kogo`, `kategoria`, `obraz`. Aplikacja pokazuje je w karcie wydarzenia i w pliku kalendarza.
+- Po każdej zmianie `terminy.json` uruchom `python3 scripts/kalendarze.py`: odświeża kalendarze rejonów do subskrypcji (`kalendarz/*.ics`, adresy w `dane.json` → odpady.rejony[].ics; przyciski „Do Kalendarza Google” i „Do kalendarza iPhone’a” prowadzą do nich).
 - Po każdej zmianie danych podnieś numer wersji w `sw.js` (const C='kobylka-vN').
 - `budzet.json` → `projekt_nastepny`: projekt budżetu na kolejny rok (BIP, dział 8379). Gdy pojawi się załącznik PDF, dopisz kwoty; po uchwaleniu budżetu przełącz cały plik na nowy rok i usuń to pole.
 - Wyłączenia prądu: aplikacja czyta listę zyciepw.pl (`wp-json/zdr/v1/wylaczenia`) i tygodniowy artykuł „Planowane wyłączenia prądu w Powiecie Wołomińskim” (WP REST, tabela Miasto | Ulica | Start | Koniec). Jeśli lista automatyczna długo pokazuje 0 dla całego PGE, zgłoś awarię importu PGE we wtyczce zdr.

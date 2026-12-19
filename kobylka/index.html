@@ -916,9 +916,9 @@ function odpady(){
  $('#o-rejon').innerHTML=`<b style="color:var(--ink)">${x.u}</b> · ${r.nazwa}`+(info&&info.gps?` · ustalone z lokalizacji (ok. ${info.m} m)`:'')+
   (x.sas?`<div class="warn">Tej ulicy nie ma na liście Urzędu. Rejon przypisałam według sąsiednich ulic. Sprawdź w <a href="${r.pdf||src}">harmonogramie PDF</a>.</div>`:'');
  const up=(Array.isArray(r.terminy)?r.terminy:[]).filter(t=>t.data>=today()).sort((a,b)=>a.data<b.data?-1:1);
- const cid=r.kalendarz_id?encodeURIComponent(r.kalendarz_id):'',wc=r.ical?r.ical.replace(/^https:/,'webcal:'):'';
+ const wc=r.ics?r.ics.replace(/^https:/,'webcal:'):(r.ical?r.ical.replace(/^https:/,'webcal:'):''),cid=r.ics?encodeURIComponent(wc):(r.kalendarz_id?encodeURIComponent(r.kalendarz_id):'');
  const btns=`<div class="flex-wrap">${(r.terminy||[]).some(t=>t.data>=today())?`<button class="btn sm gold" id="o-ics">Przypomnienia w telefonie</button>`:''}${cid?`<a class="btn sm" href="https://calendar.google.com/calendar/u/0/r?cid=${cid}">Do Kalendarza Google</a>`:''}${wc?`<a class="btn sm line" href="${wc}">Do kalendarza iPhone’a</a>`:''}${r.pdf?`<a class="btn sm line" href="${r.pdf}">Harmonogram PDF</a>`:''}</div>`;
- const stopka=`<p class="mut">Daty z oficjalnego kalendarza wywozu Urzędu Miasta Kobyłka${(r.terminy||[]).length?' (opublikowane do '+fmtD(r.terminy[r.terminy.length-1].data)+')':''}. Dodaj kalendarz rejonu do telefonu, a nowe terminy pojawią się same.</p>`;
+ const stopka=`<p class="mut">Daty z oficjalnego harmonogramu wywozu Urzędu Miasta Kobyłka${(r.terminy||[]).length?' (opublikowane do '+fmtD(r.terminy[r.terminy.length-1].data)+')':''}. Dodaj kalendarz rejonu do telefonu (Google albo iPhone), a terminy i zmiany pojawią się same.</p>`;
  if(!up.length){$('#o-terminy').innerHTML=`<div class="card"><b>Terminy wywozu: ${r.nazwa}</b><p class="mut">Urząd nie opublikował jeszcze terminów na kolejny okres. Dodaj oficjalny kalendarz rejonu do telefonu albo otwórz harmonogram PDF, a zobaczysz je od razu po publikacji.</p>${btns}</div>`;
   $('#s-waste').innerHTML=`<div class="mut">${x.u} · ${r.nazwa}</div><div class="flex-wrap" style="margin-top:6px">${cid?`<a class="btn sm" href="https://calendar.google.com/calendar/u/0/r?cid=${cid}">Wywóz w moim kalendarzu</a>`:''}<button class="btn sm line" data-go="odpady">Szczegóły</button></div>`;return;}
  const g=grupuj(up),[d0,b0]=g[0];

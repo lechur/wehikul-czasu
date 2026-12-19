@@ -1,0 +1,1813 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stacja Kobylka//Wywoz odpadow//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wywóz odpadów Kobyłka – Zabudowa wielolokalowa
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Terminy wywozu odpadów\, Zabudowa wielolokalowa\, według har
+ monogramu Urzędu Miasta Kobyłka. Stacja Kobyłka – inicjatywa radnej E
+ dyty Zbieć\, nie jest usługą Urzędu.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wywoz-20270104-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270105-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270108-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270112-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270115-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270119-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270122-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270126-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270129-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270202-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270205-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270209-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270212-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270216-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270219-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270223-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270226-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270302-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270305-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270309-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270312-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270316-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270319-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270323-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270326-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270330-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270402-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270406-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270409-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270413-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270416-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270420-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270423-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270427-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270430-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270504-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270507-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270511-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270514-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270518-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270521-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270525-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270528-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270601-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270604-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270608-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270611-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270615-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270618-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270622-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270625-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270629-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270702-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270706-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270709-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270713-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270716-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270720-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270723-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270727-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270730-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270803-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270806-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270810-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270813-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270817-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270820-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270824-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270827-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270831-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270903-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270907-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270910-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270914-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270917-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270921-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270924-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20270928-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271001-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271005-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271008-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271012-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271015-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271019-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271022-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271026-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271029-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271102-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271105-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271109-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271112-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271116-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271119-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271123-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271126-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271130-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271203-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271207-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271210-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271214-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271217-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271221-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271223-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271227-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Wywóz: Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271228-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papier\, szkł
+ o)
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Segregowane (tworzywa i metale\, papi
+ er\, szkło)
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wywoz-20271231-zabudowa-wielolokalowa@stacja-kobylka
+DTSTAMP:20261219T063222Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Wywóz: Bioodpady\, Zmieszane
+DESCRIPTION:Zabudowa wielolokalowa. Odpady wystaw przed posesję do 6:00 w 
+ dniu odbioru. Harmonogram: https://www.kobylka.pl/uploads/pub/repozytorium
+ /port_4040/4c5ea49d9f9104d85607b83b4a1dd8aaefe7555e.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: Bioodpady\, Zmieszane
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
