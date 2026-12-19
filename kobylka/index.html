@@ -313,7 +313,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
   <div class="card"><label for="o-ulica">Twoja ulica i numer domu</label>
    <div class="ac"><input id="o-ulica" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search" placeholder="np. Wołomińska 12"><button class="ac-x" id="o-x" aria-label="Wyczyść">×</button><div id="o-pod" class="ac-list" role="listbox"></div></div>
    <button class="btn line wide" id="o-gps" style="margin-top:10px">📍 Zlokalizuj mnie</button>
-   <div class="mut" id="o-rejon" style="margin-top:8px"></div><div class="mut" style="margin-top:8px">Mieszkasz w bloku? Wywóz z zabudowy wielolokalowej ma osobny harmonogram. Zapytaj zarządcę budynku albo sprawdź harmonogram na kobylka.pl.</div></div>
+   <div class="mut" id="o-rejon" style="margin-top:8px"></div><div class="mut" style="margin-top:8px">Mieszkasz w bloku? Wywóz z zabudowy wielolokalowej ma osobny harmonogram. <button class="btn sm line" id="o-blok" style="margin-top:6px">Mieszkam w bloku</button></div></div>
   <div id="o-terminy"></div>
   <h3>Gdzie to wyrzucić?</h3>
   <div class="card"><input id="o-szukaj" aria-label="Szukaj, gdzie wyrzucić" placeholder="np. gazety, słoik, folia, liście"><p class="mut" style="margin:6px 0 0">Kolory pojemników według zasad ogólnopolskich, listy według kobylka.pl.</p><div id="o-wynik"></div></div>
@@ -879,17 +879,17 @@ function podpowiedzi(){const A=adres($('#o-ulica').value),q=A.q;$('#o-x').style.
  box.querySelectorAll('button').forEach(bt=>bt.onmousedown=bt.ontouchstart=ev=>{ev.preventDefault();wybierzUlice(hit[+bt.dataset.i].u,null,A.nr);});}
 function domGeo(u,nr){store('dom',null);if(!nr)return;fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=pl&city='+encodeURIComponent('Kobyłka')+'&street='+encodeURIComponent(nr+' '+u)).then(r=>r.json()).then(j=>{const p=j&&j[0];if(!p)return;const la=+p.lat,lo=+p.lon;if(la>52.29&&la<52.38&&lo>21.14&&lo<21.27&&store('ulica')===u&&store('nr')===nr){store('dom',[+la.toFixed(5),+lo.toFixed(5)]);odpady();}}).catch(()=>{});}
 function wybierzUlice(u,info,nr){nr=nr||'';$('#o-ulica').value=u+(nr?' '+nr:'');$('#o-pod').style.display='none';$('#o-ulica').blur();const zm=store('ulica')!==u||(store('nr')||'')!==nr;store('ulica',u);store('nr',nr||null);store('ulica_info',info||null);if(zm)domGeo(u,nr);odpady();agenda();if(window._onb){window._onb=0;go('start');toast('Gotowe. Pokazuję terminy dla ulicy '+u+'.');}}
-$('#o-ulica').addEventListener('input',podpowiedzi);$('#o-ulica').addEventListener('focus',podpowiedzi);
+$('#o-ulica').addEventListener('input',()=>store('blok',null));$('#o-ulica').addEventListener('input',podpowiedzi);$('#o-blok').onclick=()=>{const on=!store('blok');store('blok',on?1:null);if(on){$('#o-ulica').value='';}odpady();if(on)toast('Pokazuję harmonogram zabudowy wielolokalowej');};$('#o-ulica').addEventListener('focus',podpowiedzi);
 $('#o-ulica').addEventListener('blur',()=>setTimeout(()=>{$('#o-pod').style.display='none';const v=$('#o-ulica').value,x=rejonUlicy(v),nr=adres(v).nr;if(x&&(x.u!==store('ulica')||nr!==(store('nr')||'')))wybierzUlice(x.u,null,nr);},150));
 $('#o-ulica').addEventListener('keydown',e=>{if(e.key==='Enter'){const f=$('#o-pod').querySelector('button');if(f){e.preventDefault();f.dispatchEvent(new Event('mousedown'));}}});
-$('#o-x').onclick=()=>{$('#o-ulica').value='';store('ulica',null);store('nr',null);store('dom',null);store('ulica_info',null);podpowiedzi();$('#o-ulica').focus();odpady();};
+$('#o-x').onclick=()=>{store('blok',null);$('#o-ulica').value='';store('ulica',null);store('nr',null);store('dom',null);store('ulica_info',null);podpowiedzi();$('#o-ulica').focus();odpady();};
 function fwd(lon,lat){const a=6378137,f=1/298.257222101,k0=0.9993,lon0=19*R,FE=500000,FN=-5300000,n=f/(2-f),A=a/(1+n)*(1+n*n/4+n**4/64),e=Math.sqrt(f*(2-f));
  const al=[n/2-2*n*n/3+5*n**3/16,13*n*n/48-3*n**3/5,61*n**3/240];const p=lat*R,l=lon*R-lon0;
  const t=Math.sinh(Math.atanh(Math.sin(p))-e*Math.atanh(e*Math.sin(p)));const xi=Math.atan2(t,Math.cos(l)),eta=Math.atanh(Math.sin(l)/Math.sqrt(1+t*t));
  let x=xi,y=eta;for(let j=0;j<3;j++){x+=al[j]*Math.sin(2*(j+1)*xi)*Math.cosh(2*(j+1)*eta);y+=al[j]*Math.cos(2*(j+1)*xi)*Math.sinh(2*(j+1)*eta);}return[FE+k0*A*y,FN+k0*A*x];}
 async function najblizszaUlica(lat,lon){if(!UGEO)UGEO=await fetch('ulice_geo.json').then(r=>r.json());const[E,N]=fwd(lon,lat);const X=E/10-UGEO.origin10m[0],Y=N/10-UGEO.origin10m[1];
  let best=null,bd=1e18;for(const u in UGEO.ulice)for(const p of UGEO.ulice[u]){const d=(p[0]-X)**2+(p[1]-Y)**2;if(d<bd){bd=d;best=u;}}return{u:best,m:Math.round(Math.sqrt(bd)*10)};}
-$('#o-gps').onclick=()=>{const b=$('#o-gps');if(!navigator.geolocation){toast('Ten telefon nie udostępnia lokalizacji. Wpisz ulicę.');return;}
+$('#o-gps').onclick=()=>{store('blok',null);const b=$('#o-gps');if(!navigator.geolocation){toast('Ten telefon nie udostępnia lokalizacji. Wpisz ulicę.');return;}
  b.disabled=true;b.textContent='📍 Szukam Twojej ulicy…';
  navigator.geolocation.getCurrentPosition(async pos=>{b.disabled=false;b.textContent='📍 Zlokalizuj mnie';
   try{const r=await najblizszaUlica(pos.coords.latitude,pos.coords.longitude);
@@ -909,7 +909,7 @@ function odpady(){
  const ok=DANE&&DANE.odpady&&DANE.odpady.rejony&&DANE.odpady.rejony.length;
  const src=DANE&&DANE.odpady&&DANE.odpady.zrodlo||'https://www.kobylka.pl/strona-3975-harmonogram_odbioru_odpadow_styczen.html';
  if(!ok){$('#o-terminy').innerHTML=`<div class="card mut">Harmonogram jest na <a href="${src}">kobylka.pl</a>.</div>`;$('#s-waste').innerHTML=$('#o-terminy').innerHTML;return;}
- if(store('ulica')!=null&&typeof store('ulica')!=='string')store('ulica',null);const u=$('#o-ulica').value||((store('ulica')||'')+(store('nr')?' '+store('nr'):''));$('#o-ulica').value=u;$('#o-x').style.display=u?'block':'none';const x=rejonUlicy(u);
+ if(store('ulica')!=null&&typeof store('ulica')!=='string')store('ulica',null);const u=$('#o-ulica').value||((store('ulica')||'')+(store('nr')?' '+store('nr'):''));$('#o-ulica').value=u;$('#o-x').style.display=u?'block':'none';const rb=DANE.odpady.rejony.find(q=>/^Zabudowa/.test(q.nazwa));const bl=$('#o-blok');if(bl)bl.textContent=store('blok')?'Wróć do wyszukiwania ulicy':'Mieszkam w bloku';const x=store('blok')&&rb?{u:'Blok (zabudowa wielolokalowa)',r:rb}:rejonUlicy(u);
  if(!x){$('#o-rejon').textContent=u?'Nie znam tej ulicy. Wybierz ją z podpowiedzi.':'Wpisz ulicę albo użyj lokalizacji, a pokażę najbliższe wywozy.';$('#o-terminy').innerHTML='';
   $('#s-waste').innerHTML='<p class="mut" style="margin:0 0 8px">Ustaw swoją ulicę, a pokażę, kiedy wystawić pojemniki.</p><button class="btn sm" data-go="odpady">Ustaw ulicę</button>';return;}
  const r=x.r,info=store('ulica_info');

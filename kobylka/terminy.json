@@ -1,5 +1,5 @@
 {
-"pobrano": "2026-12-18T19:39Z",
+"pobrano": "2026-12-19T06:36Z",
 "zrodlo": "Oficjalne kalendarze Google wywozu odpadów Urzędu Miasta Kobyłka (2026) oraz harmonogram 2027 z kobylka.pl/strona-4040 (PDF zabudowa jednorodzinna i wielorodzinna)",
 "rejony": {
 "Rejon I": [
@@ -4019,6 +4019,46 @@
 }
 ],
 "Zabudowa wielolokalowa": [
+{
+"data": "2026-12-21",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2026-12-21",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2026-12-22",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2026-12-23",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2026-12-23",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2026-12-28",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2026-12-28",
+"frakcja": "Zmieszane (niesegregowane)"
+},
+{
+"data": "2026-12-29",
+"frakcja": "Segregowane: tworzywa i metale, papier, szkło"
+},
+{
+"data": "2026-12-31",
+"frakcja": "Bioodpady"
+},
+{
+"data": "2026-12-31",
+"frakcja": "Zmieszane (niesegregowane)"
+},
 {
 "data": "2027-01-04",
 "frakcja": "Zmieszane (niesegregowane)"

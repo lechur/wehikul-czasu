@@ -74,14 +74,17 @@ for para, lst in G.items():
     for r in para:
         nowe['Rejon ' + r].extend({'data': dt.date(ROK, m, d).isoformat(), 'frakcja': FG} for m, d in lst)
 nowe['Zabudowa wielolokalowa'] = [x for f, spec in W.items() for x in daty(spec, f)]
+# Grudzień 2026 dla bloków z PDF 2026 (kalendarz Google Urzędu dla zabudowy wielolokalowej jest pusty).
+W_GRU_2026 = {FZ: [21, 23, 28, 31], FB: [21, 23, 28, 31], FS: [22, 29]}
+nowe['Zabudowa wielolokalowa'] += [{'data': dt.date(2026, 12, d).isoformat(), 'frakcja': f} for f, dd in W_GRU_2026.items() for d in dd]
 
 if __name__ == '__main__':
     t = json.load(open('terminy.json', encoding='utf-8'))
     for rej, lst in nowe.items():
-        stare = [x for x in t['rejony'].get(rej, []) if x['data'] < f'{ROK}-01-01']
+        stare = [x for x in t['rejony'].get(rej, []) if x['data'] < f'{ROK}-01-01' and x not in lst and x['data'] >= dt.date.today().isoformat()]
         t['rejony'][rej] = sorted(stare + lst, key=lambda x: (x['data'], x['frakcja']))
     t['zrodlo'] = ('Oficjalne kalendarze Google wywozu odpadów Urzędu Miasta Kobyłka (2026) oraz harmonogram 2027 '
                    'z kobylka.pl/strona-4040 (PDF zabudowa jednorodzinna i wielorodzinna)')
-    t['pobrano'] = dt.datetime.utcnow().isoformat(timespec='minutes') + 'Z'
+    t['pobrano'] = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec='minutes') + 'Z'
     json.dump(t, open('terminy.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     for rej, lst in t['rejony'].items(): print(rej, len(lst))
