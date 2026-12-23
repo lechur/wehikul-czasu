@@ -872,7 +872,14 @@
    "email": "zbigniew.turek@kobylka.pl"
   }
  ],
- "pszok": "ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny. Uwaga: 23 grudnia 2026 r. PSZOK będzie nieczynny.",
+ "pszok_godziny": {"0": null, "1": null, "2": "7:00–13:00", "3": "7:00–13:00", "4": "12:00–18:00", "5": "12:00–18:00", "5_lato": "12:00–20:00", "6": "8:00–16:00"},
+ "zmiany_godzin": [
+  {"data": "2026-12-23", "co": "pszok", "stan": "nieczynny", "tekst": "", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"},
+  {"data": "2026-12-23", "co": "urzad", "stan": "nieczynny", "tekst": "", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"},
+  {"data": "2027-01-02", "co": "pszok", "stan": "nieczynny", "tekst": "", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"},
+  {"data": "2027-01-04", "co": "pszok", "stan": "czynny", "tekst": "W poniedziałki PSZOK jest zwykle zamknięty. Godzin Urząd nie podał", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"}
+ ],
+ "pszok": "ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.",
  "rada": {
   "okregi": [
    {

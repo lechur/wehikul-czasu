@@ -286,6 +286,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
 <!-- START -->
 <section class="view on" id="v-start">
   <div id="hero"></div>
+  <div class="card" id="zm-alert" role="status" hidden style="background:var(--warnbg);border:1px solid var(--warnbd);box-shadow:none"></div>
   <button class="card lok-teaser" id="sr-teaser" data-go="srodowisko" hidden style="box-shadow:none"></button>
   <button class="card lok-teaser" id="dz-alert" data-go="dziki" hidden style="background:var(--warnbg);box-shadow:none"></button>
   <div class="card" id="s-waste"></div>
@@ -314,6 +315,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
    <div class="ac"><input id="o-ulica" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search" placeholder="np. Wołomińska 12"><button class="ac-x" id="o-x" aria-label="Wyczyść">×</button><div id="o-pod" class="ac-list" role="listbox"></div></div>
    <button class="btn line wide" id="o-gps" style="margin-top:10px">📍 Zlokalizuj mnie</button>
    <div class="mut" id="o-rejon" style="margin-top:8px"></div><div class="mut" style="margin-top:8px">Mieszkasz w bloku? Wywóz z zabudowy wielolokalowej ma osobny harmonogram. <button class="btn sm line" id="o-blok" style="margin-top:6px">Mieszkam w bloku</button></div></div>
+  <div id="o-zm"></div>
   <div id="o-terminy"></div>
   <h3>Gdzie to wyrzucić?</h3>
   <div class="card"><input id="o-szukaj" aria-label="Szukaj, gdzie wyrzucić" placeholder="np. gazety, słoik, folia, liście"><p class="mut" style="margin:6px 0 0">Kolory pojemników według zasad ogólnopolskich, listy według kobylka.pl.</p><div id="o-wynik"></div></div>
@@ -491,6 +493,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
 <section class="view" id="v-urzad">
   <h2>Załatw w Urzędzie</h2>
   <div class="card"><div class="row"><span class="ico-l c2"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6M9 10.5h.01M15 10.5h.01"/></svg></span><div class="grow"><b>Urząd Miasta Kobyłka</b><div class="mut" id="u-adres"></div></div></div>
+   <div id="u-zm"></div>
    <div id="u-godz" style="margin-top:10px"></div>
    <div class="flex-wrap" style="margin-top:10px" id="u-akcje"></div></div>
   <h3>Terminy płatności</h3>
@@ -643,12 +646,13 @@ function skyTick(){const t=Date.now();const m=moon(t);if($('#v-start').classList
 
 /* ===== nawigacja ===== */
 let _pop=false;window.addEventListener('popstate',e=>{_pop=true;go((e.state&&e.state.v)||'start');_pop=false;});
-function go(v){if(!_pop&&history.state?.v!==v)history.pushState({v},'',location.pathname+location.search+'#'+v);$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));$$('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===(TAB[v]||v)));{const hd=document.querySelector('header.app');if(hd)hd.classList.toggle('sub',!['start','odpady','zglos','miasto','menu'].includes(v));}window.scrollTo(0,0);if(window.modGo)modGo(v);if(v==='dziki')dzikiInit();if(DANE){if(v==='start'){agenda();srodowisko(false);}if(v==='rada')renderRada();if(v==='radny')renderRadny();if(v==='srodowisko')srodowisko(true);if(v==='urzad')renderUrzad();if(v==='menu')adresMenu();}
+function go(v){if(!_pop&&history.state?.v!==v)history.pushState({v},'',location.pathname+location.search+'#'+v);$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));$$('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===(TAB[v]||v)));{const hd=document.querySelector('header.app');if(hd)hd.classList.toggle('sub',!['start','odpady','zglos','miasto','menu'].includes(v));}window.scrollTo(0,0);if(window.modGo)modGo(v);if(v==='dziki')dzikiInit();if(DANE){zmianyPokaz();zmianyPobierz();if(v==='start'){agenda();srodowisko(false);}if(v==='rada')renderRada();if(v==='radny')renderRadny();if(v==='srodowisko')srodowisko(true);if(v==='urzad')renderUrzad();if(v==='menu')adresMenu();}
  if(v==='zglos')drawMap(); if(v==='wiecej'||v==='start')skyTick(); if(v==='odkryj'){mine();baSize();}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go);if(b.dataset.scroll){const t=document.getElementById(b.dataset.scroll);if(t)setTimeout(()=>t.scrollIntoView({block:'start'}),30);}}});
 const TAB={start:'start',odpady:'odpady',zglos:'zglos',miasto:'miasto',menu:'menu',sprawy:'menu',kal:'miasto',firmy:'miasto',wiecej:'miasto',odkryj:'miasto',dziki:'miasto',urzad:'miasto',rada:'miasto',lokalnie:'miasto',radny:'miasto',srodowisko:'miasto',mapazgl:'zglos',kom:'miasto',budzet:'miasto',wniosekb:'miasto',bo:'miasto',budowa:'miasto',umowy:'miasto'};
 window.addEventListener('scroll',()=>{const h=document.querySelector('header.app');if(h)h.classList.toggle('sc',scrollY>4);},{passive:true});
-(()=>{const d=new Date().toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'});const e=document.getElementById('hdate');if(e)e.textContent=d.charAt(0).toUpperCase()+d.slice(1);})();
+function dataNaglowka(){const d=new Date().toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'});const e=document.getElementById('hdate');if(e)e.textContent=d.charAt(0).toUpperCase()+d.slice(1);}
+dataNaglowka();
 
 
 /* ===== motyw ===== */
@@ -673,6 +677,30 @@ function renderTerminy(){const L=terminyPlatnosci();
  const seen=new Set(),S=L.filter(x=>{const k=x.lab.split(',')[0];if(seen.has(k))return false;seen.add(k);return true;});$('#s-terminy').innerHTML=S.slice(0,3).map(termRow).join('')+'<p class="mut" style="margin:8px 0 0">Podatek: raty dla osób fizycznych, kwota w decyzji z Urzędu. Opłata za odpady: za poprzedni miesiąc.</p>';
  $('#u-terminy').innerHTML=L.filter(x=>/Podatek|Opłata/.test(x.lab)).slice(0,5).map(termRow).join('')+'<p class="mut" style="margin:8px 0 0">Podatek od nieruchomości: jeśli kwota nie przekracza 100 zł, płacisz całość do 15 marca.</p>'+
   ((DANE&&DANE.odpady&&DANE.odpady.oplata&&DANE.odpady.oplata.opis)?`<p class="mut">${DANE.odpady.oplata.opis}</p>`:'');}
+/* ===== zmiany godzin: PSZOK i Urząd =====
+   Dwa źródła: dane.json → zmiany_godzin (wpisy ręczne, mają pierwszeństwo) i komunikaty.php (co godzinę czyta kobylka.pl). */
+const ZM_URL='https://chiawiem.pl/stacja-kobylka/komunikaty.php',ZM_N={pszok:'PSZOK',urzad:'Urząd Miasta'};
+let ZM=null,ZM_T=0;
+function zmianyLista(){const m=new Map();const ok=z=>z&&/^\d{4}-\d\d-\d\d$/.test(z.data)&&ZM_N[z.co];
+ ((ZM&&ZM.zmiany)||[]).filter(ok).forEach(z=>m.set(z.data+z.co,z));((DANE&&DANE.zmiany_godzin)||[]).filter(ok).forEach(z=>m.set(z.data+z.co,z));
+ return[...m.values()].filter(z=>z.data>=today()).sort((a,b)=>a.data+a.co<b.data+b.co?-1:1);}
+function zmTyt(z){return ZM_N[z.co]+(z.stan==='nieczynny'?' nieczynny':z.stan==='czynny'?' czynny (zmiana godzin)':': zmiana godzin');}
+function swieto(d){const y=+d.slice(0,4),a=y%19,b=y/100|0,c=y%100,h=(19*a+b-(b>>2)-((b-((b+8)/25|0)+1)/3|0)+15)%30,l=(32+2*(b%4)+2*(c>>2)-h-c%4)%7,m=(a+11*h+22*l)/451|0,q=h+l-7*m+114;
+ const w=`${y}-${String(q/31|0).padStart(2,'0')}-${String(q%31+1).padStart(2,'0')}`;return['01-01','01-06','05-01','05-03','08-15','11-01','11-11','12-24','12-25','12-26'].includes(d.slice(5))||[0,1,49,60].some(n=>addDays(w,n)===d);}
+function pszokDzis(){const d=today(),z=zmianyLista().find(x=>x.co==='pszok'&&x.data===d),G=DANE&&DANE.pszok_godziny;if(z)return[zmTyt(z).replace('PSZOK','Dziś'),z.stan!=='czynny'];
+ if(swieto(d))return['Dziś święto, PSZOK może być nieczynny',true];if(!G)return null;const n=new Date(d+'T12:00').getDay(),mc=+d.slice(5,7),g=n===5&&mc>=4&&mc<=9&&G['5_lato']||G[n];return g?['Dziś czynny '+g,false]:['Dziś nieczynny',true];}
+function zmWiersz(z){const l=/^https:\/\/(www\.)?kobylka\.pl\//.test(z.zrodlo||'')?`<a href="${esc(z.zrodlo)}" target="_blank" rel="noopener">Komunikat Urzędu</a>`:'';return`<div style="padding:4px 0"><b>${kiedy(z.data)}: ${zmTyt(z)}</b><div class="mut">${z.tekst?esc(z.tekst.replace(/\.$/,''))+'. ':''}${l}</div></div>`;}
+function zmianyPokaz(){const L=zmianyLista(),t=today(),j=addDays(t,1),A=$('#zm-alert'),B=L.filter(z=>z.data<=j);
+ if(A){A.hidden=!B.length;A.innerHTML=B.map(zmWiersz).join('');}
+ const O=$('#o-zm'),OL=L.filter(z=>z.co==='pszok'&&z.data<=addDays(t,14));if(O)O.innerHTML=OL.length?`<div class="warn" style="margin:0 0 12px;font-size:14px">${OL.map(zmWiersz).join('')}</div>`:'';
+ const U=$('#u-zm'),UL=L.filter(z=>z.co==='urzad');if(U)U.innerHTML=(UL.length?`<div class="warn" style="font-size:14px">${UL.map(zmWiersz).join('')}</div>`:'')+(swieto(t)&&!UL.some(z=>z.data===t)?'<div class="warn">Dziś jest dzień ustawowo wolny od pracy.</div>':'');
+ const P=$('#o-pszok'),s=pszokDzis();if(P){const sp=ZM&&ZM.sprawdzono,stare=!sp||Date.now()-new Date(sp)>2*864e5;
+  P.innerHTML=`<b>PSZOK</b>${s?` <span class="tag" style="${s[1]?'background:var(--warnbg)':''}">${s[0]}</span>`:''}<div class="mut">${(DANE&&DANE.pszok)||'ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.'}</div>`+
+  L.filter(z=>z.co==='pszok'&&z.data>addDays(t,14)).map(zmWiersz).join('')+`<div class="mut" style="margin-top:6px">${stare?'Nie udało się teraz sprawdzić komunikatów Urzędu. Przed wyjazdem zadzwoń albo zajrzyj na':'Komunikaty Urzędu sprawdzone '+new Date(sp).toLocaleString('pl-PL',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'. Źródło:'} <a href="https://www.kobylka.pl/strona-3545-pszok.html" target="_blank" rel="noopener">kobylka.pl</a>.</div>`;}}
+async function zmianyPobierz(){if(Date.now()-ZM_T<30*60e3)return;ZM_T=Date.now();const z=await fetch(ZM_URL).then(r=>r.ok?r.json():null).catch(()=>null);
+ if(z&&Array.isArray(z.zmiany)){ZM=z;zmianyPokaz();agenda();}else{ZM_T=Date.now()-29*60e3;zmianyPokaz();}}
+/* aplikacja wznowiona z tła (np. następnego dnia) ma pokazać dzisiejszy stan, nie wczorajszy */
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&DANE){dataNaglowka();odpady();zmianyPokaz();agenda();zmianyPobierz();}});
 /* ===== urząd ===== */
 const USPRAWY=[
  ['Dowód osobisty','Wniosek złożysz w dowolnym urzędzie gminy albo przez internet (gov.pl, z profilem zaufanym). Odbiór osobiście w urzędzie wskazanym we wniosku.','https://www.gov.pl/web/gov/uzyskaj-dowod-osobisty'],
@@ -769,9 +797,10 @@ function agenda(){const u=store('ulica'),x=u&&rejonUlicy(u),H=$('#hero'),A=$('#a
  const t0=today(),t1=addDays(t0,21),E=[];
  if(x)grupuj((x.r.terminy||[]).filter(t=>t.data>=t0).sort((a,b)=>a.data<b.data?-1:1)).slice(1).filter(([d])=>d<=t1).forEach(([d,b])=>E.push({d,k:'w',t:'Wywóz: '+b.map(p=>p.n).join(', '),go:'odpady',dots:b}));
  terminyPlatnosci().filter(z=>z.d<=t1).forEach(z=>E.push({d:z.d,k:/Sesja|Dyżur/.test(z.lab)?'r':'p',t:z.lab,go:/Sesja|Dyżur/.test(z.lab)?'rada':'urzad'}));
+ zmianyLista().filter(z=>z.data>t0&&z.data<=t1).forEach(z=>E.push({d:z.data,k:'z',t:zmTyt(z),go:z.co==='pszok'?'odpady':'urzad'}));
  const per={};EVS.filter(e=>e.kind==='miasto'&&!/raty podatku|opłat/i.test(e.title)&&e.d>=t0&&e.d<=addDays(t0,7)).sort((a,b)=>(a.d+a.t<b.d+b.t?-1:1)).forEach(e=>{per[e.d]=(per[e.d]||0)+1;if(per[e.d]<=2)E.push({d:e.d,k:'e',t:e.title.replace(/^\S+\s/,''),s:[e.t,e.miejsce].filter(Boolean).join(' · '),go:'kal'});else if(per[e.d]===3)E.push({d:e.d,k:'m',t:'Więcej wydarzeń tego dnia',go:'kal'});});
- const ord={w:0,p:1,r:2,e:3,m:4};E.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:ord[a.k]-ord[b.k]);
- const IK={w:['c1','♻'],p:['c3','zł'],r:['c4','R'],e:['c2','•'],m:['c6','…']};const days=[...new Set(E.map(e=>e.d))].slice(0,7);
+ const ord={z:-1,w:0,p:1,r:2,e:3,m:4};E.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:ord[a.k]-ord[b.k]);
+ const IK={z:['c5','!'],w:['c1','♻'],p:['c3','zł'],r:['c4','R'],e:['c2','•'],m:['c6','…']};const days=[...new Set(E.map(e=>e.d))].slice(0,7);
  A.innerHTML=days.length?days.map(d=>`<div class="aday"><div class="aday-h">${kiedy(d)}</div><div class="card acard">${E.filter(e=>e.d===d).map(e=>`<button class="arow" data-go="${e.go}"><span class="ico ${IK[e.k][0]}">${IK[e.k][1]}</span><span class="grow"><b>${esc(e.t)}</b>${e.dots?`<span class="wtags">${e.dots.map(p=>`<span class="wtag"><i style="background:${p.c}"></i></span>`).join('')}</span>`:''}${e.s?`<small>${esc(e.s)}</small>`:''}</span></button>`).join('')}</div></div>`).join(''):'<div class="card mut">Na najbliższe dni nie mam nic w kalendarzu.</div>';}
 
 
@@ -1141,7 +1170,7 @@ $('#baslider').oninput=e=>$('#batop').style.width=e.target.value+'%';
 function wiecej(){const aw=(DANE&&DANE.awarie)||[];$('#w-awarie').innerHTML=`<div class="card"><b>${URZAD.nazwa}</b><div class="mut">${URZAD.adres} · <a href="tel:227607000">${URZAD.tel}</a>${URZAD.email?' · '+URZAD.email:''}${URZAD.epuap?' · ePUAP: '+URZAD.epuap:''}</div></div>`+
  aw.map(a=>`<div class="card"><div class="row"><div class="grow"><b>${a.kto||a.kategoria}</b><div class="mut">${a.kategoria}${a.uwagi?' · '+a.uwagi:''}${a.www?` · <a href="${a.www}">strona</a>`:''}</div></div>${a.telefon?`<a class="btn sm" href="tel:${a.telefon.replace(/\s/g,'')}">${a.telefon}</a>`:''}</div></div>`).join('')+
  `<button class="card lok-teaser" data-go="srodowisko" style="box-shadow:none"><span class="ico c2">⚡</span><span class="grow"><b>Planowane wyłączenia prądu</b><small>lista dla Kobyłki z ulicami i godzinami</small></span></button>`+`<div class="card"><b>Alarmowy</b><div class="mut">Pogotowie, policja, straż: <a href="tel:112">112</a> · pogotowie energetyczne 991 · gazowe 992</div></div>`;
- if(DANE&&DANE.pszok)$('#o-pszok').innerHTML='<b>PSZOK</b><div class="mut">'+DANE.pszok+'</div>';else $('#o-pszok').innerHTML='<b>PSZOK</b><div class="mut">ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.</div>';}
+ zmianyPokaz();}
 
 /* ===== start ===== */
 async function init(){
@@ -1157,7 +1186,7 @@ async function init(){
  RADNI=(d&&d.radni&&d.radni.length)?d.radni:[{id:'edyta-zbiec',imie:'Edyta Zbieć'}];
  EVS=e.map(x=>({d:x.d,t:x.allday?'':x.t,title:x.title,desc:x.desc,kind:x.cat==='niebo'?'niebo':'miasto',allday:x.allday,alarm:x.alarm?('-'+x.alarm).slice(1):null}));
  if(d&&d.wydarzenia)EVS=EVS.concat(d.wydarzenia.map(x=>({d:x.data,t:x.godzina||'',tDo:x.godzina_do||'',dDo:x.data_do||'',title:'🎭 '+x.tytul,desc:x.opis||'',miejsce:x.miejsce||'',adres:x.adres||'',org:x.organizator||'',wstep:x.wstep||'',zapisy:x.zapisy||'',zapisyUrl:x.zapisy_url||'',dla:x.dla_kogo||'',kat:x.kategoria||'',img:x.obraz||'',url:x.url||x.zrodlo,kind:'miasto'})));
- cats();odpady();kalendarz();wiecej();firmy();renderTerminy();renderUrzad();renderRada();adresMenu();agenda();srodowisko(false);(async()=>{try{if(store('ulica')){if(!UGEO)UGEO=await fetch('ulice_geo.json').then(r=>r.json());await dzWczytaj();}}catch(e){}})();skyTick();setInterval(skyTick,60000);
+ cats();odpady();kalendarz();wiecej();firmy();renderTerminy();renderUrzad();renderRada();adresMenu();agenda();zmianyPobierz();srodowisko(false);(async()=>{try{if(store('ulica')){if(!UGEO)UGEO=await fetch('ulice_geo.json').then(r=>r.json());await dzWczytaj();}}catch(e){}})();skyTick();setInterval(skyTick,60000);
  const zap=store('dane');if(zap){$('#z-imie').value=zap.imie||'';$('#z-adres').value=zap.adres||'';$('#z-kontakt').value=zap.kontakt||'';}
  {const v=store('sprawy');SPRAWY=Array.isArray(v)?v.filter(x=>x&&typeof x==='object'&&x.id&&typeof x.opis==='string'):[];if(typeof store('ulica')!=='string')store('ulica',null);}renderSprawy();
  const h=(location.hash||'').slice(1);const md=store('mojdzien');if(md){$('#my-d').value=md[0];$('#my-t').value=md[1];}
