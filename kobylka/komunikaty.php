@@ -1,16 +1,19 @@
 <?php
 /**
- * Stacja Kobyłka: zmiany godzin PSZOK i Urzędu Miasta z komunikatów na kobylka.pl.
+ * Stacja Kobyłka: zmiany godzin PSZOK i Urzędu Miasta, wydarzenia i aktualności z kobylka.pl.
  *
  * Co godzinę (przy wejściu mieszkańca) czyta kanał aktualności Urzędu i stronę PSZOK, wyszukuje zdania
  * z datą i słowem „nieczynny / zamknięty / czynny” i oddaje je jako JSON. Tekst zdania jest dosłowny.
- * Wyłowione zmiany są pamiętane do dnia, którego dotyczą, także gdy komunikat zniknie z kanału.
+ * Wydarzenia bierze z kalendarza miasta oraz z aktualności (zdanie z datą i godziną), bo część zaproszeń,
+ * np. rozświetlenie choinki 21.12.2026, miasto ogłasza tylko w aktualnościach.
+ * Wyłowione wpisy są pamiętane do dnia, którego dotyczą, także gdy komunikat zniknie z kanału.
  * Działa tylko na serwerze z PHP (chiawiem.pl). Bez niego aplikacja pokazuje wpisy z dane.json → zmiany_godzin.
  */
 declare(strict_types=1);
 
 const KANAL = 'https://www.kobylka.pl/aktualnosci.xml';
 const STRONA_PSZOK = 'https://www.kobylka.pl/strona-3545-pszok.html';
+const KALENDARZ = 'https://www.kobylka.pl/wydarzenia-harmonogram-strona-%d.html';
 const WAZNOSC_S = 3600;
 const MIESIACE = ['stycznia' => 1, 'lutego' => 2, 'marca' => 3, 'kwietnia' => 4, 'maja' => 5, 'czerwca' => 6, 'lipca' => 7,
     'sierpnia' => 8, 'września' => 9, 'października' => 10, 'listopada' => 11, 'grudnia' => 12];
@@ -147,21 +150,85 @@ function zmiany(string $tytul, string $html, string $opublikowano, string $url, 
     return $wynik;
 }
 
+/** Wydarzenia z jednej aktualności: zdania z datą i godziną, najwyżej jedno na dzień. */
+function wydarzeniaZAktualnosci(string $tytul, string $html, string $opublikowano, string $url): array
+{
+    if (preg_match('~oferta pracy|nab[oó]r|konkursy? ofert|sesja rady~ui', $tytul)) {
+        return []; // sesje aplikacja ma osobno, z BIP i eSesji
+    }
+    $wynik = [];
+    $wszystkie = zdania($html);
+    foreach ($wszystkie as $z) {
+        if (!preg_match('~godz\w*\.?\s*(\d{1,2}(?:[:.]\d{2})?)(?:\s*(?:-|–|do)\s*(\d{1,2}(?:[:.]\d{2})?))?~ui', $z, $g)
+            || preg_match('~kopert|wniosk|zgłoszeni|dokument|nab[oó]r|ofert|czynn|(?:termin\w*|zapisy|najpóźniej)\b.{0,30}\bdo\b|do dnia~ui', $z)) {
+            continue;
+        }
+        $dni = daty($z, $opublikowano);
+        if (!$dni || isset($wynik[$dni[0]])) {
+            continue;
+        }
+        $godz = fn(string $t): string => preg_match('~^(\d{1,2})(?:[:.](\d{2}))?$~', $t, $x) && (int)$x[1] < 24
+            ? sprintf('%02d:%s', $x[1], $x[2] ?? '00') : '';
+        $opis = implode(' ', array_unique($wszystkie));
+        $wynik[$dni[0]] = ['data' => $dni[0], 'data_do' => count($dni) > 1 && round((strtotime(end($dni)) - strtotime($dni[0])) / 86400) === (float)(count($dni) - 1) ? end($dni) : '', 'godzina' => $godz($g[1]),
+            'godzina_do' => isset($g[2]) ? $godz($g[2]) : '', 'tytul' => trim(preg_replace('~\s+~u', ' ', $tytul) ?? ''), 'miejsce' => '',
+            'zdanie' => mb_strimwidth($z, 0, 200, '…'), 'opis' => mb_strimwidth($opis, 0, 600, '…'), 'kategoria' => '', 'zrodlo' => $url];
+    }
+    return array_values($wynik);
+}
+
+/** Wydarzenia z tabeli kalendarza miasta. Kolejne wydarzenia tego samego dnia mają pustą komórkę daty. */
+function zKalendarza(string $html): ?array
+{
+    if (stripos($html, 'kali_harmonogram') === false) {
+        return null;
+    }
+    $tekst = fn(string $t): string => trim(preg_replace('~\s+~u', ' ', html_entity_decode(preg_replace('~<[^>]*>~', ' ', $t) ?? '', ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
+    $wynik = [];
+    $data = '';
+    preg_match_all("~<tr[^>]*location\\.href = \\('(/wydarzenie-[a-z0-9_-]+\\.html)'\\)[^>]*>(.*?)</tr>~is", $html, $W, PREG_SET_ORDER);
+    foreach ($W as $w) {
+        if (preg_match('~(\d{2})-(\d{2})-(\d{4})</span>~', $w[2], $d)) {
+            $data = "$d[3]-$d[2]-$d[1]";
+        }
+        $pole = fn(string $k): string => preg_match('~<td class="' . $k . '">(.*?)</td>~is', $w[2], $x) ? $tekst($x[1]) : '';
+        if ($data === '' || $pole('title') === '') {
+            continue;
+        }
+        preg_match('~>(\d{1,2}:\d{2})(?:\s*-\s*(\d{1,2}:\d{2}))?</span>~', $w[2], $g);
+        $wynik[] = ['data' => $data, 'data_do' => '', 'godzina' => isset($g[1]) ? str_pad($g[1], 5, '0', STR_PAD_LEFT) : '',
+            'godzina_do' => isset($g[2]) ? str_pad($g[2], 5, '0', STR_PAD_LEFT) : '', 'tytul' => $pole('title'), 'miejsce' => $pole('miejsce'),
+            'zdanie' => '', 'opis' => '', 'kategoria' => $pole('kategorie'), 'zrodlo' => 'https://www.kobylka.pl' . $w[1]];
+    }
+    return $wynik;
+}
+
+/** Kanał aktualności → ['zmiany', 'wydarzenia', 'aktualnosci', 'adresy']. */
 function zKanalu(string $xml): ?array
 {
     $f = @simplexml_load_string($xml, 'SimpleXMLElement', LIBXML_NOCDATA | LIBXML_NONET);
     if (!$f || !isset($f->entry)) {
         return null;
     }
-    $wynik = [];
+    $w = ['zmiany' => [], 'wydarzenia' => [], 'aktualnosci' => [], 'adresy' => []];
     foreach ($f->entry as $e) {
         $url = (string)$e->link['href'];
         if (!preg_match('~^https://(www\.)?kobylka\.pl/~', $url)) {
             continue;
         }
-        $wynik = array_merge($wynik, zmiany((string)$e->title, (string)$e->content, substr((string)$e->updated, 0, 10), $url));
+        $tytul = trim((string)$e->title);
+        $dzien = substr((string)$e->updated, 0, 10);
+        $w['adresy'][] = $url;
+        $w['zmiany'] = array_merge($w['zmiany'], zmiany($tytul, (string)$e->content, $dzien, $url));
+        $w['wydarzenia'] = array_merge($w['wydarzenia'], wydarzeniaZAktualnosci($tytul, (string)$e->content, $dzien, $url));
+        if (!preg_match('~oferta pracy~ui', $tytul)) {
+            $nr = preg_match('~aktualnosc-(\d+)~', $url, $x) ? (int)$x[1] : 0; // numer rośnie z publikacją, data „updated” z każdą poprawką
+            $w['aktualnosci'][$nr] = ['tytul' => $tytul, 'zajawka' => mb_strimwidth(trim((string)$e->summary), 0, 160, '…'), 'zrodlo' => $url];
+        }
     }
-    return $wynik;
+    krsort($w['aktualnosci']);
+    $w['aktualnosci'] = array_slice(array_values($w['aktualnosci']), 0, 4);
+    return $w;
 }
 
 function zeStronyPszok(string $html, string $dzis): ?array
@@ -199,16 +266,45 @@ function pobierz(string $url): ?string
     return is_string($t) ? $t : null;
 }
 
+/** Wpisy ze źródeł przeczytanych teraz zastępują stare (poprawiony lub odwołany termin znika), reszta zostaje do swojego dnia. */
+function bezZrodel(array $lista, array $adresy): array
+{
+    return array_values(array_filter($lista, fn($x) => !in_array($x['zrodlo'] ?? '', $adresy, true)));
+}
+
+function polaczWydarzenia(array $lista, string $dzis): array
+{
+    $lista = array_values(array_filter($lista, fn($x) => max($x['data'], $x['data_do'] ?? '') >= $dzis));
+    usort($lista, fn($a, $b) => [$a['data'], $a['godzina']] <=> [$b['data'], $b['godzina']]);
+    return $lista;
+}
+
 function odswiez(array $pamiec, string $dzis, callable $pobierz): array
 {
     $xml = $pobierz(KANAL);
     $html = $pobierz(STRONA_PSZOK);
     $a = $xml === null ? null : zKanalu($xml);
     $b = $html === null ? null : zeStronyPszok($html, $dzis);
-    $pamiec['zmiany'] = polacz($pamiec['zmiany'] ?? [], array_merge($b ?? [], $a ?? []), $dzis);
+    $kal = [];
+    for ($n = 1; $n <= 5 && $kal !== null; $n++) {
+        $h = $pobierz(sprintf(KALENDARZ, $n));
+        $str = $h === null ? null : zKalendarza($h);
+        $kal = $str === null ? null : array_merge($kal, $str);
+        if ($h === null || !str_contains($h, 'wydarzenia-harmonogram-strona-' . ($n + 1) . '.html')) {
+            break;
+        }
+    }
+    $adresy = array_merge($a['adresy'] ?? [], $b === null ? [] : [STRONA_PSZOK]);
+    $pamiec['zmiany'] = polacz(bezZrodel($pamiec['zmiany'] ?? [], $adresy), array_merge($b ?? [], $a['zmiany'] ?? []), $dzis);
+    $pamiec['z_aktualnosci'] = polaczWydarzenia(array_merge(bezZrodel($pamiec['z_aktualnosci'] ?? [], $adresy), $a['wydarzenia'] ?? []), $dzis);
+    $pamiec['z_kalendarza'] = polaczWydarzenia($kal ?? $pamiec['z_kalendarza'] ?? [], $dzis);
+    $pamiec['aktualnosci'] = $a['aktualnosci'] ?? $pamiec['aktualnosci'] ?? [];
     $pamiec['proba'] = date('c');
     if ($a !== null && $b !== null) {
         $pamiec['sprawdzono'] = date('c');
+    }
+    if ($a !== null && $kal !== null) {
+        $pamiec['sprawdzono_wydarzenia'] = date('c');
     }
     return $pamiec;
 }
@@ -226,7 +322,7 @@ if (!defined('KOMUNIKATY_TEST')) {
     $pamiec = is_file($plik) ? json_decode((string)file_get_contents($plik), true) : null;
     $pamiec = is_array($pamiec) ? $pamiec : [];
 
-    if (time() - (int)strtotime($pamiec['proba'] ?? '2000-01-01') > WAZNOSC_S) {
+    if (time() - (int)strtotime($pamiec['proba'] ?? '2000-01-01') > WAZNOSC_S || !isset($pamiec['z_kalendarza'])) {
         $blokada = @fopen($plik . '.lock', 'c');
         if ($blokada && flock($blokada, LOCK_EX | LOCK_NB)) {
             $pamiec = odswiez($pamiec, date('Y-m-d'), 'pobierz');
@@ -238,5 +334,8 @@ if (!defined('KOMUNIKATY_TEST')) {
         }
     }
     echo json_encode(['sprawdzono' => $pamiec['sprawdzono'] ?? null, 'zrodlo' => KANAL,
-        'zmiany' => polacz($pamiec['zmiany'] ?? [], [], date('Y-m-d'))], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        'sprawdzono_wydarzenia' => $pamiec['sprawdzono_wydarzenia'] ?? null,
+        'zmiany' => polacz($pamiec['zmiany'] ?? [], [], date('Y-m-d')),
+        'wydarzenia' => polaczWydarzenia(array_merge($pamiec['z_aktualnosci'] ?? [], $pamiec['z_kalendarza'] ?? []), date('Y-m-d')),
+        'aktualnosci' => $pamiec['aktualnosci'] ?? []], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 }
