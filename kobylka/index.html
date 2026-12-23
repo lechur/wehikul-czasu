@@ -300,6 +300,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
   <div id="s-sprawy-wrap"><div class="sec"><h3>Moje sprawy</h3><button data-go="sprawy">Otwórz</button></div><div class="card" id="s-sprawy"></div></div>
   <div class="sec"><h3>Najbliższe dni</h3><button data-go="kal">Kalendarz</button></div>
   <div id="agenda"></div>
+  <div id="s-akt"></div>
   <div class="card how"><b class="how-t">Ty zgłaszasz. Radny pyta. Urząd odpowiada.</b>
    <div class="how-s"><span><i>1</i>Zgłaszasz sprawę</span><span><i>2</i>Radny dobiera narzędzie: interwencję, zapytanie, interpelację, wniosek albo wgląd w dokumenty Urzędu</span><span><i>3</i>Urząd odpowiada, na zapytanie i interpelację na piśmie w 14 dni</span></div>
    <p class="mut" style="margin:8px 0 0">Radni kontrolują pracę burmistrza i Urzędu. Tu masz do nich najkrótszą drogę i widzisz, jak korzystają ze swoich uprawnień.</p><div class="flex-wrap" style="margin-top:10px"><button class="btn sm gold" data-go="zglos">Zgłoś sprawę</button><button class="btn sm line" data-go="rada">Twoi radni</button></div></div>
@@ -698,7 +699,17 @@ function zmianyPokaz(){const L=zmianyLista(),t=today(),j=addDays(t,1),A=$('#zm-a
   P.innerHTML=`<b>PSZOK</b>${s?` <span class="tag" style="${s[1]?'background:var(--warnbg)':''}">${s[0]}</span>`:''}<div class="mut">${(DANE&&DANE.pszok)||'ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.'}</div>`+
   L.filter(z=>z.co==='pszok'&&z.data>addDays(t,14)).map(zmWiersz).join('')+`<div class="mut" style="margin-top:6px">${stare?'Nie udało się teraz sprawdzić komunikatów Urzędu. Przed wyjazdem zadzwoń albo zajrzyj na':'Komunikaty Urzędu sprawdzone '+new Date(sp).toLocaleString('pl-PL',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'. Źródło:'} <a href="https://www.kobylka.pl/strona-3545-pszok.html" target="_blank" rel="noopener">kobylka.pl</a>.</div>`;}}
 async function zmianyPobierz(){if(Date.now()-ZM_T<30*60e3)return;ZM_T=Date.now();const z=await fetch(ZM_URL).then(r=>r.ok?r.json():null).catch(()=>null);
- if(z&&Array.isArray(z.zmiany)){ZM=z;zmianyPokaz();agenda();}else{ZM_T=Date.now()-29*60e3;zmianyPokaz();}}
+ if(z&&Array.isArray(z.zmiany)){ZM=z;zmianyPokaz();wydarzeniaAuto();agenda();}else{ZM_T=Date.now()-29*60e3;zmianyPokaz();}}
+/* Wydarzenia z kalendarza i aktualności miasta (komunikaty.php). Wpis ręczny z dane.json ma opis i pierwszeństwo. */
+let EVS_R=null;
+function wydarzeniaAuto(){if(!EVS_R)EVS_R=EVS;const L=(ZM&&Array.isArray(ZM.wydarzenia)?ZM.wydarzenia:[]).filter(x=>x&&/^\d{4}-\d\d-\d\d$/.test(x.data)&&x.tytul&&/^https:\/\/(www\.)?kobylka\.pl\//.test(x.zrodlo||''));
+ const cz=t=>String(t||'').replace(/[<>&"]/g,' '),slowa=t=>nrm(cz(t)).split(/[^a-z0-9]+/).filter(w=>w.length>4).map(w=>w.slice(0,6)),nr=u=>(/wydarzenie-(\d+)-/.exec(u||'')||[])[1];
+ const jest=(e,x)=>e.d===x.data&&((nr(e.url)&&nr(e.url)===nr(x.zrodlo))||nrm(cz(e.title)).includes(nrm(cz(x.tytul)))||(e.t&&e.t===x.godzina&&slowa(e.title).some(w=>slowa(x.tytul).includes(w))));
+ const out=[];L.forEach(x=>{if([...EVS_R,...out].some(e=>e.kind==='miasto'&&jest(e,x)))return;const akt=/\/aktualnosc-/.test(x.zrodlo);
+  out.push({d:x.data,t:x.godzina||'',tDo:x.godzina_do||'',dDo:x.data_do||'',title:(akt?'📣 ':'🎭 ')+cz(x.tytul).trim(),desc:x.opis||'',zdanie:x.zdanie||'',akt,miejsce:x.miejsce||'',adres:'',org:'',wstep:'',zapisy:'',zapisyUrl:'',dla:'',kat:x.kategoria||'',img:'',url:x.zrodlo,kind:'miasto'});});
+ EVS=EVS_R.concat(out);kalendarz();
+ const A=$('#s-akt'),N=((ZM&&ZM.aktualnosci)||[]).filter(x=>x&&x.tytul&&/^https:\/\/(www\.)?kobylka\.pl\//.test(x.zrodlo||'')).slice(0,3);
+ if(A)A.innerHTML=N.length?`<div class="sec"><h3>Z aktualności Urzędu</h3><a href="https://www.kobylka.pl/aktualnosci-lista-reset.html" target="_blank" rel="noopener">Wszystkie</a></div><div class="card">${N.map(x=>`<a class="klin" href="${esc(x.zrodlo)}" target="_blank" rel="noopener"><span><b>${esc(x.tytul)}</b><small>${esc(x.zajawka||'')}</small></span><em>›</em></a>`).join('')}</div>`:'';}
 /* aplikacja wznowiona z tła (np. następnego dnia) ma pokazać dzisiejszy stan, nie wczorajszy */
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&DANE){dataNaglowka();odpady();zmianyPokaz();agenda();zmianyPobierz();}});
 /* ===== urząd ===== */
@@ -798,7 +809,7 @@ function agenda(){const u=store('ulica'),x=u&&rejonUlicy(u),H=$('#hero'),A=$('#a
  if(x)grupuj((x.r.terminy||[]).filter(t=>t.data>=t0).sort((a,b)=>a.data<b.data?-1:1)).slice(1).filter(([d])=>d<=t1).forEach(([d,b])=>E.push({d,k:'w',t:'Wywóz: '+b.map(p=>p.n).join(', '),go:'odpady',dots:b}));
  terminyPlatnosci().filter(z=>z.d<=t1).forEach(z=>E.push({d:z.d,k:/Sesja|Dyżur/.test(z.lab)?'r':'p',t:z.lab,go:/Sesja|Dyżur/.test(z.lab)?'rada':'urzad'}));
  zmianyLista().filter(z=>z.data>t0&&z.data<=t1).forEach(z=>E.push({d:z.data,k:'z',t:zmTyt(z),go:z.co==='pszok'?'odpady':'urzad'}));
- const per={};EVS.filter(e=>e.kind==='miasto'&&!/raty podatku|opłat/i.test(e.title)&&e.d>=t0&&e.d<=addDays(t0,7)).sort((a,b)=>(a.d+a.t<b.d+b.t?-1:1)).forEach(e=>{per[e.d]=(per[e.d]||0)+1;if(per[e.d]<=2)E.push({d:e.d,k:'e',t:e.title.replace(/^\S+\s/,''),s:[e.t,e.miejsce].filter(Boolean).join(' · '),go:'kal'});else if(per[e.d]===3)E.push({d:e.d,k:'m',t:'Więcej wydarzeń tego dnia',go:'kal'});});
+ const per={};EVS.filter(e=>e.kind==='miasto'&&!/raty podatku|opłat/i.test(e.title)&&e.d>=t0&&e.d<=addDays(t0,7)).sort((a,b)=>a.d!==b.d?(a.d<b.d?-1:1):(b.akt?1:0)-(a.akt?1:0)||(a.t<b.t?-1:1)).forEach(e=>{per[e.d]=(per[e.d]||0)+1;if(per[e.d]<=2)E.push({d:e.d,k:'e',t:e.title.replace(/^\S+\s/,''),s:e.zdanie||[e.t,e.miejsce].filter(Boolean).join(' · '),go:'kal'});else if(per[e.d]===3)E.push({d:e.d,k:'m',t:'Więcej wydarzeń tego dnia',go:'kal'});});
  const ord={z:-1,w:0,p:1,r:2,e:3,m:4};E.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:ord[a.k]-ord[b.k]);
  const IK={z:['c5','!'],w:['c1','♻'],p:['c3','zł'],r:['c4','R'],e:['c2','•'],m:['c6','…']};const days=[...new Set(E.map(e=>e.d))].slice(0,7);
  A.innerHTML=days.length?days.map(d=>`<div class="aday"><div class="aday-h">${kiedy(d)}</div><div class="card acard">${E.filter(e=>e.d===d).map(e=>`<button class="arow" data-go="${e.go}"><span class="ico ${IK[e.k][0]}">${IK[e.k][1]}</span><span class="grow"><b>${esc(e.t)}</b>${e.dots?`<span class="wtags">${e.dots.map(p=>`<span class="wtag"><i style="background:${p.c}"></i></span>`).join('')}</span>`:''}${e.s?`<small>${esc(e.s)}</small>`:''}</span></button>`).join('')}</div></div>`).join(''):'<div class="card mut">Na najbliższe dni nie mam nic w kalendarzu.</div>';}
