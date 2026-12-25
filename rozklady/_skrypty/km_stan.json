@@ -1,0 +1,27 @@
+{
+ "przeliczono": "2026-12-25",
+ "strona": "https://www.mazowieckie.com.pl/pl/podstawowe-informacje/rozklad-jazdy-pociagow-km-wazny-w-dniach-13-xii-2026r-13-iii-2027r",
+ "pdf": {
+  "R6": {
+   "plik": "R6 Warszawa-Czyżew 13 XII 2026r-13 III 2027r (16 XII).pdf",
+   "url": "https://www.mazowieckie.com.pl/sites/default/files/docs/R6%20Warszawa-Czy%C5%BCew%2013%20XII%202026r-13%20III%202027r%20%2816%20XII%29.pdf",
+   "od": "2026-12-13",
+   "do": "2027-03-13",
+   "sha256": "ab975688fd1e9ac86268ebf50612a1aa46fe82bd71da09bfaacd212381ca1e9e"
+  },
+  "R61": {
+   "plik": "R61_62 Tłuszcz-Szczytno 13 XII 2026r-13 III 2027r (23 XII).pdf",
+   "url": "https://www.mazowieckie.com.pl/sites/default/files/docs/R61_62%20T%C5%82uszcz-Szczytno%2013%20XII%202026r-13%20III%202027r%20%2823%20XII%29.pdf",
+   "od": "2026-12-13",
+   "do": "2027-03-13",
+   "sha256": "434bc50abd9a90deb32b369b85d2aeab437ba19c64c8e634b3c19cea6e0a3cdc"
+  },
+  "R92": {
+   "plik": "R92 Legionowo-Tłuszcz 13 XII 2026r-13 III 2027r.pdf",
+   "url": "https://www.mazowieckie.com.pl/sites/default/files/docs/R92%20Legionowo-T%C5%82uszcz%2013%20XII%202026r-13%20III%202027r.pdf",
+   "od": "2026-12-13",
+   "do": "2027-03-13",
+   "sha256": "0ee205476bc2c9af9bceb88ae29c82502d28543c1553137cde40c7d09ab9a4a4"
+  }
+ }
+}

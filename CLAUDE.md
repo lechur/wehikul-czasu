@@ -8,7 +8,7 @@ Wiedza o projekcie: vault `lechur/centrum` → `zyciepw/Życie PW.md` (zasady va
 ## Co tu jest
 - `index.html`, `data/`, `img/` – Wehikuł czasu: mapa zmian 8 miast powiatu na zdjęciach lotniczych GUGiK (wersja na zyciepw.pl/wehikul/ wgrywana osobno).
 - `seria/`, `plakaty/` – seria „Z lotu ptaka: wtedy i dziś” (skany archiwalne GUGiK: nie drukować do czasu zgody GUGiK).
-- `kobylka/` – aplikacja mieszkańca „Stacja Kobyłka” (PWA); `rozklady/` – rozkłady jazdy (aplikacja czyta `kobylka/komunikacja.json`, rozkład KM wymaga aktualizacji po każdej zmianie).
+- `kobylka/` – aplikacja mieszkańca „Stacja Kobyłka” (PWA); `rozklady/` – rozkłady jazdy (aplikacja czyta `kobylka/komunikacja.json`; pociągi KM aktualizuje co tydzień workflow `rozklad-km.yml` – opis w `rozklady/README.md`).
 - `propozycje/` – tylko strony przekierowujące; propozycje dla klientów są od 25.12.2026 w `lechur/dema-klientow` (https://demo.zaczerwonymidrzwiami.pl/propozycje/). Nowych tu nie dodawaj.
 - `wtyczki/`, `wroznia/` – dodatki dla zyciepw.pl.
 
