@@ -37,7 +37,7 @@
  "marki": {
   "n": "Marki",
   "plik": "https://lechur.github.io/wehikul-czasu/rozklady/marki.json",
-  "linie": 10,
+  "linie": 9,
   "stacje": []
  },
  "poswietne": {
@@ -85,7 +85,7 @@
  "zielonka": {
   "n": "Zielonka",
   "plik": "https://lechur.github.io/wehikul-czasu/rozklady/zielonka.json",
-  "linie": 4,
+  "linie": 5,
   "stacje": [
    "Zielonka",
    "Zielonka Bankowa"
@@ -94,7 +94,7 @@
  "zabki": {
   "n": "Ząbki",
   "plik": "https://lechur.github.io/wehikul-czasu/rozklady/zabki.json",
-  "linie": 17,
+  "linie": 16,
   "stacje": [
    "Ząbki"
   ]

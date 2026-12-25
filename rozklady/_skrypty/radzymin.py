@@ -28,11 +28,12 @@ def parse(f):
                     t[c]=w['text']
             stops.append((name,t))
     return lin,waz,cols,stops
-out={}
-for f in sorted(glob.glob('/tmp/rad/*.pdf')):
-    b=os.path.basename(f)[:-4];ln,dz=b.split('-')
-    lin,waz,cols,stops=parse(f)
-    d={'pp':'robocze','sob':'sobota','nd':'niedziela'}[dz]
-    out.setdefault(ln.upper(),{})[d]={'wazny_od':waz,'stops':stops,'n':len(cols or [])}
-    print(b,lin,waz,len(cols or []),'kursów',len(stops),'wierszy')
-json.dump(out,open('/tmp/rad/radzymin.json','w'),ensure_ascii=False)
+if __name__=='__main__':
+    out={}
+    for f in sorted(glob.glob('/tmp/rad/*.pdf')):
+        b=os.path.basename(f)[:-4];ln,dz=b.split('-')
+        lin,waz,cols,stops=parse(f)
+        d={'pp':'robocze','sob':'sobota','nd':'niedziela'}[dz]
+        out.setdefault(ln.upper(),{})[d]={'wazny_od':waz,'stops':stops,'n':len(cols or [])}
+        print(b,lin,waz,len(cols or []),'kursów',len(stops),'wierszy')
+    json.dump(out,open('/tmp/rad/radzymin.json','w'),ensure_ascii=False)

@@ -1,0 +1,80 @@
+name: Rozkłady jazdy
+
+# Co tydzień:
+#  1. pociągi KM (R6, R61/62, R92) – z PDF-ów mazowieckie.com.pl, automatycznie,
+#  2. linie ZTM Warszawa – z GTFS (mkuran.pl/gtfs), automatycznie,
+#  3. Radzymin, Ząbki, powiat – tylko wykrycie nowych PDF-ów; zakłada zgłoszenie (Issue) do przeliczenia.
+# Zmiany danych trafiają prosto do main (= GitHub Pages). Błąd skryptu = nic nie zapisane + mail z GitHuba.
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'   # poniedziałki, 4:17 UTC
+  workflow_dispatch:
+    inputs:
+      wymus:
+        description: 'Przelicz pociągi KM nawet bez zmian w PDF-ach'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: rozklady
+  cancel-in-progress: false
+
+jobs:
+  aktualizuj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Zależności
+        run: pip install pdfplumber==0.11.*
+
+      - name: Pociągi KM
+        run: python3 rozklady/_skrypty/km_aktualizuj.py ${{ inputs.wymus && '--wymus' || '' }}
+
+      - name: Linie ZTM (GTFS)
+        run: python3 rozklady/_skrypty/ztm_gtfs.py
+
+      - name: Nowe rozkłady Radzymin / Ząbki / powiat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          python3 rozklady/_skrypty/zrodla_sprawdz.py > zmiany.md
+          kod=$?
+          set -e
+          cat zmiany.md
+          if [ "$kod" = "1" ]; then exit 1; fi
+          if [ "$kod" = "3" ]; then
+            tytul="Nowe rozkłady autobusów do przeliczenia"
+            if [ -z "$(gh issue list --state open --search "$tytul in:title" --json number --jq '.[0].number')" ]; then
+              { echo "Na stronach przewoźników pojawiły się nowe PDF-y rozkładów (wykrył workflow Rozkłady jazdy)."; echo;
+                cat zmiany.md; echo;
+                echo "Radzymin: \`python3 rozklady/_skrypty/radzymin_aktualizuj.py --gtfs warsaw.zip\`; Ząbki i powiat: przeliczyć ręcznie (opis w rozklady/README.md)."; } > tresc.md
+              gh issue create --title "$tytul" --body-file tresc.md
+            else
+              echo "Zgłoszenie już otwarte."
+            fi
+          fi
+          rm -f zmiany.md tresc.md
+
+      - name: Zapisz zmiany
+        run: |
+          if [ -z "$(git status --porcelain rozklady kobylka/komunikacja.json)" ]; then
+            echo "Bez zmian."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rozklady kobylka/komunikacja.json
+          git commit -m "Rozkłady jazdy: automatyczna aktualizacja $(date +%F)"
+          git push
