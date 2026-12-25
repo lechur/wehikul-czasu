@@ -106,7 +106,14 @@ def main():
     sciezka = sys.argv[1] if len(sys.argv) > 1 else None
     if not sciezka:
         sciezka = os.path.join(tempfile.mkdtemp(), 'warsaw.zip')
-        urllib.request.urlretrieve(GTFS_URL, sciezka)
+        # serwer odrzuca domyślny User-Agent Pythona (403)
+        req = urllib.request.Request(GTFS_URL, headers={'User-Agent': 'Mozilla/5.0 (rozklady-powiat; aktualizacja danych)'})
+        with urllib.request.urlopen(req, timeout=300) as r, open(sciezka, 'wb') as f:
+            while True:
+                blok = r.read(1 << 20)
+                if not blok:
+                    break
+                f.write(blok)
     z = zipfile.ZipFile(sciezka)
     feed = next(czytaj(z, 'feed_info.txt'))
     daty, serwisy = wybierz_daty(z)
