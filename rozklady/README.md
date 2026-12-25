@@ -8,4 +8,9 @@ Starostwo Powiatowe w Wołominie (8 linii powiatowych, PDF), Gmina Radzymin (lin
 Miasto Ząbki (linie Ząbki-1…5W, PDF), współrzędne przystanków: OpenStreetMap.
 
 Odświeżanie: skrypty w `_skrypty/` (parsery PDF + `gminy_build.py`).
-Rozkład KM ważny do 12.12.2026 – po zmianie wgrać nowe PDF-y.
+Pociągi KM (R6, R61/62, R92) aktualizuje sam skrypt `_skrypty/km_aktualizuj.py`: pobiera bieżące PDF-y ze strony
+Kolei Mazowieckich, parsuje je (`_skrypty/rail.py`) i podmienia tylko sekcję `pociagi` w plikach gmin oraz
+w `kobylka/komunikacja.json`. Uruchamia go co tydzień workflow `.github/workflows/rozklad-km.yml`
+(i ręcznie: Actions → „Rozkład KM” → Run workflow). Stan ostatniego przeliczenia: `_skrypty/km_stan.json`.
+Gdy parser odczyta podejrzanie mało kursów, skrypt kończy się błędem i niczego nie zapisuje.
+Linie autobusowe (ZTM, powiat, Radzymin, Ząbki) odświeża się ręcznie skryptami w `_skrypty/`.

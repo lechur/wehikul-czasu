@@ -1,12 +1,18 @@
+"""Parser PDF rozkładu KM (tabele linii). Użycie: rail.py PLIK.pdf WYNIK.json [OD RRRR-MM-DD] [DO RRRR-MM-DD]"""
 import pdfplumber, re, json, datetime as dt, sys
 PDF=sys.argv[1]
 pdf=pdfplumber.open(PDF)
 TIME=re.compile(r'^\d\d:\d\d$')
 RZ={'I':1,'II':2,'III':3,'IV':4,'V':5,'VI':6,'VII':7,'VIII':8,'IX':9,'X':10,'XI':11,'XII':12}
-Y=2026
-W0,W1=dt.date(2026,11,16),dt.date(2026,12,12)
+# Okno dat: argumenty 3 i 4 (RRRR-MM-DD), domyślnie stare okno 16.11-12.12.2026.
+W0=dt.date.fromisoformat(sys.argv[3]) if len(sys.argv)>3 else dt.date(2026,11,16)
+W1=dt.date.fromisoformat(sys.argv[4]) if len(sys.argv)>4 else dt.date(2026,12,12)
+def yr(m):
+    # daty w PDF nie mają roku: miesiąc z okna przełomu roku przypisz do właściwego roku
+    if W0.year==W1.year: return W0.year
+    return W0.year if m>=W0.month else W1.year
 def d(s):
-    a,m=s.split('.');return dt.date(Y,RZ[m],int(a))
+    a,m=s.split('.');return dt.date(yr(RZ[m]),RZ[m],int(a))
 def dates(s):
     out=set()
     for part in re.split(r'[;,]\s*',s.strip()):
@@ -14,7 +20,8 @@ def dates(s):
         if not part: continue
         m=re.match(r'^(\d+)(?:\.([IVX]+))?-(\d+)\.([IVX]+)$',part)
         if m:
-            a=dt.date(Y,RZ[m.group(2) or m.group(4)],int(m.group(1)));b=dt.date(Y,RZ[m.group(4)],int(m.group(3)))
+            ma=RZ[m.group(2) or m.group(4)];mb=RZ[m.group(4)]
+            a=dt.date(yr(ma),ma,int(m.group(1)));b=dt.date(yr(mb),mb,int(m.group(3)))
             x=a
             while x<=b: out.add(x);x+=dt.timedelta(1)
             continue
