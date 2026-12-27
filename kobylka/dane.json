@@ -546,29 +546,6 @@
  },
  "wydarzenia": [
   {
-   "data": "2026-12-20",
-   "godzina": "09:00",
-   "tytul": "Kobyłka dla rodziny. Multipokoleniowe zajęcia sportowe",
-   "miejsce": "ul. Radzymińska 45",
-   "opis": "",
-   "url": "https://www.kobylka.pl/wydarzenia-harmonogram-strona-1.html"
-  },
-  {
-   "data": "2026-12-22",
-   "godzina": "10:00",
-   "tytul": "Mini disco dla najmłodszych",
-   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
-   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
-   "opis": "Bezpłatne zajęcia Mini Disco dla maluchów w każdy grudniowy wtorek: pierwsza grupa o 10:00, druga o 10:45. Jedna wejściówka uprawnia do wszystkich grudniowych spotkań.",
-   "url": "https://kobylka.pl/wydarzenie-813-mini_disco_dla_najmlodszych-szczegoly-3151.html",
-   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
-   "wstep": "bezpłatny, wejściówki na stronie MOK",
-   "zapisy_url": "https://mok-kobylka.pl/bilety/",
-   "dla_kogo": "dzieci 0–3 lata",
-   "kategoria": "inne",
-   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_813/zajawki/5abe0607a6e5e2bdceff1ec5fc6ef2a626039c87.png"
-  },
-  {
    "data": "2026-12-29",
    "godzina": "10:00",
    "tytul": "Mini disco dla najmłodszych",
@@ -595,6 +572,35 @@
    "wstep": "wolny",
    "kategoria": "kultura",
    "obraz": "http://kobylka.pl/uploads/pub/kali/impr_827/zajawki/0a4b2dab8b12340f22496b372462e94df746785c.png"
+  },
+  {
+   "data": "2027-01-10",
+   "godzina": "15:00",
+   "tytul": "Teatrzyk dla dzieci: Słowik",
+   "miejsce": "Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Przedstawienie teatralne dla dzieci z bajkowymi historiami i przygodami. Dzieci oglądają spektakl same, a rodzice i opiekunowie czekają przed salą.",
+   "url": "https://kobylka.pl/wydarzenie-828-teatrzyk_dla_dzieci_slowik-szczegoly-3195.html",
+   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
+   "zapisy_url": "https://mok-kobylka.pl/bilety/",
+   "dla_kogo": "dzieci",
+   "kategoria": "rodzina",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_828/zajawki/68a31c79c53e1206c40e1e8f4208de796bdfa76f.jpg"
+  },
+  {
+   "data": "2027-01-17",
+   "godzina": "15:00",
+   "tytul": "Teatrzyk dla dzieci: Barwne odkrycia",
+   "miejsce": "Sala Kinowa, Miejski Ośrodek Kultury im. Jerzego Turka w Kobyłce",
+   "adres": "al. Jana Pawła II 22, 05-230 Kobyłka",
+   "opis": "Interaktywny teatrzyk dla najmłodszych z zagadkami i niespodziankami, rozwijający wyobraźnię.",
+   "url": "https://kobylka.pl/wydarzenie-829-teatrzyk_dla_dzieci_barwne_odkrycia-szczegoly-3196.html",
+   "organizator": "Miejski Ośrodek Kultury w Kobyłce",
+   "wstep": "bilet dla pary rodzic + dziecko 30 zł",
+   "zapisy_url": "https://mok-kobylka.pl/bilety/",
+   "dla_kogo": "dzieci 0–3 lata z rodzicem",
+   "kategoria": "rodzina",
+   "obraz": "http://kobylka.pl/uploads/pub/kali/impr_829/zajawki/5967888b376a557e0aae6f8e197eca5908ae1fce.jpg"
   }
  ],
  "awarie": [
@@ -872,12 +878,45 @@
    "email": "zbigniew.turek@kobylka.pl"
   }
  ],
- "pszok_godziny": {"0": null, "1": null, "2": "7:00–13:00", "3": "7:00–13:00", "4": "12:00–18:00", "5": "12:00–18:00", "5_lato": "12:00–20:00", "6": "8:00–16:00"},
+ "pszok_godziny": {
+  "0": null,
+  "1": null,
+  "2": "7:00–13:00",
+  "3": "7:00–13:00",
+  "4": "12:00–18:00",
+  "5": "12:00–18:00",
+  "5_lato": "12:00–20:00",
+  "6": "8:00–16:00"
+ },
  "zmiany_godzin": [
-  {"data": "2026-12-23", "co": "pszok", "stan": "nieczynny", "tekst": "", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"},
-  {"data": "2026-12-23", "co": "urzad", "stan": "nieczynny", "tekst": "", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"},
-  {"data": "2027-01-02", "co": "pszok", "stan": "nieczynny", "tekst": "", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"},
-  {"data": "2027-01-04", "co": "pszok", "stan": "czynny", "tekst": "W poniedziałki PSZOK jest zwykle zamknięty. Godzin Urząd nie podał", "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"}
+  {
+   "data": "2026-12-23",
+   "co": "pszok",
+   "stan": "nieczynny",
+   "tekst": "",
+   "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"
+  },
+  {
+   "data": "2026-12-23",
+   "co": "urzad",
+   "stan": "nieczynny",
+   "tekst": "",
+   "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"
+  },
+  {
+   "data": "2027-01-02",
+   "co": "pszok",
+   "stan": "nieczynny",
+   "tekst": "",
+   "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"
+  },
+  {
+   "data": "2027-01-04",
+   "co": "pszok",
+   "stan": "czynny",
+   "tekst": "W poniedziałki PSZOK jest zwykle zamknięty. Godzin Urząd nie podał",
+   "zrodlo": "https://www.kobylka.pl/aktualnosc-2285-zmiany_w_godzinach_pracy_urzedu_miasta.html"
+  }
  ],
  "pszok": "ul. Łokietka 80, tel. 531 690 107. Wt–śr 7–13, czw–pt 12–18 (IV–IX pt do 20), sob 8–16, pn nieczynny.",
  "rada": {
