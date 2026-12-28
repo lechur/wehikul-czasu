@@ -40,3 +40,9 @@ Radni: adres e-mail do przyjmowania spraw dopisuje się w `radni.json`.
 
 ## Adres publiczny: https://chiawiem.pl/stacja-kobylka/
 Od 15.11.2026 aplikacja jest udostępniana pod adresem chiawiem.pl/stacja-kobylka/ (kopia plików w repo `lechur/chiawiem`, folder `stacja-kobylka/`; wdrożenie na Hostinger następuje po pushu do `main`). Ten folder pozostaje źródłem. Po KAŻDEJ zmianie (także cotygodniowej aktualizacji danych) skopiuj pliki do `chiawiem/stacja-kobylka/` (bez `scripts/` i `README.md`, zachowaj tamtejszy `.htaccess`) i wypchnij oba repozytoria. Stary adres lechur.github.io/wehikul-czasu/kobylka/ działa dalej (zainstalowane ikony), ale w postach i kodzie QR podajemy nowy.
+
+## Moja okolica w liczbach (okolica.json)
+- Widok `#okolica` liczy w telefonie, ile przystanków, placów zabaw, latarni, ławek, przejść, sklepów, aptek, szkół itd. jest w promieniu 300/500/1000 m od wybranej ulicy (środek ulicy z `ulice_geo.json`) albo od położenia GPS (nigdzie niewysyłanego), i porównuje to z medianą dla środków wszystkich ulic Kobyłki. Przy brakach przycisk „Zapytaj radnego”.
+- Dane: `okolica.json` z OpenStreetMap (ODbL, © autorzy OpenStreetMap), generuje je `scripts/okolica_osm.py` (Overpass API). Co poniedziałek robi to workflow `.github/workflows/okolica.yml` i zapisuje plik na `main`; można też uruchomić ręcznie (Actions → „Okolica (OpenStreetMap)” → Run workflow). Skrypt nie zapisuje nic, gdy odpowiedź jest podejrzanie mała.
+- Wpis „Moja okolica w liczbach” w menu pokazuje się dopiero, gdy `okolica.json` istnieje. Plik nie jest w `CORE` w `sw.js` (service worker i tak buforuje go przy pierwszym użyciu).
+- W cotygodniowej kontroli: skopiuj `okolica.json` razem z resztą plików do `chiawiem/stacja-kobylka/`.
