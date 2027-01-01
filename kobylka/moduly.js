@@ -14,7 +14,9 @@ const say=t=>{if(MK.toast)MK.toast(t);};
 const DATA={};
 async function load(k){if(DATA[k]!==undefined)return DATA[k];try{DATA[k]=await fetch(k+'.json').then(r=>{if(!r.ok)throw 0;return r.json();});}catch(e){DATA[k]=null;}return DATA[k];}
 const dark=()=>getComputedStyle(document.documentElement).getPropertyValue('color-scheme').includes('dark');
-const dzienTyp=()=>{const d=new Date().getDay();return d===0?'niedziela':d===6?'sobota':'robocze';};
+/* typ rozkładu dla daty: w święta ustawowe (lista i Wielkanoc w MK.swieto z index.html) jeździ rozkład niedzielny */
+const typDnia=d=>{const w=d.getDay(),s=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');return w===0||(MK.swieto&&MK.swieto(s))?'niedziela':w===6?'sobota':'robocze';};
+const dzienTyp=()=>typDnia(new Date());
 const DN={robocze:'Dni robocze',sobota:'Soboty',niedziela:'Niedziele i święta'};
 const teraz=()=>{const d=new Date();return d.getHours()*60+d.getMinutes();};
 
@@ -51,7 +53,7 @@ const KOL=['#0E7C6B','#C2410C','#2563EB','#9333EA','#B45309','#BE185D','#0891B2'
 let K=null,KS={linia:null,kier:0,przyst:null,dzien:dzienTyp(),stacja:null,tryb:'na',pieszo:3,mapaL:null},kMapa=null;
 function kPrzyjazdy(l,ki,i,dzien){const k=l.kierunki[ki];if(!k)return[];if(k.czasy&&k.czasy[i]&&k.czasy[i][dzien])return k.czasy[i][dzien].map(t2m);if(!k.minuty||k.minuty[i]==null)return[];return((k.odjazdy||{})[dzien]||[]).map(t=>t2m(t)+k.minuty[i]);}
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-function dataTypu(t){const d=new Date();for(let i=0;i<8;i++){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i),w=x.getDay();if((w===0?'niedziela':w===6?'sobota':'robocze')===t)return iso(x);}return iso(d);}
+function dataTypu(t){const d=new Date();for(let i=0;i<8;i++){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i);if(typDnia(x)===t)return iso(x);}return iso(d);}
 function pocL(P,kier,t){const dz=dataTypu(t);return((P&&P[kier]||{})[t]||[]).filter(x=>!x.daty||x.daty.includes(dz));}
 const maPociagi=()=>!!(K.pociagi&&K.pociagi.stacje&&Object.values(K.pociagi.stacje).some(s=>Object.values(s.do_warszawy||{}).some(a=>a.length)));
 function kStacje(){const s=new Set();if(maPociagi())Object.keys(K.pociagi.stacje).forEach(x=>s.add(x));K.linie.forEach(l=>l.kierunki.forEach(k=>(k.stacje||[]).forEach(x=>s.add(x.stacja))));return[...s];}
@@ -181,7 +183,7 @@ details.kdet{background:var(--card);border:1px solid var(--line);border-radius:1
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .k2chip.ok{background:#14301f;color:#8fd6a8}:root:not([data-theme=light]) .k2chip.styk{background:#3a2f12;color:#f0c674}}
 :root[data-theme=dark] .k2chip.ok{background:#14301f;color:#8fd6a8}:root[data-theme=dark] .k2chip.styk{background:#3a2f12;color:#f0c674}`;
 const k2odl=(a,b,c,d)=>Math.hypot((b-d)*68000,(a-c)*111000);
-const k2dzien=o=>{const d=new Date();d.setDate(d.getDate()+(o||0));const w=d.getDay();return w===0?'niedziela':w===6?'sobota':'robocze';};
+const k2dzien=o=>{const d=new Date();d.setDate(d.getDate()+(o||0));return typDnia(d);};
 const k2col=id=>{const i=K.linie.findIndex(l=>l.id===id);return i<0?'#14315a':KOL[i%KOL.length];};
 let K2M=null;
 function k2Miejsca(){if(K2M)return K2M;const M={};
