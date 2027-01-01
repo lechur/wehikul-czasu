@@ -15,6 +15,7 @@ Położenie na mapie aplikacji (pole "xy", układ PUWG 1992 jak mapa.json; "xy_z
   dzialka – środek działek z ULDK GUGiK (pamięć: scripts/dzialki_xy.json; ULDK bywa niedostępne spoza Polski),
   adres   – punkt adresowy OpenStreetMap (ulica i numer; pamięć: scripts/adresy_osm.json, odświeżana z Overpass),
   adres_dz – jw., ale adres tej samej działki wzięty z innych wpisów rejestru GUNB,
+  sasiad  – mediana adresów działek o zbliżonych numerach w tym samym obrębie (orientacyjnie, zwykle 100–300 m),
   ulica   – środek ulicy z ulice_geo.json (orientacyjnie),
   obreb   – środek obrębu ewidencyjnego wyliczony z położeń innych wpisów (orientacyjnie).
 Telefon mieszkańca nie łączy się z żadną z tych usług.
@@ -230,7 +231,9 @@ def main():
     try: UG = json.loads((here / 'ulice_geo.json').read_text(encoding='utf-8'))
     except Exception: UG = None
     ADR = adresy_osm()
-    stat = {'zapytania': 0, 'bledy': 0, 'dzialka': 0, 'adres': 0, 'adres_dz': 0, 'ulica': 0, 'obreb': 0, 'brak': 0}
+    stat = {'zapytania': 0, 'bledy': 0, 'dzialka': 0, 'adres': 0, 'adres_dz': 0, 'sasiad': 0, 'ulica': 0, 'obreb': 0, 'brak': 0}
+    baza = lambda nr: int(m.group(1)) if (m := re.match(r'(\d+)', nr)) else None
+    po_obrebie = collections.defaultdict(list)   # obręb -> [(numer bazowy, punkt adresowy)]
     def z_adresu(u, nr):
         if u and nr:
             return ADR.get(f'{norm_ul(u)}|{nr}')
@@ -239,6 +242,8 @@ def main():
     for (ob, dz), (u, nr) in adr_dz.items():
         p = z_adresu(u, nr) or ulica_xy(u, UG)
         if p: ob_pkt[ob].append(p)
+        pa = z_adresu(u, nr)
+        if pa and baza(dz) is not None: po_obrebie[ob].append((baza(dz), pa))
     ob_xy = {ob: [sorted(x[0] for x in P)[len(P) // 2], sorted(x[1] for x in P)[len(P) // 2]] for ob, P in ob_pkt.items() if len(P) >= 3}
     for g in wpisy:
         g.pop('xy_przybl', None)
@@ -254,6 +259,17 @@ def main():
                 u, n = adr_dz.get((ob, nr), ('', ''))
                 xy = z_adresu(u, n)
                 if xy: zr = 'adres_dz'; break
+        if not xy and not g['ulica']:
+            P = []
+            for ob, nr in dz_all:
+                b0 = baza(nr)
+                if b0 is None: continue
+                for odl in (2, 5):
+                    P = [p for b, p in po_obrebie.get(ob, []) if abs(b - b0) <= odl]
+                    if len(P) >= 2: break
+                if len(P) >= 2: break
+            if len(P) >= 2:
+                xy = [sorted(p[0] for p in P)[len(P) // 2], sorted(p[1] for p in P)[len(P) // 2]]; zr = 'sasiad'
         if not xy:
             xy = ulica_xy(g['ulica'], UG); zr = 'ulica' if xy else None
         if not xy and dz_all:
