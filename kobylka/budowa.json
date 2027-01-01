@@ -49,8 +49,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/8512/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    647630,
-    497910
+    647575,
+    497958
    ],
    "xy_z": "obreb"
   },
@@ -101,8 +101,8 @@
    "numer": "ST-MZ-WM/WNIOSEK/34275/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650210,
-    498910
+    650199,
+    498966
    ],
    "xy_z": "obreb"
   },
@@ -260,8 +260,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/7326/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650210,
-    498910
+    650199,
+    498966
    ],
    "xy_z": "obreb"
   },
@@ -289,10 +289,10 @@
    "numer": "ST-MZ-WM/WNIOSEK/30005/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    648860,
-    499710
+    648994,
+    499445
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres"
   },
   {
    "typ": "zgloszenie",
@@ -427,8 +427,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/6554/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650720,
-    498280
+    650711,
+    498127
    ],
    "xy_z": "obreb"
   },
@@ -486,8 +486,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/6184/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    647630,
-    497910
+    647575,
+    497958
    ],
    "xy_z": "obreb"
   },
@@ -641,8 +641,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/5395/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    647930,
-    497870
+    647852,
+    497777
    ],
    "xy_z": "obreb"
   },
@@ -668,7 +668,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     647520,
-    498400
+    498489
    ],
    "xy_z": "obreb"
   },
@@ -717,8 +717,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/5263/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650940,
-    500150
+    650951,
+    500310
    ],
    "xy_z": "obreb"
   },
@@ -804,7 +804,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     648720,
-    499580
+    499520
    ],
    "xy_z": "obreb"
   },
@@ -911,7 +911,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     648720,
-    499580
+    499520
    ],
    "xy_z": "obreb"
   },
@@ -936,7 +936,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     648720,
-    499580
+    499520
    ],
    "xy_z": "obreb"
   },
@@ -987,7 +987,7 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/4691/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    651100,
+    651101,
     497520
    ],
    "xy_z": "obreb"
@@ -1016,7 +1016,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     648720,
-    499580
+    499520
    ],
    "xy_z": "obreb"
   },
@@ -1210,7 +1210,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     650440,
-    499500
+    499489
    ],
    "xy_z": "obreb"
   },
@@ -1271,10 +1271,10 @@
    "numer": "ST-MZ-WM/WNIOSEK/14320/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    649180,
-    497260
+    649228,
+    497721
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres"
   },
   {
    "typ": "zgloszenie",
@@ -1307,10 +1307,10 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/3046/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650210,
-    498910
+    650199,
+    498868
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres"
   },
   {
    "typ": "pozwolenie",
@@ -1360,10 +1360,10 @@
    "numer": "ST-MZ-WM/WNIOSEK/13081/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650880,
-    497990
+    650800,
+    498051
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres"
   },
   {
    "typ": "zgloszenie",
@@ -1475,7 +1475,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     650440,
-    499500
+    499489
    ],
    "xy_z": "obreb"
   },
@@ -1602,10 +1602,10 @@
    "numer": "ST-MZ-WM/WNIOSEK/9199/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    648230,
-    498850
+    648450,
+    498996
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres"
   },
   {
    "typ": "zgloszenie",
@@ -1802,7 +1802,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     647520,
-    498400
+    498489
    ],
    "xy_z": "obreb"
   },
@@ -1827,7 +1827,7 @@
    "numer": "ST-MZ-WM/WNIOSEK/7085/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    649370,
+    649340,
     497260
    ],
    "xy_z": "obreb"
@@ -1909,8 +1909,8 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/1185/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650540,
-    500250
+    650536,
+    500260
    ],
    "xy_z": "obreb"
   },
@@ -2055,10 +2055,10 @@
    "numer": "ST-MZ-WM/WNIOSEK/4475/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    648860,
-    499710
+    648994,
+    499445
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres"
   },
   {
    "typ": "zgloszenie",
@@ -2108,7 +2108,7 @@
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
     647520,
-    498400
+    498489
    ],
    "xy_z": "obreb"
   },
@@ -2191,7 +2191,7 @@
    "numer": "ST-MZ-WM/WNIOSEK/1464/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    647490,
+    647800,
     500390
    ],
    "xy_z": "obreb"
@@ -2219,10 +2219,10 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/278/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    650210,
-    498910
+    650199,
+    498868
    ],
-   "xy_z": "ulica"
+   "xy_z": "adres_dz"
   },
   {
    "typ": "zgloszenie",
@@ -2257,7 +2257,7 @@
    "numer": "ST-MZ-WM/ZGŁOSZENIE/260/2026",
    "url": "https://wyszukiwarka.gunb.gov.pl/",
    "xy": [
-    649370,
+    649340,
     497260
    ],
    "xy_z": "obreb"
