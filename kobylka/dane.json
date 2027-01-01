@@ -1284,15 +1284,124 @@
   "biuro_tel": "22 760 70 60",
   "biuro_email": "brm@kobylka.pl",
   "biuro_adres": "ul. Wołomińska 1b, 05-230 Kobyłka (Salka za drzwiami po lewej stronie, obok bankomatu PKO)",
-  "dyzury": "Radni przyjmują mieszkańców w poniedziałki 17:00–18:00 w Biurze Rady (ul. Wołomińska 1b, obok bankomatu PKO). Spotkanie z konkretnym radnym umówisz przez Biuro Rady.",
+  "dyzury": "Radni przyjmują mieszkańców w poniedziałki 17:00–18:00 w Biurze Rady (ul. Wołomińska 1b, obok bankomatu PKO). Spotkanie z konkretnym radnym umówisz przez Biuro Rady. W lipcu dyżurów nie ma (urlop).",
   "dyzury_daty": [
-   "2026-12-07"
+   "2027-01-11",
+   "2027-02-01",
+   "2027-02-08",
+   "2027-03-01",
+   "2027-03-08",
+   "2027-04-05",
+   "2027-04-12",
+   "2027-05-10",
+   "2027-06-07",
+   "2027-06-28",
+   "2027-08-09",
+   "2027-08-16",
+   "2027-09-06",
+   "2027-09-13",
+   "2027-10-04",
+   "2027-10-11",
+   "2027-11-08",
+   "2027-12-06"
   ],
   "przewodniczaca": "Sylwia Jaźwińska",
   "budzet_obywatelski": {
    "url": "https://budzet.kobylka.pl",
    "pula": 500000,
    "opis": "Co roku mieszkańcy zgłaszają projekty i głosują, na co wydać 500 tys. zł. V edycja (2026) jest rozstrzygnięta: 7 projektów do realizacji w 2027 roku. Terminy VI edycji ogłosi Urząd."
+  },
+  "dyzury_sklad": {
+   "2027-01-11": [
+    "Artur Rola",
+    "Katarzyna Chmiel",
+    "Sylwia Jaźwińska"
+   ],
+   "2027-02-01": [
+    "Marcin Zdunek",
+    "Andrzej Zbyszyński",
+    "Monika Janczara"
+   ],
+   "2027-02-08": [
+    "Łukasz Błoński",
+    "Aleksandra Korzeniewska",
+    "Jacek Lis"
+   ],
+   "2027-03-01": [
+    "Edyta Zbieć",
+    "Łukasz Rostek",
+    "Sylwia Jaźwińska"
+   ],
+   "2027-03-08": [
+    "Klaudia Żebrowska",
+    "Paweł Kostrzewa",
+    "Monika Janczara"
+   ],
+   "2027-04-05": [
+    "Barbara Filipczak",
+    "Andrzej Michalik",
+    "Jacek Lis"
+   ],
+   "2027-04-12": [
+    "Mateusz Walicki",
+    "Zbigniew Turek",
+    "Sylwia Jaźwińska"
+   ],
+   "2027-05-10": [
+    "Rafał Mianowicz",
+    "Magdalena Dybka",
+    "Monika Janczara"
+   ],
+   "2027-06-07": [
+    "Michał Tabor",
+    "Agnieszka Kibart",
+    "Jacek Lis"
+   ],
+   "2027-06-28": [
+    "Łukasz Błoński",
+    "Barbara Filipczak",
+    "Sylwia Jaźwińska"
+   ],
+   "2027-08-09": [
+    "Rafał Mianowicz",
+    "Katarzyna Chmiel",
+    "Monika Janczara"
+   ],
+   "2027-08-16": [
+    "Michał Tabor",
+    "Marcin Zdunek",
+    "Jacek Lis"
+   ],
+   "2027-09-06": [
+    "Mateusz Walicki",
+    "Łukasz Rostek",
+    "Sylwia Jaźwińska"
+   ],
+   "2027-09-13": [
+    "Agnieszka Kibart",
+    "Paweł Kostrzewa",
+    "Monika Janczara"
+   ],
+   "2027-10-04": [
+    "Magdalena Dybka",
+    "Aleksandra Korzeniewska",
+    "Jacek Lis"
+   ],
+   "2027-10-11": [
+    "Andrzej Michalik",
+    "Artur Rola",
+    "Sylwia Jaźwińska"
+   ],
+   "2027-11-08": [
+    "Klaudia Żebrowska",
+    "Zbigniew Turek",
+    "Monika Janczara"
+   ],
+   "2027-12-06": [
+    "Andrzej Zbyszyński",
+    "Edyta Zbieć",
+    "Jacek Lis"
+   ]
   }
  }
 }

@@ -1,9 +1,9 @@
 {
- "stan_na": "2026-11-21",
+ "stan_na": "2027-01-01",
  "zrodlo": "https://kobylka.bipgmina.pl/wiadomosci/dzial/4449",
  "rozroznia_typy": true,
  "zbiorowe": 6,
- "wszystkie": 75,
+ "wszystkie": 80,
  "radni": {
   "agnieszka-kibart": {
    "interpelacje": 1,
@@ -56,9 +56,9 @@
    "ostatnia": null
   },
   "barbara-filipczak": {
-   "interpelacje": 6,
+   "interpelacje": 7,
    "zapytania": 0,
-   "ostatnia": "2026-04-22"
+   "ostatnia": "2026-11-29"
   },
   "klaudia-zebrowska": {
    "interpelacje": 14,
@@ -76,14 +76,14 @@
    "ostatnia": "2026-03-20"
   },
   "edyta-zbiec": {
-   "interpelacje": 23,
+   "interpelacje": 26,
    "zapytania": 1,
-   "ostatnia": "2026-11-05"
+   "ostatnia": "2026-12-03"
   },
   "marcin-zdunek": {
-   "interpelacje": 15,
-   "zapytania": 0,
-   "ostatnia": "2026-03-07"
+   "interpelacje": 16,
+   "zapytania": 1,
+   "ostatnia": "2026-12-27"
   },
   "andrzej-michalik": {
    "interpelacje": null,
