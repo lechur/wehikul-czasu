@@ -68,7 +68,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/8438/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649570,
+    498640
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -110,7 +115,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "Miasto Kobyłka",
    "numer": "ST-MZ-WM/WNIOSEK/34186/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649780,
+    499170
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -158,7 +168,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "AMM CENTRUM MAZUREK Sp. K",
    "numer": "ST-MZ-WM/WNIOSEK/31618/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650830,
+    498730
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -247,7 +262,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/WNIOSEK/30005/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648860,
+    499710
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -311,7 +331,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/6687/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648580,
+    499570
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -340,7 +365,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/6598/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648330,
+    499580
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -388,7 +418,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/6301/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648070,
+    497670
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -484,7 +519,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/6025/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    647960,
+    499850
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -623,7 +663,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/5243/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650160,
+    500140
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -693,7 +738,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/5246/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648180,
+    498120
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -730,7 +780,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/5247/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    647960,
+    499850
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -901,7 +956,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "A.M.M. MAZUREK SPÓŁKA KOMANDYTOWA",
    "numer": "ST-MZ-WM/WNIOSEK/18755/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650490,
+    499100
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -921,7 +981,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/4067/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649440,
+    498710
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -943,7 +1008,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/3436/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650080,
+    500690
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1037,7 +1107,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/3075/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650080,
+    497430
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1059,7 +1134,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/WNIOSEK/14320/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649180,
+    497260
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1090,7 +1170,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/3046/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650210,
+    498910
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1133,7 +1218,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/WNIOSEK/13081/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650880,
+    497990
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1247,7 +1337,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/2379/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650280,
+    500310
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1267,7 +1362,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "Parafia Świętej Trójcy w Kobyłce",
    "numer": "ST-MZ-WM/WNIOSEK/10407/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650100,
+    499010
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1309,7 +1409,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/2002/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650990,
+    500150
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1330,7 +1435,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "AMM Nieruchomości Mazurek Sp.K",
    "numer": "ST-MZ-WM/WNIOSEK/9199/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648230,
+    498850
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1355,7 +1465,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/1795/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649890,
+    497530
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1375,7 +1490,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/1789/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650590,
+    497570
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1453,7 +1573,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/1556/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    651330,
+    498130
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1473,7 +1598,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/1557/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649770,
+    498120
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1627,7 +1757,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/1142/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648000,
+    499740
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1703,7 +1838,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/WNIOSEK/4475/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648860,
+    499710
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1723,7 +1863,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/910/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    647960,
+    499850
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1765,7 +1910,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "A.M.M. Nieruchomości Mazurek Spółka Komandytowa",
    "numer": "ST-MZ-WM/WNIOSEK/2670/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    648230,
+    498850
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1837,7 +1987,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/278/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650210,
+    498910
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1892,7 +2047,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/WNIOSEK/1276/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649570,
+    498640
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "pozwolenie",
@@ -1912,7 +2072,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/WNIOSEK/866/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    649050,
+    496940
+   ],
+   "xy_przybl": true
   },
   {
    "typ": "zgloszenie",
@@ -1977,7 +2142,12 @@
    "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
    "numer": "ST-MZ-WM/ZGŁOSZENIE/94/2026",
-   "url": "https://wyszukiwarka.gunb.gov.pl/"
+   "url": "https://wyszukiwarka.gunb.gov.pl/",
+   "xy": [
+    650670,
+    500450
+   ],
+   "xy_przybl": true
   }
  ]
 }

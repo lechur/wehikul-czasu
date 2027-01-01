@@ -10,8 +10,13 @@ Zasady (prywatność):
 - Domy jednorodzinne i wszystko, co ich dotyczy (przyłącza, instalacje, rozbudowy, budynki gospodarcze,
   garaże): żadnych adresów ani działek. Nowe domy liczymy tylko zbiorczo na ulicę (pole "domy").
 - Pozostałe inwestycje (sieci, drogi, bloki, usługi, hale, budynki publiczne, większe rozbiórki): z ulicą i działkami.
+
+Położenie na mapie aplikacji (pole "xy", układ PUWG 1992 jak mapa.json):
+- środek działek z usługi ULDK GUGiK (uldk.gugik.gov.pl, tylko przy budowie pliku, nie w telefonie),
+  wynik zapamiętany w scripts/dzialki_xy.json, więc każdą działkę pobieramy raz;
+- gdy działki nie uda się znaleźć: środek ulicy z ulice_geo.json ("xy_przybl": true).
 """
-import csv, io, json, re, sys, zipfile, datetime, pathlib, urllib.request, collections
+import csv, io, json, re, sys, zipfile, datetime, pathlib, urllib.request, urllib.parse, collections, time
 
 TERC = '1434011'            # Kobyłka (gmina miejska)
 JEDN = '143401_1'
@@ -66,6 +71,46 @@ def ulica(d):
 
 def czysc(t):
     return re.sub(r'\s+', ' ', t or '').strip().rstrip('.').strip()
+
+CACHE = here / 'scripts' / 'dzialki_xy.json'
+MAKS_DZIALEK = 6   # środek z co najwyżej tylu działek jednego wpisu
+
+def dzialka_xy(ob, nr, cache, stat):
+    klucz = f'{JEDN}.{ob}.{nr}'
+    if klucz in cache:
+        return cache[klucz]
+    if stat['bledy'] >= 5:          # usługa nie odpowiada – nie męczymy jej dalej
+        return None
+    url = 'https://uldk.gugik.gov.pl/?' + urllib.parse.urlencode({'request': 'GetParcelById', 'id': klucz, 'result': 'geom_wkt', 'srid': '2180'})
+    try:
+        t = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'StacjaKobylka/1.0'}), timeout=20).read().decode('utf-8', 'replace')
+        stat['zapytania'] += 1; time.sleep(0.2)
+    except Exception:
+        stat['bledy'] += 1
+        return None
+    if not t.strip().startswith('0'):
+        cache[klucz] = None          # działki nie ma (np. po podziale) – zapamiętaj, żeby nie pytać co tydzień
+        return None
+    pkt = [(float(a), float(b)) for a, b in re.findall(r'(\d{5,7}\.?\d*) (\d{5,7}\.?\d*)', t)]
+    if not pkt:
+        cache[klucz] = None
+        return None
+    # ULDK w EPSG:2180 podaje „x y” = północ, wschód? Sprawdzamy zakresem: wschód Kobyłki ok. 640–660 tys., północ ok. 490–510 tys.
+    e = sum(p[0] for p in pkt) / len(pkt); n = sum(p[1] for p in pkt) / len(pkt)
+    if not (600000 < e < 700000):
+        e, n = n, e
+    cache[klucz] = [round(e), round(n)]
+    return cache[klucz]
+
+def ulica_xy(nazwa, UG):
+    if not nazwa or not UG:
+        return None
+    ost = nazwa.split()[-1].lower()
+    for k, pts in UG['ulice'].items():
+        if k.split()[-1].lower() == ost and pts:
+            p = sorted(pts)[len(pts) // 2]
+            return [(UG['origin10m'][0] + p[0]) * 10, (UG['origin10m'][1] + p[1]) * 10]
+    return None
 
 def main():
     katalog = sys.argv[1] if len(sys.argv) > 1 else None
@@ -128,6 +173,22 @@ def main():
         elif not g['nr_domu']:
             g.pop('nr_domu')
     wpisy.sort(key=lambda g: g['data'], reverse=True)
+    try: cache = json.loads(CACHE.read_text(encoding='utf-8'))
+    except Exception: cache = {}
+    try: UG = json.loads((here / 'ulice_geo.json').read_text(encoding='utf-8'))
+    except Exception: UG = None
+    stat = {'zapytania': 0, 'bledy': 0, 'dzialki': 0, 'ulice': 0, 'brak': 0}
+    for g in wpisy:
+        pk = [dzialka_xy(d['obreb'], nr, cache, stat) for d in g['dzialki'] for nr in d['nr']][:MAKS_DZIALEK]
+        pk = [p for p in pk if p]
+        if pk:
+            g['xy'] = [round(sum(p[0] for p in pk) / len(pk)), round(sum(p[1] for p in pk) / len(pk))]; stat['dzialki'] += 1
+        else:
+            u = ulica_xy(g['ulica'], UG)
+            if u: g['xy'] = u; g['xy_przybl'] = True; stat['ulice'] += 1
+            else: stat['brak'] += 1
+    CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding='utf-8')
+    print('położenie:', stat, file=sys.stderr)
     out = {'stan': dzis.isoformat(), 'od': od,
            'zrodlo': 'Rejestr Wniosków, Decyzji i Zgłoszeń GUNB (pliki CSV z wyszukiwarki publicznej)',
            'zrodlo_url': 'https://wyszukiwarka.gunb.gov.pl/pobranie.html', 'teryt': JEDN,
