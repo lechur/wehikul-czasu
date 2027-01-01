@@ -55,9 +55,10 @@ footer{display:flex;flex-direction:column;gap:6px}
 </div>
 
 <div class="alert" role="status">
-<b>Bezpłatne czipowanie: wnioski do 30 listopada 2026</b>
-<div class="count" id="dni">—</div>
-<p class="small" style="color:var(--warn)">Miasto płaci za czip dla psów i kotów mieszkańców, bez limitu sztuk, w kolejności wniosków, do wyczerpania środków.</p>
+<b>Bezpłatne czipowanie: program 2026 zakończony</b>
+<div class="count">Czekamy na program 2027</div>
+<p class="small" style="color:var(--warn)">Miasto płaciło za czipowanie psów i kotów mieszkańców do 30 listopada 2026 r. W listopadzie i grudniu Rada odrzuciła zmianę programu 2026. Nowy program na 2027 r. Rada Miasta powinna przyjąć do 31 marca (w 2026 r. zrobiła to 25 czerwca). Wtedy zaktualizujemy zasady i terminy.</p>
+<p class="small" style="color:var(--warn)">Chcesz zaczipować zwierzę teraz? Zanim złożysz wniosek, zapytaj w Urzędzie, czy czipowanie jest już finansowane: <a href="tel:+48227607016" style="color:inherit;font-weight:700">22 760 70 16</a>.</p>
 </div>
 
 <nav role="tablist" aria-label="Tematy">
@@ -114,10 +115,11 @@ footer{display:flex;flex-direction:column;gap:6px}
 
 <section class="panel" id="czip" role="tabpanel" aria-label="Czipowanie">
 <div class="card">
-<span class="tag a">Wnioski do 30.11.2026</span>
+<span class="tag a">Program 2026 zakończony 30.11.2026</span>
 <h2>Bezpłatne czipowanie</h2>
 <ul>
-<li>Dla psów i kotów mieszkańców Kobyłki, bez limitu liczby zwierząt.</li>
+<li>Program 2026 finansował czipowanie do 30 listopada 2026 r. Zasady na 2027 r. poznamy po uchwaleniu nowego programu; do tego czasu zapytaj w Urzędzie, zanim złożysz wniosek.</li>
+<li>W 2026 r.: dla psów i kotów mieszkańców Kobyłki, bez limitu liczby zwierząt.</li>
 <li>Decyduje kolejność wniosków, do wyczerpania środków.</li>
 <li>Gabinet wszczepia 15-cyfrowy czip i wpisuje zwierzę do bazy, np. SAFE-ANIMAL.</li>
 <li>Do wniosku dołącz kopię książeczki zdrowia, a dla psa potwierdzenie szczepienia przeciw wściekliźnie.</li>
@@ -192,7 +194,7 @@ footer{display:flex;flex-direction:column;gap:6px}
 <a href="https://kobylka.pl/strona-3538-elektroniczne_znakowanie_zwierzat.html">czipowanie</a> ·
 <a href="https://standardyprawa.pl/akt/275/art/35089">art. 11a ustawy o ochronie zwierząt</a> ·
 <a href="https://www.infor.pl/akt-prawny/DZU.2026.161.0000755,ustawa-o-krajowym-rejestrze-oznakowanych-psow-i-kotow.html">ustawa o rejestrze psów i kotów</a></div>
-<div class="src">Stan na 17 listopada 2026 r.</div>
+<div class="src">Stan na 1 stycznia 2027 r.</div>
 </footer>
 </main>
 <script>
@@ -203,9 +205,6 @@ footer{display:flex;flex-direction:column;gap:6px}
     b.setAttribute('aria-selected','true');
     document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});
   })});
-  var end=new Date(2026,10,30,23,59,59), now=new Date();
-  var d=Math.ceil((end-now)/86400000), el=document.getElementById('dni');
-  el.textContent = d>1 ? 'Zostało '+d+' dni' : d===1 ? 'Został 1 dzień' : 'Nabór zakończony';
   var B=[['Całodobowa opieka weterynaryjna, szukanie właścicieli, ślepe mioty',414325],['Odławianie zwierząt',154440],['Sterylizacja, kastracja i czipowanie zwierząt mieszkańców',49420],['Miejsca w schronisku',41820],['Edukacja i adopcje',10000],['Karma dla kotów wolno żyjących',8000],['Sterylizacja w schronisku',2000],['Gospodarstwo rolne',2000]];
   var tot=682005, h='';
   B.forEach(function(x){var p=Math.round(x[1]/tot*100);
