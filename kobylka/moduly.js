@@ -609,43 +609,56 @@ function zgKlik(e){const b=e.target.closest('button');
    CO SIĘ BUDUJE OBOK (budowa.json: zgłoszenia budowy ze Starostwa)
    ===================================================================== */
 let BU=null;const BUS={kat:''};
-const BUK={wodkan:['🚰','Woda i kanalizacja'],gaz:['🔥','Gaz'],prad:['⚡','Prąd'],droga:['🛣️','Drogi'],budynek:['🏗️','Budynki'],inne:['📄','Inne']};
+const BUK={bloki:['🏢','Bloki'],uslugi:['🏬','Usługi i hale'],publiczne:['🏛️','Budynki publiczne'],droga:['🛣️','Drogi'],wodkan:['🚰','Woda i kanalizacja'],gaz:['🔥','Gaz'],prad:['⚡','Prąd i oświetlenie'],telekom:['📡','Telekomunikacja'],rozbiorka:['🧱','Rozbiórki'],budynek:['🏗️','Budynki'],inne:['📄','Inne']};
+const buTyp=w=>w.typ==='pozwolenie'?'wniosek o pozwolenie z ':'zgłoszenie z ';
+const buStatus=w=>{const s=(w.status||'').trim();if(!s)return 'Urząd nie podał jeszcze rozstrzygnięcia.';
+ if(/^decyzja z \d{4}-\d\d-\d\d$/.test(s))return 'Pozwolenie wydane '+buData(s.slice(10))+(w.organ?' ('+E(w.organ)+')':'')+'.';
+ return (w.organ?E(w.organ):'Urząd')+': '+E(s.toLowerCase())+'.';};
 const buId=(o,n)=>BU.teryt+'.'+o+'.'+n;
 const buMapa=(o,n)=>'https://mapy.geoportal.gov.pl/imap/Imgp_2.html?identifyParcel='+buId(o,n);
 const buDz=w=>w.dzialki.map(d=>'obręb '+(+d.obreb)+': '+pl(d.nr.length,'działka','działki','działki')+' '+d.nr.join(', ')).join('; ');
 const buData=s=>new Date(s+'T12:00').toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'});
 /* Położenie pierwszej działki z usługi ULDK (GUGiK), tylko jako podpowiedź „okolice ul. …”. Gdy usługa nie odpowie, karta zostaje bez tej linii. */
-async function buGdzie(w){if(w.ulica||w._g!==undefined)return;w._g='';const d=w.dzialki[0],id=buId(d.obreb,d.nr[0]),C=LS('bud_geo')||{};let p=C[id];
+const buNorm=u=>(u||'').toLowerCase().replace(/[.,]/g,' ').trim().split(/\s+/).pop();
+const buTaUlica=u=>{const m=LS('ulica');return !!(m&&u&&buNorm(m)===buNorm(u));};
+async function buGdzie(w){if(w.ulica){w._moja=buTaUlica(w.ulica);return;}if(w._g!==undefined)return;w._g='';const d=w.dzialki[0],id=buId(d.obreb,d.nr[0]),C=LS('bud_geo')||{};let p=C[id];
  if(!p){try{const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),7000);const r=await fetch('https://uldk.gugik.gov.pl/?request=GetParcelById&id='+id+'&result=geom_wkt&srid=4326',{signal:ac.signal});clearTimeout(tm);const t=await r.text();
    if(!/^0/.test(t.trim()))return;const m=[...t.matchAll(/(-?\d+\.\d+)\s+(-?\d+\.\d+)/g)].map(x=>[+x[1],+x[2]]);if(!m.length)return;
    let a=m.reduce((s,x)=>s+x[0],0)/m.length,b=m.reduce((s,x)=>s+x[1],0)/m.length;if(a<b){const z=a;a=b;b=z;}
    if(a<52.2||a>52.45||b<21.05||b>21.35)return;p=[+a.toFixed(5),+b.toFixed(5)];C[id]=p;LS('bud_geo',C);}catch(e){return;}}
- try{const r=MK.najblizszaUlica?await MK.najblizszaUlica(p[0],p[1]):null;if(r&&r.u&&r.m<400){w._g=(r.m<40?'ul. ':'okolice ul. ')+r.u;w._moja=r.u===LS('ulica');}}catch(e){}}
-function buKarta(w,i){const k=BUK[w.kat]||BUK.inne,gdzie=w.ulica||w._g||'';
- return `<div class="card"><div class="row"><b style="font-size:22px">${k[0]}</b><div class="grow"><b>${E(w.rodzaj)}</b><div class="mut">${gdzie?E(gdzie)+' · ':''}zgłoszenie z ${buData(w.data)}</div></div></div>
+ try{const r=MK.najblizszaUlica?await MK.najblizszaUlica(p[0],p[1]):null;if(r&&r.u&&r.m<400){w._g=(r.m<40?'ul. ':'okolice ul. ')+r.u;w._moja=buTaUlica(r.u);}}catch(e){}}
+function buKarta(w,i){const k=BUK[w.kat]||BUK.inne,gdzie=w.ulica?('ul. '+w.ulica+(w.nr_domu?' '+w.nr_domu:'')):(w._g||'');
+ return `<div class="card"><div class="row"><b style="font-size:22px">${k[0]}</b><div class="grow"><b>${E(w.rodzaj)}</b><div class="mut">${gdzie?E(gdzie)+' · ':''}${buTyp(w)}${buData(w.data)}</div></div></div>
  ${w._moja?'<div class="chip" style="background:var(--warnbg)">Przy Twojej ulicy</div>':''}
  <div class="mut" style="margin-top:6px">${E(buDz(w))}</div>
- <div class="mut">${w.inwestor?'Zgłaszający: '+E(w.inwestor).replace(/\.$/,'')+'. ':''}${w.status?'Starostwo: '+E(w.status.toLowerCase())+'.':'Starostwo nie podało jeszcze, czy wnosi sprzeciw.'}</div>
- <div class="flex-wrap" style="margin-top:10px"><a class="btn sm" href="${buMapa(w.dzialki[0].obreb,w.dzialki[0].nr[0])}" target="_blank" rel="noopener">Działka na mapie</a><a class="btn sm line" href="${E(w.url)}" target="_blank" rel="noopener">Ogłoszenie</a><button class="btn sm line" data-burad="${i}">Zapytaj radnego</button></div></div>`;}
-function buLista(){const L=BU.wpisy.map((w,i)=>[w,i]).filter(x=>!BUS.kat||x[0].kat===BUS.kat);const b=Q('#bu-lista');if(b)b.innerHTML=L.map(x=>buKarta(x[0],x[1])).join('')||'<div class="card mut">Brak zgłoszeń w tej grupie.</div>';}
-function buRadni(w){const gdzie=w.ulica||w._g||'';
- const t='Szanowni Państwo Radni,\n\nw wykazie zgłoszeń budowy Starostwa Powiatowego w Wołominie jest zgłoszenie z '+buData(w.data)+':\n\n'+w.rodzaj+(gdzie?', '+gdzie:'')+'\n'+buDz(w)+'\nŹródło: '+w.url+'\n\nProszę o informację, co wiadomo o tej inwestycji: kiedy zaczną się prace, jak długo potrwają i czy będą utrudnienia dla mieszkańców (zamknięcia ulic, przerwy w dostawach).\n\nMoje pytanie lub uwaga:\n(dopisz)\n\nZ poważaniem\n(imię i nazwisko, ulica)';
- doRadnych('Zgłoszenie budowy: '+w.rodzaj+(gdzie?', '+gdzie:''),t);}
+ <div class="mut">${w.inwestor?'Inwestor: '+E(w.inwestor).replace(/\.$/,'')+'. ':''}${buStatus(w)}</div>
+ <div class="flex-wrap" style="margin-top:10px"><a class="btn sm" href="${buMapa(w.dzialki[0].obreb,w.dzialki[0].nr[0])}" target="_blank" rel="noopener">Działka na mapie</a><a class="btn sm line" href="${E(w.url)}" target="_blank" rel="noopener">Źródło</a><button class="btn sm line" data-burad="${i}">Zapytaj radnego</button></div></div>`;}
+function buLista(){const L=BU.wpisy.map((w,i)=>[w,i]).filter(x=>(!BUS.kat||x[0].kat===BUS.kat)&&(!BUS.moja||x[0]._moja));const b=Q('#bu-lista');if(!b)return;
+ const ile=BUS.ile||30;b.innerHTML=(L.slice(0,ile).map(x=>buKarta(x[0],x[1])).join('')||'<div class="card mut">Brak wpisów w tej grupie.</div>')+(L.length>ile?`<button class="btn line wide" data-bumore="1">Pokaż kolejne (${L.length-ile})</button>`:'');}
+function buDomy(){const D=BU.domy;if(!D||!D.razem)return '';const u=Object.entries(D.ulice||{}),moja=LS('ulica'),m=moja&&D.ulice?Object.entries(D.ulice).filter(x=>buTaUlica(x[0])).reduce((a,x)=>a+x[1],0):0;
+ return `<div class="card"><b>🏠 Nowe domy jednorodzinne: ${D.razem}</b><p class="mut" style="margin:6px 0 0">Tyle wniosków o pozwolenie na budowę domu wpłynęło od ${buData(BU.od)}. Adresów prywatnych domów nie pokazujemy, tylko liczbę na ulicę.${m?` <b style="color:var(--ink)">Przy Twojej ulicy: ${m}.</b>`:''}</p>
+ ${u.length?`<details style="margin-top:8px"><summary class="mut">Ulice z nowymi domami</summary><p class="mut" style="margin:6px 0 0">${u.map(x=>E(x[0])+' ('+x[1]+')').join(', ')}</p></details>`:''}</div>`;}
+function buRadni(w){const gdzie=w.ulica?'ul. '+w.ulica+(w.nr_domu?' '+w.nr_domu:''):(w._g||'');
+ const t='Szanowni Państwo Radni,\n\nw rejestrze budowlanym (GUNB) jest '+buTyp(w)+buData(w.data)+':\n\n'+w.rodzaj+(gdzie?', '+gdzie:'')+'\n'+buDz(w)+(w.numer?'\nNumer w rejestrze: '+w.numer:'')+'\nŹródło: '+w.url+'\n\nProszę o informację, co wiadomo o tej inwestycji: kiedy zaczną się prace, jak długo potrwają i czy będą utrudnienia dla mieszkańców (zamknięcia ulic, przerwy w dostawach).\n\nMoje pytanie lub uwaga:\n(dopisz)\n\nZ poważaniem\n(imię i nazwisko, ulica)';
+ doRadnych('Budowa: '+w.rodzaj+(gdzie?', '+gdzie:''),t);}
 async function budowaInit(){
  const box=Q('#v-budowa');if(!BU){box.innerHTML='<h2>Co się buduje obok</h2><p class="mut">Wczytuję…</p>';BU=await load('budowa');}
  if(!BU||!BU.wpisy){box.innerHTML='<h2>Co się buduje obok</h2><div class="card mut">Nie udało się wczytać danych.</div>';return;}
  if(box.dataset.ok)return;box.dataset.ok=1;
- const kat=[...new Set(BU.wpisy.map(w=>w.kat))];
+ const kat=Object.keys(BUK).filter(k=>BU.wpisy.some(w=>w.kat===k));
  box.innerHTML=`<h2>Co się buduje obok</h2>
- <p class="mut">Sieci i inne roboty zgłoszone w Starostwie Powiatowym w Wołominie na terenie Kobyłki. Dowiedz się, zanim przyjedzie koparka, i zapytaj radnego, jeśli coś Cię niepokoi.</p>
- <div class="flex-wrap" id="bu-kat"><button class="btn sm" data-buk="">Wszystkie (${BU.wpisy.length})</button>${kat.map(k=>`<button class="btn sm line" data-buk="${k}">${(BUK[k]||BUK.inne)[0]} ${(BUK[k]||BUK.inne)[1]}</button>`).join('')}</div>
+ <p class="mut">Bloki, hale, usługi, drogi i sieci, na które w Kobyłce wydano pozwolenie albo przyjęto zgłoszenie budowy. Dowiedz się, zanim przyjedzie koparka, i zapytaj radnego, jeśli coś Cię niepokoi.</p>
+ ${buDomy()}
+ <div class="flex-wrap" id="bu-kat"><button class="btn sm" data-buk="">Wszystkie (${BU.wpisy.length})</button>${kat.map(k=>`<button class="btn sm line" data-buk="${k}">${(BUK[k]||BUK.inne)[0]} ${(BUK[k]||BUK.inne)[1]} (${BU.wpisy.filter(w=>w.kat===k).length})</button>`).join('')}</div>
  <div id="bu-lista"></div>
- <div class="card mut"><b style="color:var(--ink)">Jak to czytać</b><br>To zgłoszenia budowy, o których Starostwo musi informować publicznie (art. 30a Prawa budowlanego). Roboty można zacząć, jeśli Starostwo w ciągu 21 dni nie wniesie sprzeciwu. Lista nie obejmuje pozwoleń na budowę ani decyzji Urzędu Miasta (np. warunków zabudowy) i pomija instalacje wewnątrz istniejących domów. Nie podajemy nazwisk osób prywatnych.<br><br>Zgłoszenia od ${buData(BU.od)}, stan na ${buData(BU.stan)}. Źródło: <a href="${E(BU.zrodlo_url)}" target="_blank" rel="noopener">${E(BU.zrodlo)}</a>. To decyzje powiatu, nie Urzędu Miasta Kobyłka. Położenie działek: Geoportal (GUGiK), orientacyjnie.</div>`;
+ <div class="card mut"><b style="color:var(--ink)">Jak to czytać</b><br><b>Pozwolenie na budowę</b> wydaje Starosta Wołomiński (dla niektórych obiektów Wojewoda). <b>Zgłoszenie</b> dotyczy prostszych robót, głównie sieci: można je zacząć, jeśli urząd w ciągu 21 dni nie wniesie sprzeciwu. Data to dzień złożenia wniosku. Lista nie obejmuje decyzji Urzędu Miasta (np. warunków zabudowy). Domy jednorodzinne, garaże, budynki gospodarcze i instalacje przy domach liczymy tylko zbiorczo. Nie podajemy nazwisk projektantów ani osób prywatnych.<br><br>Wpisy od ${buData(BU.od)}, stan na ${buData(BU.stan)} (aktualizacja co tydzień). Źródło: <a href="${E(BU.zrodlo_url)}" target="_blank" rel="noopener">${E(BU.zrodlo)}</a>; szczegóły sprawy znajdziesz w <a href="https://wyszukiwarka.gunb.gov.pl/" target="_blank" rel="noopener">wyszukiwarce GUNB</a> po numerze z rejestru. To decyzje powiatu, nie Urzędu Miasta Kobyłka. Położenie działek: Geoportal (GUGiK), orientacyjnie.</div>`;
  buLista();
  box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.buk!==undefined){BUS.kat=b.dataset.buk;QA('#bu-kat button').forEach(x=>x.classList.toggle('line',x!==b));buLista();return;}
+  if(b.dataset.bumore){BUS.ile=(BUS.ile||30)+30;buLista();return;}
+  if(b.dataset.buk!==undefined){BUS.kat=b.dataset.buk;BUS.ile=30;QA('#bu-kat button').forEach(x=>x.classList.toggle('line',x!==b));buLista();return;}
   if(b.dataset.burad){buRadni(BU.wpisy[+b.dataset.burad]);}});
- Promise.all(BU.wpisy.map(buGdzie)).then(()=>{if(BU.wpisy.some(w=>w._g))buLista();});
+ BU.wpisy.forEach(w=>{if(w.ulica)w._moja=buTaUlica(w.ulica);});if(BU.wpisy.some(w=>w._moja))buLista();
+ {const q=BU.wpisy.filter(w=>!w.ulica);let n=0;const nast=async()=>{while(q.length){await buGdzie(q.shift());if(++n%10===0)buLista();}};Promise.all([nast(),nast(),nast()]).then(()=>buLista());}
 }
 
 /* =====================================================================
