@@ -32,13 +32,13 @@ jobs:
 
       - name: Zapisz zmiany
         run: |
-          if git diff --quiet -I'"stan":' kobylka/budowa.json; then
+          if git diff --quiet -I'"stan":' kobylka/budowa.json && git diff --quiet kobylka/scripts/dzialki_xy.json && git diff --quiet kobylka/scripts/adresy_osm.json 2>/dev/null && [ -z "$(git status --porcelain kobylka/scripts/adresy_osm.json)" ]; then
             echo "Bez nowych wpisów."
             git checkout -- kobylka/budowa.json
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add kobylka/budowa.json
+          git add kobylka/budowa.json kobylka/scripts/dzialki_xy.json kobylka/scripts/adresy_osm.json 2>/dev/null || git add kobylka/budowa.json kobylka/scripts/dzialki_xy.json
           git commit -m "Co się buduje obok: aktualizacja z GUNB $(date +%F)"
           git push
