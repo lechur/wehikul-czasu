@@ -1,73 +1,36 @@
 {
- "stan": "2026-12-10",
- "od": "2026-07-01",
- "zrodlo": "Starostwo Powiatowe w Wołominie – informacje o zgłoszeniach budowy (art. 30a Prawa budowlanego)",
- "zrodlo_url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane",
+ "stan": "2027-01-01",
+ "od": "2026-01-01",
+ "zrodlo": "Rejestr Wniosków, Decyzji i Zgłoszeń GUNB (pliki CSV z wyszukiwarki publicznej)",
+ "zrodlo_url": "https://wyszukiwarka.gunb.gov.pl/pobranie.html",
  "teryt": "143401_1",
+ "domy": {
+  "razem": 45,
+  "ulice": {
+   "ks. Józefa Poniatowskiego": 3,
+   "gen. Tadeusza Rozwadowskiego": 2,
+   "Stefana Żeromskiego": 1,
+   "Szeroka": 1,
+   "Szwoleżerów": 1,
+   "Władysława Orkana": 1,
+   "Rocha Kowalskiego": 1,
+   "Dębowa": 1,
+   "Ludwika Solskiego": 1,
+   "Nadarzyn": 1,
+   "Kazimierza Wielkiego": 1,
+   "Oleńki": 1,
+   "Powstańców": 1,
+   "Kresowa": 1,
+   "Borysów": 1,
+   "Nadmeńska": 1,
+   "Niecała": 1,
+   "Aleksandra Wasia": 1,
+   "gen. Jana Henryka Dąbrowskiego": 1
+  }
+ },
  "wpisy": [
   {
-   "data": "2026-12-03",
-   "rodzaj": "Budowa sieci elektroenergetycznej niskiego napięcia",
-   "kat": "prad",
-   "ulica": "",
-   "dzialki": [
-    {
-     "obreb": "0015",
-     "nr": [
-      "272/3",
-      "272/1",
-      "236/1"
-     ]
-    },
-    {
-     "obreb": "0032",
-     "nr": [
-      "122/1",
-      "379",
-      "132",
-      "124/3"
-     ]
-    }
-   ],
-   "status": "",
-   "inwestor": "PGE Dystrybucja S.A.",
-   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
-  },
-  {
-   "data": "2026-12-01",
-   "rodzaj": "Budowa sieci gazowej z przyłączem",
-   "kat": "gaz",
-   "ulica": "",
-   "dzialki": [
-    {
-     "obreb": "0012",
-     "nr": [
-      "112/8"
-     ]
-    }
-   ],
-   "status": "",
-   "inwestor": "Polska Spółka Gazownictwa sp. z o.o.",
-   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
-  },
-  {
-   "data": "2026-11-19",
-   "rodzaj": "Przebudowa sieci elektroenergetycznej średniego napięcia 15 kV",
-   "kat": "prad",
-   "ulica": "",
-   "dzialki": [
-    {
-     "obreb": "0003",
-     "nr": [
-      "54/17"
-     ]
-    }
-   ],
-   "status": "",
-   "inwestor": "PIT-RADWAR S.A.",
-   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
-  },
-  {
+   "typ": "zgloszenie",
    "data": "2026-11-18",
    "rodzaj": "Budowa sieci kanalizacji sanitarnej",
    "kat": "wodkan",
@@ -80,15 +43,18 @@
      ]
     }
    ],
-   "status": "Nie wniesiono sprzeciwu",
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
-   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/8512/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
   },
   {
+   "typ": "zgloszenie",
    "data": "2026-11-17",
-   "rodzaj": "Budowa sieci gazowej",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa śr. 40 PE",
    "kat": "gaz",
-   "ulica": "ul. Polna",
+   "ulica": "Polna",
    "dzialki": [
     {
      "obreb": "0032",
@@ -98,22 +64,109 @@
      ]
     }
    ],
-   "status": "Nie wniesiono sprzeciwu",
-   "inwestor": "BDDEVELOPER sp. z o.o.",
-   "url": "https://samorzad.gov.pl/web/powiat-wolominski/zgloszenia-budowy-na-podstawie-art-30a-ustawy---prawo-budowlane"
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/8438/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
   },
   {
+   "typ": "pozwolenie",
+   "data": "2026-11-06",
+   "rodzaj": "Rozbudowa i przebudowa budynku Ochotniczej Straży Pożarnej o część garażową oraz obiekt ukrycia U-1 o podwójnej funkcji w tym usługowej (część podziemna)",
+   "kat": "publiczne",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0033",
+     "nr": [
+      "125",
+      "124/3"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-12-15",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "Miasto Kobyłka",
+   "numer": "ST-MZ-WM/WNIOSEK/34275/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-11-04",
+   "rodzaj": "Przebudowa instalacji gazu dla istniejącego budynku Ochotniczej Straży Pożarnej",
+   "kat": "publiczne",
+   "ulica": "ks. Franciszka Marmo",
+   "dzialki": [
+    {
+     "obreb": "0033",
+     "nr": [
+      "123/4",
+      "125"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-12-16",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "Miasto Kobyłka",
+   "numer": "ST-MZ-WM/WNIOSEK/34186/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
    "data": "2026-10-20",
-   "rodzaj": "Budowa sieci wodociągowej Ø125",
+   "rodzaj": "Budowa sieci wodociągowej Ø125 PE",
    "kat": "wodkan",
    "ulica": "",
    "dzialki": [
+    {
+     "obreb": "0017",
+     "nr": [
+      "89/4",
+      "85/3",
+      "1/12"
+     ]
+    },
     {
      "obreb": "0013",
      "nr": [
       "130"
      ]
-    },
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/7587/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-10-13",
+   "rodzaj": "Budowa zespołu budynków: budynku nr 1 mieszkalnego wielorodzinnego z garażem podziemnym oraz budynku nr 2 mieszkalnego wielorodzinnego z usługami i garażem podziemnym wraz z zagospodarowaniem terenu - projekt zamienny",
+   "kat": "bloki",
+   "ulica": "Osiedlowa",
+   "dzialki": [
+    {
+     "obreb": "0036",
+     "nr": [
+      "76/6"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-12-08",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "AMM CENTRUM MAZUREK Sp. K",
+   "numer": "ST-MZ-WM/WNIOSEK/31618/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-10-09",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø40 PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
     {
      "obreb": "0017",
      "nr": [
@@ -121,11 +174,1810 @@
       "85/3",
       "89/4"
      ]
+    },
+    {
+     "obreb": "0013",
+     "nr": [
+      "130"
+     ]
+    },
+    {
+     "obreb": "0010",
+     "nr": [
+      "81"
+     ]
     }
    ],
-   "status": "Nie wniesiono sprzeciwu",
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
    "inwestor": "",
-   "url": "https://samorzad.gov.pl/web/powiat-wolominski/budowa-sieci-wodociagowej-w-miejscowosci-kobylka-z-dnia-20102026"
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/7319/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-10-09",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø40 PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0033",
+     "nr": [
+      "1",
+      "61",
+      "307/2",
+      "307/1",
+      "306/3",
+      "306/2"
+     ]
+    },
+    {
+     "obreb": "0029",
+     "nr": [
+      "225"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/7326/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-09-28",
+   "rodzaj": "Wewnętrzna instalacja gazowa w budynku hali warsztatowo- produkcyjnej z instalacją zbiornikową zasilaną pojedynczym naziemnym zbiornikiem na gaz płynny o pojemności V= 2700 l",
+   "kat": "uslugi",
+   "ulica": "Nadmeńska",
+   "nr_domu": "5D",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "208/4",
+      "210/1",
+      "211/2",
+      "212/2"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-10-19",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/30005/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-09-28",
+   "rodzaj": "Budowa sieci kablowej oświetlenia ulicznego",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0019",
+     "nr": [
+      "17/5",
+      "18/4",
+      "16/3"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/7013/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-09-24",
+   "rodzaj": "Budowa budynku magazynowego z częścią biurowo-socjalną",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "128"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-11-16",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/29542/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-09-15",
+   "rodzaj": "Budowa sieci elektorenergetycznej niskiego napięcia oświetlenia płacu zabaw w Mieście Kobyłka",
+   "kat": "prad",
+   "ulica": "Karola Olszewskiego",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "120/4",
+      "44",
+      "35/5"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6687/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-09-11",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "Adama Mickiewicza",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "2",
+      "9",
+      "11",
+      "21/2"
+     ]
+    },
+    {
+     "obreb": "0006",
+     "nr": [
+      "26/5"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6598/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-09-10",
+   "rodzaj": "Budowa słupów napowietrznej sieci elektroenergetycznej średniego napięcia, kablowej sieci elektroenergetycznej średniego napięcia",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0036",
+     "nr": [
+      "76/6"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6554/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-09-02",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "Spacerowa",
+   "dzialki": [
+    {
+     "obreb": "0017",
+     "nr": [
+      "1/12",
+      "174",
+      "180"
+     ]
+    },
+    {
+     "obreb": "0010",
+     "nr": [
+      "81"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6301/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-08-28",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0011",
+     "nr": [
+      "41/2",
+      "39/13"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6184/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-08-24",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø40 PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0028",
+     "nr": [
+      "62/2",
+      "42",
+      "63/1",
+      "60/1",
+      "59/1",
+      "57/1",
+      "54/1",
+      "54/2",
+      "54/3",
+      "54/4",
+      "54/5",
+      "54/6",
+      "54/7",
+      "54/9"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6026/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-08-24",
+   "rodzaj": "Budowa sieci wodociągowej Ø125",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "132",
+      "126"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6027/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-08-21",
+   "rodzaj": "Budowa kablowej sieci oświetlenia drogowego oraz oświetlenia przejścia dla pieszych",
+   "kat": "prad",
+   "ulica": "Przyjacielska",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "21/4",
+      "91/13"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/6025/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-08-19",
+   "rodzaj": "Budowa sieci napowietrznej i kablowej oświetlenia ulicznego, montaż słupów oświetleniowych na prefabrykowanych fundamentach, montaż opraw oświetleniowych, podwieszenie przewodu napowietrznej sieci oświetleniowej na istni",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0020",
+     "nr": [
+      "23/1",
+      "24/3",
+      "24/2",
+      "24/9",
+      "97"
+     ]
+    },
+    {
+     "obreb": "0019",
+     "nr": [
+      "42",
+      "33/4",
+      "34/3",
+      "35/10",
+      "39/1"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5938/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-31",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø40 PE L=45,0m",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0012",
+     "nr": [
+      "66/3",
+      "108/12"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5395/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-07-28",
+   "rodzaj": "Budowa budynku usługowego - hurtownia materiałów szewskich",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0009",
+     "nr": [
+      "100/6",
+      "100/9"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-11-23",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/23376/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-28",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø63PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0045",
+     "nr": [
+      "64/28"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5262/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-28",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø40PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0027",
+     "nr": [
+      "320"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5263/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-27",
+   "rodzaj": "Budowa sieci kablowej oświetlenia ulicznego, posadowienie nowego słupa niskiego napięcia ul. Pana Tadeusza, montaż opraw oświetleniowych. Roboty budowlane zostaną wykonane przez wyspecjalizowaną firmą budowlaną z zastoso",
+   "kat": "prad",
+   "ulica": "Pana Tadeusza",
+   "dzialki": [
+    {
+     "obreb": "0026",
+     "nr": [
+      "253",
+      "304",
+      "321",
+      "310"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5243/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-27",
+   "rodzaj": "Budowa sieci kablowej oświetlenia ulicznego, posadowienie na prefabrykowanych fundamentarz słupów oświetleniowych, montaż opraw oświetleniowych",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0040",
+     "nr": [
+      "62/1",
+      "57/1",
+      "55/1",
+      "49/1",
+      "53/2",
+      "53/1",
+      "50/1",
+      "42"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5244/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-27",
+   "rodzaj": "Budowa sieci kablowej oświetlenia ulicznego, posadowienie nowego słupa niskiego napięcia montaż opraw oświetleniowych. Roboty budowlane zostaną wykonane przez wyspecjalizowaną firmą budowlaną z zastosowaniem sprzętu mech",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "20",
+      "2"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5245/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-27",
+   "rodzaj": "Budowa sieci kablowej oświetlenia ulicznego, posadowienie na prefabrykowanych fundamentarz słupów oświetleniowych, montaż opraw oświetleniowych",
+   "kat": "prad",
+   "ulica": "Truskawkowa",
+   "dzialki": [
+    {
+     "obreb": "0010",
+     "nr": [
+      "49/16",
+      "49/4",
+      "51/1"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5246/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-27",
+   "rodzaj": "Budowa sieci elektroenergetycznej niskiego napięcia",
+   "kat": "prad",
+   "ulica": "Przyjacielska",
+   "dzialki": [
+    {
+     "obreb": "0006",
+     "nr": [
+      "17/1",
+      "7/32",
+      "7/31",
+      "7/30",
+      "7/22",
+      "3/3"
+     ]
+    },
+    {
+     "obreb": "0002",
+     "nr": [
+      "77/3",
+      "74/9",
+      "91/5",
+      "91/15",
+      "60/3",
+      "60/1",
+      "57"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/5247/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-15",
+   "rodzaj": "Budowa sieci gazowej średniego ciśnienia (do 0,5 MPa)",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "246",
+      "3/1",
+      "245/1",
+      "245/2",
+      "250",
+      "251",
+      "2"
+     ]
+    },
+    {
+     "obreb": "0002",
+     "nr": [
+      "45/5",
+      "92/7"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/4963/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-07-13",
+   "rodzaj": "Budowa budynku usługowo-biurowego z hurtownią",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "187/7"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-09-21",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/21821/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-09",
+   "rodzaj": "Budowa elektroenergetycznej sieci kablowej średniego napięcia SN-15kV, elektroenergetycznego przyłącza kablowego SN-15kV oraz złącza kablowego SN-15kV",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "18/9",
+      "24/22",
+      "24/4"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/4765/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-07",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø63 PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0042",
+     "nr": [
+      "201"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/4691/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-07",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa Ø63 PE, Ø40 PE",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "9",
+      "11",
+      "21/2",
+      "252"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/4694/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-07-06",
+   "rodzaj": "Budowa elektroenergetycznej sieci kablowej nN-0,4kV",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "23/2",
+      "24/20",
+      "24/13",
+      "1336/3"
+     ]
+    },
+    {
+     "obreb": "0001",
+     "nr": [
+      "4/2",
+      "16/1",
+      "16/2"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/4633/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-06-19",
+   "rodzaj": "Budowa instalacji zewnętrznej kanalizacji deszczowej odprowadzającej wody opadowe i roztopowe z realizowanych terenów uszczelnionych budynków usługowo - mieszkaniowych",
+   "kat": "uslugi",
+   "ulica": "Aleja Jana Pawła II",
+   "dzialki": [
+    {
+     "obreb": "0030",
+     "nr": [
+      "78",
+      "77",
+      "76"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-07-22",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "A.M.M. MAZUREK SPÓŁKA KOMANDYTOWA",
+   "numer": "ST-MZ-WM/WNIOSEK/18755/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-06-16",
+   "rodzaj": "Budowa złącza kablowego średniego napięcia",
+   "kat": "prad",
+   "ulica": "Napoleona",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "379"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/4067/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-05-26",
+   "rodzaj": "Budowa rozdzielczej sieci wodociągowej w ul. Mironowskiej oraz w drodze dojazdowej do ul. Mironowskiej",
+   "kat": "wodkan",
+   "ulica": "Mironowska",
+   "dzialki": [
+    {
+     "obreb": "0023",
+     "nr": [
+      "148/1",
+      "71",
+      "60"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/3436/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-05-20",
+   "rodzaj": "Budowa instalacji gazowej dla budynku usługowo-handlowego",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "124/3",
+      "124/2"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-06-11",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/15240/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-05-19",
+   "rodzaj": "Budowa budynku usługowo - mieszkalnego",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0045",
+     "nr": [
+      "81/22",
+      "80/34",
+      "81/21",
+      "80/33"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-07-03",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/14969/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-05-14",
+   "rodzaj": "Budowa budynku usługowego",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0029",
+     "nr": [
+      "12/1"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-06-19",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/14676/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-05-14",
+   "rodzaj": "Budowa sieci elektroenergetycznej średniego napięcia",
+   "kat": "prad",
+   "ulica": "Orląt Lwowskich",
+   "dzialki": [
+    {
+     "obreb": "0045",
+     "nr": [
+      "151/9",
+      "151/1",
+      "147/4"
+     ]
+    },
+    {
+     "obreb": "0038",
+     "nr": [
+      "106/4",
+      "97/7",
+      "124/9"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/3075/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-05-12",
+   "rodzaj": "Budowa instalacji gazowej dla projektowanego budynku usługowego",
+   "kat": "uslugi",
+   "ulica": "ks. Józefa Poniatowskiego",
+   "nr_domu": "4",
+   "dzialki": [
+    {
+     "obreb": "0043",
+     "nr": [
+      "3/2",
+      "2/1"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-06-09",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/14320/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-05-12",
+   "rodzaj": "Budowa oświetlenia boiska wielofunkcyjnego oraz boiska piłkarskiego",
+   "kat": "publiczne",
+   "ulica": "Juliusza Słowackiego",
+   "nr_domu": "21",
+   "dzialki": [
+    {
+     "obreb": "0030",
+     "nr": [
+      "49/1",
+      "56/1",
+      "56/2",
+      "58/1",
+      "58/2"
+     ]
+    },
+    {
+     "obreb": "0029",
+     "nr": [
+      "132/5"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/3046/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-05-04",
+   "rodzaj": "Przebudowa urządzenia wodnego fragmentu rowu melioracyjnego \"D\" poprzez budowę w miejscu w/w fragmentu rowu rurociągu skrzynkowego kwadratowego zamkniętego o boku 1,0mx1,0m",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0045",
+     "nr": [
+      "88/3",
+      "87/3",
+      "86/3"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-05-21",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/13541/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-04-29",
+   "rodzaj": "Budowa instalacji gazowej niskiego ciśnienia do budynku usługowego",
+   "kat": "uslugi",
+   "ulica": "Marii Konopnickiej",
+   "nr_domu": "12B",
+   "dzialki": [
+    {
+     "obreb": "0041",
+     "nr": [
+      "60/2"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-05-25",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/13081/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-29",
+   "rodzaj": "Budowa sieci kanalizacji sanitarnej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0020",
+     "nr": [
+      "23/1",
+      "24/3"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2733/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-29",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0020",
+     "nr": [
+      "24/12",
+      "25/6",
+      "24/11",
+      "25/5",
+      "26/12",
+      "24/10",
+      "25/4",
+      "26/11",
+      "24/3",
+      "23/1"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2734/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-27",
+   "rodzaj": "Budowa sieci gazowej ś/c PE 40 mm wraz z przyłaczem gazowym ś/c PE 22 mm",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0038",
+     "nr": [
+      "85/11",
+      "85/10",
+      "80/12"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2641/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-16",
+   "rodzaj": "Budowa sieci gazowej ś/c PE dn 40 mm o ciśnieniu roboczym nie wiekszym niż 0,5 MPa",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0029",
+     "nr": [
+      "112/3",
+      "126",
+      "143"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2378/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-16",
+   "rodzaj": "Budowa sieci gazowej ś/c PE dn 40 mm o ciśnieniu roboczym nie większym niż 0,5 MPa",
+   "kat": "gaz",
+   "ulica": "Mała",
+   "dzialki": [
+    {
+     "obreb": "0026",
+     "nr": [
+      "230/3"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2379/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-04-08",
+   "rodzaj": "Remont ogrodzenia cmentarza parafialnego w Kobyłce wraz z programem prac konserwatorskich",
+   "kat": "publiczne",
+   "ulica": "ks. Kazimierza Pieniążka",
+   "dzialki": [
+    {
+     "obreb": "0033",
+     "nr": [
+      "192"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-05-18",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "Parafia Świętej Trójcy w Kobyłce",
+   "numer": "ST-MZ-WM/WNIOSEK/10407/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-01",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0040",
+     "nr": [
+      "10",
+      "146"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2001/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-04-01",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "Jana Kochanowskiego",
+   "dzialki": [
+    {
+     "obreb": "0027",
+     "nr": [
+      "222",
+      "225/2"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/2002/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-03-26",
+   "rodzaj": "Budowa dwóch instalacji gazowych dla budynku usługowego",
+   "kat": "uslugi",
+   "ulica": "Marecka",
+   "nr_domu": "7",
+   "dzialki": [
+    {
+     "obreb": "0013",
+     "nr": [
+      "12"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-05-04",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "AMM Nieruchomości Mazurek Sp.K",
+   "numer": "ST-MZ-WM/WNIOSEK/9199/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-03-25",
+   "rodzaj": "Budowa przyłącza wodociągowego, sieci wodociągowej, przyłącza kanalizacji sanitarnej, przyłącza kanalizacji deszczowej",
+   "kat": "wodkan",
+   "ulica": "Wileńska",
+   "dzialki": [
+    {
+     "obreb": "0038",
+     "nr": [
+      "80/12",
+      "80/11",
+      "98/2",
+      "86/5",
+      "85/11",
+      "85/10"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1795/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-03-24",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "Stanisława Wyspiańskiego",
+   "dzialki": [
+    {
+     "obreb": "0041",
+     "nr": [
+      "185"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1789/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-03-20",
+   "rodzaj": "Budowa budynku usługowo - biurowego",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0018",
+     "nr": [
+      "158",
+      "159"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-06-23",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/8589/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-03-19",
+   "rodzaj": "Budowa pompowni i sieci kanalizacji sanitarnej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "24/13",
+      "24/20",
+      "23/2",
+      "23/1",
+      "24/21",
+      "91/13",
+      "21/1",
+      "21/3",
+      "21/4"
+     ]
+    },
+    {
+     "obreb": "0001",
+     "nr": [
+      "1/3",
+      "16/2"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1709/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-03-13",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niż 0,5 MPa",
+   "kat": "gaz",
+   "ulica": "3 Maja",
+   "dzialki": [
+    {
+     "obreb": "0040",
+     "nr": [
+      "420",
+      "146",
+      "10"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1556/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-03-13",
+   "rodzaj": "Budowa sieci gazowej o ciśnieniu roboczym nie wyższym niz 0,5 MPa ,",
+   "kat": "gaz",
+   "ulica": "Turowska",
+   "dzialki": [
+    {
+     "obreb": "0036",
+     "nr": [
+      "67"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1557/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-03-10",
+   "rodzaj": "Budowa wewnętrznej i zewnętrznej instalacji da budynku usługowego",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0009",
+     "nr": [
+      "73/15",
+      "73/16"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-04-02",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "DOMINO PLUS Sp. z o. o",
+   "numer": "ST-MZ-WM/WNIOSEK/7193/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-03-09",
+   "rodzaj": "Rozbiórka werandy murowanej",
+   "kat": "rozbiorka",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0044",
+     "nr": [
+      "22/1",
+      "21"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-04-30",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/7085/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-03-05",
+   "rodzaj": "Budowa sieci wodociągowej w dodze dojazdowej do ul. Leszka",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0024",
+     "nr": [
+      "28/2",
+      "33/6",
+      "33/8"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1356/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-03-03",
+   "rodzaj": "Budowa drogi gminnej na działkach ew. nr 85/11, 86/5 obręb 0038 w Kobyłce",
+   "kat": "droga",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0038",
+     "nr": [
+      "85/11",
+      "86/5"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-03-24",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/6288/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-02-24",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0026",
+     "nr": [
+      "223/12",
+      "325",
+      "238/3",
+      "237",
+      "606"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1185/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-02-23",
+   "rodzaj": "Budowa budynku usługowego - lecznica weterynaryjna - projekt zamienny",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0035",
+     "nr": [
+      "122/2"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-04-17",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/5448/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-02-23",
+   "rodzaj": "Budowa rozdzielczej sieci wodociągowej z włączeniem do istniejącej sieci wodociągowej oraz budowa sieci kanalizacji sanitarnej",
+   "kat": "wodkan",
+   "ulica": "Barbary",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "91/16",
+      "91/15",
+      "60/3",
+      "60/1",
+      "57",
+      "58/1"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1142/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-02-18",
+   "rodzaj": "Budowa linii kablowej niskiego napięcia wraz ze złączami kablowymi niskiego napięcia",
+   "kat": "prad",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0017",
+     "nr": [
+      "1/12",
+      "85/3",
+      "89/1",
+      "89/4",
+      "90/3",
+      "90/4"
+     ]
+    },
+    {
+     "obreb": "0013",
+     "nr": [
+      "130"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/1067/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-02-16",
+   "rodzaj": "Budowa sieci gazowej ś/c",
+   "kat": "gaz",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0037",
+     "nr": [
+      "163",
+      "48/1"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/987/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-02-12",
+   "rodzaj": "Budowa hali warsztatowo- produkcyjnej",
+   "kat": "uslugi",
+   "ulica": "Nadmeńska",
+   "nr_domu": "5D",
+   "dzialki": [
+    {
+     "obreb": "0007",
+     "nr": [
+      "208/4",
+      "210/1",
+      "211/2",
+      "212/2"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-03-19",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/4475/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-02-11",
+   "rodzaj": "Budowa parterowego budynku stacji transformatorowej i kontenerowej stacji transformatorowej",
+   "kat": "prad",
+   "ulica": "Przyjacielska",
+   "dzialki": [
+    {
+     "obreb": "0002",
+     "nr": [
+      "21/8"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/910/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-01-29",
+   "rodzaj": "Budowa budynku usługowego z zagospodarowaniem terenu i niezbędną infrastruktura techniczną",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0009",
+     "nr": [
+      "73/17",
+      "73/16",
+      "73/15"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-02-20",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/2917/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-01-27",
+   "rodzaj": "Budowa instalacji zewnętrznej kanalizacji deszczowej odprowadzającej wody opadowe i roztopowe z realizowanych terenów uszczelnionych budynku usługowego",
+   "kat": "uslugi",
+   "ulica": "Marecka",
+   "dzialki": [
+    {
+     "obreb": "0013",
+     "nr": [
+      "12"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-03-02",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "A.M.M. Nieruchomości Mazurek Spółka Komandytowa",
+   "numer": "ST-MZ-WM/WNIOSEK/2670/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-01-21",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0028",
+     "nr": [
+      "57/1",
+      "54/1",
+      "54/2",
+      "54/3",
+      "54/4",
+      "54/5",
+      "54/6",
+      "54/7",
+      "54/8",
+      "54/9"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/381/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-01-16",
+   "rodzaj": "Budowa budynku usługowo- mieszkalnego oraz garażu wolnostojącego",
+   "kat": "uslugi",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0005",
+     "nr": [
+      "16/5"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-03-09",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/1464/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-01-16",
+   "rodzaj": "Budowa sieci gazowej ś/c PE 40 mm wraz z przyłączem ś/c PE 25mm",
+   "kat": "gaz",
+   "ulica": "Juliusza Słowackiego",
+   "dzialki": [
+    {
+     "obreb": "0033",
+     "nr": [
+      "261/2",
+      "234/1",
+      "234/3",
+      "234/12"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/278/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-01-15",
+   "rodzaj": "Budowa sieci wodociągowej",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0044",
+     "nr": [
+      "92/2",
+      "91/2",
+      "90/18",
+      "90/14",
+      "89/2",
+      "87/2",
+      "85/8",
+      "84/3",
+      "78/3",
+      "73/5",
+      "74/2",
+      "71/5",
+      "69/10",
+      "69/21"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/260/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-01-14",
+   "rodzaj": "Budowa wewnątrz i na zewnątrz budynku magazynowego ( budynek 9) oraz budowa wewnątrz budynku magazynowego ( budynek nr 11 ) dwóch instalacji gazowych",
+   "kat": "uslugi",
+   "ulica": "Polna",
+   "nr_domu": "9",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "130/52",
+      "130/57"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-02-16",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/1276/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "pozwolenie",
+   "data": "2026-01-09",
+   "rodzaj": "Budowa linii kablowej elektroenergetycznej średniego napięcia 3xXRUHAKXS 1x120/25mm2 L= 45/66m wraz z budowa dwóch stanowisk słupowych SN-15kV oraz rozbiórką istniejącej linii elektorenergetycznej średniego napięcia 3x A",
+   "kat": "uslugi",
+   "ulica": "Macieja Rataja",
+   "dzialki": [
+    {
+     "obreb": "0044",
+     "nr": [
+      "196/2"
+     ]
+    }
+   ],
+   "status": "decyzja z 2026-05-06",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/WNIOSEK/866/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-01-05",
+   "rodzaj": "Budowa sieci wodociągowej z PE 110mm",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "194",
+      "178/3"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/91/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-01-05",
+   "rodzaj": "Budowa sieci kanalizacji sanitarnej z PVC",
+   "kat": "wodkan",
+   "ulica": "",
+   "dzialki": [
+    {
+     "obreb": "0032",
+     "nr": [
+      "194",
+      "178/3"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/93/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
+  },
+  {
+   "typ": "zgloszenie",
+   "data": "2026-01-05",
+   "rodzaj": "Budowa rozdzielczej sieci wodociągowej oraz sieci kanalizacji sanitarnej grawitacyjnej",
+   "kat": "wodkan",
+   "ulica": "Akacjowa",
+   "dzialki": [
+    {
+     "obreb": "0026",
+     "nr": [
+      "20",
+      "22",
+      "58",
+      "63"
+     ]
+    }
+   ],
+   "status": "Brak sprzeciwu",
+   "organ": "Starosta Powiatu Wołomin",
+   "inwestor": "",
+   "numer": "ST-MZ-WM/ZGŁOSZENIE/94/2026",
+   "url": "https://wyszukiwarka.gunb.gov.pl/"
   }
  ]
 }
