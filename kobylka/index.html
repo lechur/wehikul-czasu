@@ -1239,9 +1239,9 @@ window.addEventListener('beforeinstallprompt',()=>setTimeout(instUI,0));window.a
 instUI();
 $('#m-inst').onclick=()=>{if(deferred&&!inApp){deferred.prompt();deferred.userChoice.then(()=>{deferred=null;instUI();});return;}go('wiecej');setTimeout(()=>{const t=document.getElementById('w-app');if(t)t.scrollIntoView({block:'start'});},30);};
 if(standalone){$('#m-inst-txt').textContent='Już zainstalowana';}
-window.MK={fwd,inv,najblizszaUlica,store,toast,mailBody,ulice,okregUlicy,get MAPA(){return MAPA;},get DANE(){return DANE;},get RADNI(){return RADNI;}};
+window.MK={swieto,fwd,inv,najblizszaUlica,store,toast,mailBody,ulice,okregUlicy,get MAPA(){return MAPA;},get DANE(){return DANE;},get RADNI(){return RADNI;}};
 })();
 </script>
-<script src="moduly.js?v=39"></script>
+<script src="moduly.js?v=40"></script>
 </body>
 </html>
