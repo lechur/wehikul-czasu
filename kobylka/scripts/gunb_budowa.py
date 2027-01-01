@@ -11,10 +11,13 @@ Zasady (prywatność):
   garaże): żadnych adresów ani działek. Nowe domy liczymy tylko zbiorczo na ulicę (pole "domy").
 - Pozostałe inwestycje (sieci, drogi, bloki, usługi, hale, budynki publiczne, większe rozbiórki): z ulicą i działkami.
 
-Położenie na mapie aplikacji (pole "xy", układ PUWG 1992 jak mapa.json):
-- środek działek z usługi ULDK GUGiK (uldk.gugik.gov.pl, tylko przy budowie pliku, nie w telefonie),
-  wynik zapamiętany w scripts/dzialki_xy.json, więc każdą działkę pobieramy raz;
-- gdy działki nie uda się znaleźć: środek ulicy z ulice_geo.json ("xy_przybl": true).
+Położenie na mapie aplikacji (pole "xy", układ PUWG 1992 jak mapa.json; "xy_z" mówi, skąd):
+  dzialka – środek działek z ULDK GUGiK (pamięć: scripts/dzialki_xy.json; ULDK bywa niedostępne spoza Polski),
+  adres   – punkt adresowy OpenStreetMap (ulica i numer; pamięć: scripts/adresy_osm.json, odświeżana z Overpass),
+  adres_dz – jw., ale adres tej samej działki wzięty z innych wpisów rejestru GUNB,
+  ulica   – środek ulicy z ulice_geo.json (orientacyjnie),
+  obreb   – środek obrębu ewidencyjnego wyliczony z położeń innych wpisów (orientacyjnie).
+Telefon mieszkańca nie łączy się z żadną z tych usług.
 """
 import csv, io, json, re, sys, zipfile, datetime, pathlib, urllib.request, urllib.parse, collections, time
 
@@ -73,17 +76,61 @@ def czysc(t):
     return re.sub(r'\s+', ' ', t or '').strip().rstrip('.').strip()
 
 CACHE = here / 'scripts' / 'dzialki_xy.json'
+ADRESY = here / 'scripts' / 'adresy_osm.json'
+OVERPASS = 'https://overpass-api.de/api/interpreter'
+
+def puwg92(lat, lon):
+    import math
+    a = 6378137.0; f = 1 / 298.257222101; e2 = f * (2 - f); k0 = 0.9993; L0 = math.radians(19)
+    fi = math.radians(lat); la = math.radians(lon) - L0
+    n = f / (2 - f); A = a / (1 + n) * (1 + n * n / 4 + n ** 4 / 64)
+    al = [n / 2 - 2 * n * n / 3 + 5 * n ** 3 / 16, 13 * n * n / 48 - 3 * n ** 3 / 5, 61 * n ** 3 / 240]
+    e = math.sqrt(e2); t = math.sinh(math.atanh(math.sin(fi)) - e * math.atanh(e * math.sin(fi)))
+    xi = math.atan(t / math.cos(la)); eta = math.atanh(math.sin(la) / math.sqrt(1 + t * t))
+    x = xi + sum(al[j] * math.sin(2 * (j + 1) * xi) * math.cosh(2 * (j + 1) * eta) for j in range(3))
+    y = eta + sum(al[j] * math.cos(2 * (j + 1) * xi) * math.sinh(2 * (j + 1) * eta) for j in range(3))
+    return [round(500000 + k0 * A * y), round(-5300000 + k0 * A * x)]
+
+def adresy_osm():
+    """Punkty adresowe Kobyłki z OpenStreetMap. Przy błędzie zostaje poprzednia pamięć."""
+    q = ('[out:json][timeout:120];area["name"="Kobyłka"]["boundary"="administrative"]["admin_level"="7"]->.a;'
+         '(node["addr:housenumber"](area.a);way["addr:housenumber"](area.a););out center tags;')
+    try:
+        req = urllib.request.Request(OVERPASS, data=urllib.parse.urlencode({'data': q}).encode(), headers={'User-Agent': 'StacjaKobylka/1.0'})
+        d = json.loads(urllib.request.urlopen(req, timeout=180).read())
+        out = {}
+        for el in d.get('elements', []):
+            t = el.get('tags', {}); u = t.get('addr:street') or t.get('addr:place'); nr = t.get('addr:housenumber')
+            c = el if 'lat' in el else el.get('center')
+            if u and nr and c:
+                out[f'{norm_ul(u)}|{nr.strip().upper()}'] = puwg92(c['lat'], c['lon'])
+        if len(out) > 500:
+            ADRESY.write_text(json.dumps(dict(sorted(out.items())), ensure_ascii=False, indent=0), encoding='utf-8')
+            print('OSM: punktów adresowych', len(out), file=sys.stderr)
+            return out
+        print('OSM: za mało punktów', len(out), file=sys.stderr)
+    except Exception as e:
+        print('OSM błąd:', type(e).__name__, str(e)[:150], file=sys.stderr)
+    try: return json.loads(ADRESY.read_text(encoding='utf-8'))
+    except Exception: return {}
+
+def norm_ul(u):
+    return (u or '').replace('.', ' ').split()[-1].lower() if (u or '').strip() else ''
+
+def nr_dom(nr):
+    m = re.match(r'\s*(\d+[A-Za-z]?)', nr or '')
+    return m.group(1).upper() if m else ''
 MAKS_DZIALEK = 6   # środek z co najwyżej tylu działek jednego wpisu
 
 def dzialka_xy(ob, nr, cache, stat):
     klucz = f'{JEDN}.{ob}.{nr}'
     if klucz in cache:
         return cache[klucz]
-    if stat['bledy'] >= 5:          # usługa nie odpowiada – nie męczymy jej dalej
+    if stat['bledy'] >= 3:          # usługa nie odpowiada – nie męczymy jej dalej
         return None
     url = 'https://uldk.gugik.gov.pl/?' + urllib.parse.urlencode({'request': 'GetParcelById', 'id': klucz, 'result': 'geom_wkt', 'srid': '2180'})
     try:
-        t = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'StacjaKobylka/1.0'}), timeout=20).read().decode('utf-8', 'replace')
+        t = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'StacjaKobylka/1.0'}), timeout=10).read().decode('utf-8', 'replace')
         stat['zapytania'] += 1; time.sleep(0.2)
     except Exception as e:
         stat['bledy'] += 1
@@ -119,8 +166,12 @@ def main():
     od = (dzis.replace(day=1) - datetime.timedelta(days=365 * MIESIECY // 12 - 1)).replace(day=1).isoformat()
     grupy = collections.OrderedDict()
     domy = collections.Counter(); domy_razem = 0; pominiete = 0
+    adr_dz = {}      # (obręb, działka) -> (ulica, numer) z dowolnego wpisu; tylko do ustalenia położenia, nie trafia do pliku
     for typ, nazwa in PLIKI.items():
         for d in wczytaj(nazwa, katalog):
+            _ob, _dz, _u = (d.get('obreb_numer') or '').strip(), (d.get('numer_dzialki') or '').strip(), ulica(d)
+            if _ob and _dz and _u:
+                adr_dz.setdefault((_ob, _dz), (_u, nr_dom(d.get('nr_domu', ''))))
             data = (d.get('data_wplywu_wniosku') or d.get('data_wplywu_wniosku_do_urzedu') or '')[:10]
             if data < od:
                 continue
@@ -178,16 +229,39 @@ def main():
     except Exception: cache = {}
     try: UG = json.loads((here / 'ulice_geo.json').read_text(encoding='utf-8'))
     except Exception: UG = None
-    stat = {'zapytania': 0, 'bledy': 0, 'dzialki': 0, 'ulice': 0, 'brak': 0}
+    ADR = adresy_osm()
+    stat = {'zapytania': 0, 'bledy': 0, 'dzialka': 0, 'adres': 0, 'adres_dz': 0, 'ulica': 0, 'obreb': 0, 'brak': 0}
+    def z_adresu(u, nr):
+        if u and nr:
+            return ADR.get(f'{norm_ul(u)}|{nr}')
+    # środki obrębów: z położeń adresów wszystkich działek znanych z rejestru
+    ob_pkt = collections.defaultdict(list)
+    for (ob, dz), (u, nr) in adr_dz.items():
+        p = z_adresu(u, nr) or ulica_xy(u, UG)
+        if p: ob_pkt[ob].append(p)
+    ob_xy = {ob: [sorted(x[0] for x in P)[len(P) // 2], sorted(x[1] for x in P)[len(P) // 2]] for ob, P in ob_pkt.items() if len(P) >= 3}
     for g in wpisy:
-        pk = [dzialka_xy(d['obreb'], nr, cache, stat) for d in g['dzialki'] for nr in d['nr']][:MAKS_DZIALEK]
-        pk = [p for p in pk if p]
+        g.pop('xy_przybl', None)
+        dz_all = [(d['obreb'], nr) for d in g['dzialki'] for nr in d['nr']][:MAKS_DZIALEK]
+        pk = [p for p in (dzialka_xy(ob, nr, cache, stat) for ob, nr in dz_all) if p]
+        xy, zr = None, None
         if pk:
-            g['xy'] = [round(sum(p[0] for p in pk) / len(pk)), round(sum(p[1] for p in pk) / len(pk))]; stat['dzialki'] += 1
+            xy, zr = [round(sum(p[0] for p in pk) / len(pk)), round(sum(p[1] for p in pk) / len(pk))], 'dzialka'
+        if not xy:
+            xy = z_adresu(g['ulica'], nr_dom(g.get('nr_domu', ''))); zr = 'adres' if xy else None
+        if not xy:
+            for ob, nr in dz_all:
+                u, n = adr_dz.get((ob, nr), ('', ''))
+                xy = z_adresu(u, n)
+                if xy: zr = 'adres_dz'; break
+        if not xy:
+            xy = ulica_xy(g['ulica'], UG); zr = 'ulica' if xy else None
+        if not xy and dz_all:
+            xy = ob_xy.get(dz_all[0][0]); zr = 'obreb' if xy else None
+        if xy:
+            g['xy'] = xy; g['xy_z'] = zr; stat[zr] += 1
         else:
-            u = ulica_xy(g['ulica'], UG)
-            if u: g['xy'] = u; g['xy_przybl'] = True; stat['ulice'] += 1
-            else: stat['brak'] += 1
+            g.pop('xy', None); g.pop('xy_z', None); stat['brak'] += 1
     CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding='utf-8')
     print('położenie:', stat, file=sys.stderr)
     out = {'stan': dzis.isoformat(), 'od': od,
