@@ -85,8 +85,9 @@ def dzialka_xy(ob, nr, cache, stat):
     try:
         t = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'StacjaKobylka/1.0'}), timeout=20).read().decode('utf-8', 'replace')
         stat['zapytania'] += 1; time.sleep(0.2)
-    except Exception:
+    except Exception as e:
         stat['bledy'] += 1
+        if stat['bledy'] == 1: print('ULDK błąd:', type(e).__name__, str(e)[:200], file=sys.stderr)
         return None
     if not t.strip().startswith('0'):
         cache[klucz] = None          # działki nie ma (np. po podziale) – zapamiętaj, żeby nie pytać co tydzień
