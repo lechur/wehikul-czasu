@@ -669,7 +669,7 @@ function terminyPlatnosci(){const L=[];
  nextDates([[3,15,'Podatek od nieruchomości, I rata'],[5,15,'Podatek od nieruchomości, II rata'],[9,15,'Podatek od nieruchomości, III rata'],[11,15,'Podatek od nieruchomości, IV rata']],4).forEach(x=>L.push(x));
  const op=DANE&&DANE.odpady&&DANE.odpady.oplata;if(op&&Array.isArray(op.terminy_md))nextDates(op.terminy_md.map(x=>[x[0],x[1],'Opłata za odpady'+(x[2]?', '+x[2]:'')]),4).forEach(x=>L.push(x));
  const se=DANE&&DANE.rada&&DANE.rada.sesje_daty;if(Array.isArray(se))se.filter(d=>d>=today()).slice(0,2).forEach(d=>L.push({d,lab:'Sesja Rady Miasta',sesja:1}));
- const dy=DANE&&DANE.rada&&DANE.rada.dyzury_daty;if(Array.isArray(dy))dy.filter(d=>d>=today()).slice(0,2).forEach(d=>L.push({d,lab:'Dyżur radnych, 17:00–18:00'}));
+ const dy=DANE&&DANE.rada&&DANE.rada.dyzury_daty;if(Array.isArray(dy)){const sk=DANE.rada.dyzury_sklad||{};dy.filter(d=>d>=today()).slice(0,2).forEach(d=>L.push({d,lab:'Dyżur radnych, 17:00–18:00'+(sk[d]&&sk[d].length?': '+sk[d].join(', '):'')}));}
  return L.sort((a,b)=>a.d<b.d?-1:1);}
 function termRow(x){const dt=new Date(x.d+'T12:00'),n=Math.round((dt-new Date(today()+'T12:00'))/864e5);
  const wd=dt.getDay(),wk=(wd===0||wd===6)&&!x.sesja&&/Podatek|Opłata/.test(x.lab);
@@ -741,7 +741,7 @@ function esHtml(r){const e=ESES&&ESES.radni&&ESES.radni[r.id];if(!e||!e.obecnosc
  const u=/^https:\/\/kobylka\.esesja\.pl\//.test(e.url||'')?e.url:'';
  return `<div class="stat"><span>obecność <b>${e.obecnosc[0]}/${e.obecnosc[1]}</b></span><span>głosowania <b>${e.glosowania[0]}/${e.glosowania[1]}</b></span></div><details class="esd"><summary class="mut">Głosy i wypowiedzi</summary><div class="stat"><span>za <b>${e.za}</b></span><span>przeciw <b>${e.przeciw}</b></span><span>wstrzymane <b>${e.wstrzymal}</b></span><span>wypowiedzi <b>${e.wypowiedzi}</b>${e.wypowiedzi_min?` (ok. ${e.wypowiedzi_min} min)`:''}</span></div>${u?`<a class="mut" href="${u}" target="_blank" rel="noopener">Profil radnego w eSesji</a>`:''}</details>`;}
 function aktHtml(r){return aktHtml0(r)+esHtml(r);}
-const esOk=u=>/^https:\/\/(kobylka\.esesja\.pl|esesja\.tv)\//.test(u||'')?u:'';
+const esOk=u=>/^https:\/\/(kobylka\.esesja\.pl|esesja\.tv)\//.test(u||'')?u:'';const bipOk=u=>/^https:\/\/kobylka\.bipgmina\.pl\//.test(u||'')?u:'';
 const esCzas=c=>{const m=String(c||'').match(/^(\d+):(\d+):/);return m?`${+m[1]} h ${m[2]} min`:'';};
 function renderEsesja(){const el=$('#r-esesja');if(!el)return;const E=ESES;if(!E||(!E.sesja&&!(E.nagrania||[]).length)){el.innerHTML='';return;}
  const S=E.sesja,live=esOk(E.na_zywo);let h='';
@@ -756,8 +756,8 @@ function renderEsesja(){const el=$('#r-esesja');if(!el)return;const E=ESES;if(!E
   <details style="margin-top:10px"><summary><b>Cały porządek obrad</b></summary>
   ${Object.keys(grp).map(k=>`<h4 style="margin:12px 0 2px">${esc(k)}</h4>${grp[k].map(a=>`<div class="step"><span>${a.n}. ${esc(a.t)}</span></div>`).join('')}`).join('')}
   ${other.length?`<h4 style="margin:12px 0 2px">Pozostałe punkty</h4>${other.map(a=>`<div class="step"><span>${a.n}. ${esc(a.t)}</span></div>`).join('')}`:''}</details>
-  <div class="flex-wrap" style="margin-top:10px">${esOk(S.url)?`<a class="btn sm" href="${esOk(S.url)}" target="_blank" rel="noopener">Dokumenty i głosowania</a>`:''}${live&&!dzis?`<a class="btn sm line" href="${live}" target="_blank" rel="noopener">Transmisja na żywo</a>`:''}</div>
-  <p class="mut" style="margin:8px 0 0">Porządek publikuje Biuro Rady w eSesji i może się zmienić na sesji. Projekty uchwał i inne dokumenty są przy punktach na stronie sesji. Etykiety tematów dodała aplikacja.</p></div>`;}
+  <div class="flex-wrap" style="margin-top:10px">${esOk(S.url)?`<a class="btn sm" href="${esOk(S.url)}" target="_blank" rel="noopener">Dokumenty i głosowania</a>`:bipOk(S.url)?`<a class="btn sm" href="${bipOk(S.url)}" target="_blank" rel="noopener">Porządek obrad w BIP</a>`:''}${live&&!dzis?`<a class="btn sm line" href="${live}" target="_blank" rel="noopener">Transmisja na żywo</a>`:''}</div>
+  <p class="mut" style="margin:8px 0 0">${bipOk(S.url)?'Porządek obrad z BIP (Biuro Rady), wersja po zmianach. Dokumenty i głosowania są w eSesji i w BIP.':'Porządek publikuje Biuro Rady w eSesji i może się zmienić na sesji. Projekty uchwał i inne dokumenty są przy punktach na stronie sesji.'} Etykiety tematów dodała aplikacja.</p></div>`;}
  const N=(E.nagrania||[]).filter(n=>esOk(n.url)).slice(0,5);
  if(N.length){h+=`<h3>Ostatnie nagrania</h3><div class="card">${N.map(n=>`<div class="step"><a href="${esOk(n.url)}" target="_blank" rel="noopener"><b>${esc(n.tytul)}</b></a><span class="mut">${esc(n.data)}${esCzas(n.czas)?' · '+esCzas(n.czas):''}${n.odslon?' · '+n.odslon+' odsłon':''}</span></div>`).join('')}<p class="mut" style="margin:8px 0 0">Nagrania mają polskie napisy i pojawiają się kilka dni po sesji. <a href="${esOk('https://kobylka.esesja.pl/transmisje_z_obrad')}" target="_blank" rel="noopener">Wszystkie nagrania</a>. Źródło: portal Rady Miasta w eSesji, stan na ${esc(new Date(E.stan_na+'T12:00').toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'}))}. To nie jest serwis Rady ani Urzędu.</p></div>`;}
  el.innerHTML=h;}
@@ -786,7 +786,7 @@ function renderRada(){const R=(DANE&&DANE.radni&&DANE.radni.length?DANE.radni:(w
  if(hasA&&RSORT==='akt'){$('#r-lista').innerHTML='<div class="card">'+R.slice().sort((x,y)=>((aktOf(y)||{l:-1}).l-(aktOf(x)||{l:-1}).l)||x.imie.localeCompare(y.imie,'pl')).map(card).join('')+'</div>';}else $('#r-lista').innerHTML=nums.map(n=>`<div class="card"><b>Okręg nr ${n}</b>${R.filter(r=>r.okreg===n).map(card).join('')}</div>`).join('');
  const se=(DANE&&DANE.rada)||{};
  const bo=se.budzet_obywatelski;$('#r-bo').innerHTML=bo?`<b>Budżet obywatelski</b><p style="margin:6px 0">${bo.opis}</p><a class="btn sm" href="${bo.url}" target="_blank" rel="noopener">budzet.kobylka.pl</a>`:'';
- $('#r-sesje').innerHTML=`<div>Sesje są jawne: możesz przyjść do sali konferencyjnej Urzędu albo obejrzeć transmisję.</div>${se.przewodniczaca?`<div class="mut">Przewodnicząca Rady: ${se.przewodniczaca}</div>`:''}${Array.isArray(se.sesje_daty)&&se.sesje_daty.some(d=>d>=today())?`<div style="margin-top:6px">Najbliższa sesja: <b>${fmtD(se.sesje_daty.find(d=>d>=today()))}</b></div>`:''}<div class="flex-wrap" style="margin-top:10px">${se.transmisje?`<a class="btn sm" href="${se.transmisje}" target="_blank" rel="noopener">Transmisje i nagrania</a>`:''}${se.biuro_tel?`<a class="btn sm line" href="tel:${se.biuro_tel.replace(/\s/g,'')}">Biuro Rady</a>`:''}${se.biuro_email?`<a class="btn sm line" href="mailto:${se.biuro_email}">E-mail do Biura Rady</a>`:''}</div>${se.dyzury?`<p class="mut">${se.dyzury}</p>`:''}`;
+ $('#r-sesje').innerHTML=`<div>Sesje są jawne: możesz przyjść do sali konferencyjnej Urzędu albo obejrzeć transmisję.</div>${se.przewodniczaca?`<div class="mut">Przewodnicząca Rady: ${se.przewodniczaca}</div>`:''}${Array.isArray(se.sesje_daty)&&se.sesje_daty.some(d=>d>=today())?`<div style="margin-top:6px">Najbliższa sesja: <b>${fmtD(se.sesje_daty.find(d=>d>=today()))}</b></div>`:''}<div class="flex-wrap" style="margin-top:10px">${se.transmisje?`<a class="btn sm" href="${se.transmisje}" target="_blank" rel="noopener">Transmisje i nagrania</a>`:''}${se.biuro_tel?`<a class="btn sm line" href="tel:${se.biuro_tel.replace(/\s/g,'')}">Biuro Rady</a>`:''}${se.biuro_email?`<a class="btn sm line" href="mailto:${se.biuro_email}">E-mail do Biura Rady</a>`:''}</div>${se.dyzury?`<p class="mut">${se.dyzury}</p>`:''}${(()=>{const d=(se.dyzury_daty||[]).find(x=>x>=today()),k=d&&(se.dyzury_sklad||{})[d];return d?`<div>Najbliższy dyżur: <b>${fmtD(d)}</b>, 17:00–18:00${k&&k.length?`<div class="mut">${esc(k.join(', '))}</div>`:''}</div>`:'';})()}`;
  if(ESES&&ESES.radni)$('#r-akt-info').insertAdjacentHTML('beforeend',`<p class="mut">Obecność na posiedzeniach, udział w głosowaniach imiennych i wypowiedzi pochodzą z portalu Rady w <a href="https://kobylka.esesja.pl/radni" target="_blank" rel="noopener">eSesji</a>, kadencja 2024–2029, stan na ${new Date(ESES.stan_na+'T12:00').toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'})}. To same liczby, bez ocen i rankingu. Podstawę (mianownik) podaje eSesja i może być inna, gdy radny objął mandat później.</p>`);
  renderEsesja();}
 /* ===== lokalnie ===== */
@@ -1242,6 +1242,6 @@ if(standalone){$('#m-inst-txt').textContent='Już zainstalowana';}
 window.MK={swieto,fwd,inv,najblizszaUlica,store,toast,mailBody,ulice,okregUlicy,get MAPA(){return MAPA;},get DANE(){return DANE;},get RADNI(){return RADNI;}};
 })();
 </script>
-<script src="moduly.js?v=40"></script>
+<script src="moduly.js?v=41"></script>
 </body>
 </html>

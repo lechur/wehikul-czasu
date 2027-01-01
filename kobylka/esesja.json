@@ -3,17 +3,17 @@
  "zrodlo": "https://kobylka.esesja.pl",
  "na_zywo": "https://esesja.tv/transmisja_na_zywo/193/rada-miasta-kobylka.htm",
  "sesja": {
-  "data": "2026-12-08",
-  "godzina": "17:30",
-  "url": "https://kobylka.esesja.pl/posiedzenie/c42fe118-5a74-4/XXXIII-nadzwyczajna-Sesja-Rady-Miasta-Kobylka.html",
-  "tytul": "XXXIII nadzwyczajna Sesja Rady Miasta Kobyłka",
-  "kiedy": "Wtorek, 8 grudnia 2026 godz. 17:30",
+  "data": "2026-12-21",
+  "godzina": "15:00",
+  "url": "https://kobylka.bipgmina.pl/wiadomosci/4982/wiadomosc/919721/xxxv_sesja_rady_miasta_kobylka_dnia_21_grudnia_2026_r_o_godzinie",
+  "tytul": "XXXV Sesja Rady Miasta Kobyłka",
+  "kiedy": "Poniedziałek, 21 grudnia 2026 godz. 15:00",
   "status": "ARCHIWUM",
-  "punktow": 5,
+  "punktow": 28,
   "agenda": [
    {
     "n": 1,
-    "t": "Otwarcie XXXIII nadzwyczajnej sesji Rady Miasta.",
+    "t": "Otwarcie XXXV sesji Rady Miasta.",
     "tag": "",
     "dok": 0
    },
@@ -21,27 +21,166 @@
     "n": 2,
     "t": "Przyjęcie wniosków do porządku obrad oraz zatwierdzenie porządku obrad.",
     "tag": "",
-    "dok": 1
+    "dok": 0
    },
    {
     "n": 3,
-    "t": "Zmiana uchwały: przyjęcia Programu opieki nad zwierzętami bezdomnymi oraz zapobiegania bezdomności zwierząt na terenie Miasta Kobyłka w 2026 roku",
-    "tag": "Zwierzęta",
-    "dok": 1
+    "t": "Zatwierdzenie protokołu z XXXII Sesji Rady Miasta Kobyłka.",
+    "tag": "",
+    "dok": 0
    },
    {
     "n": 4,
-    "t": "Pytania, Wnioski i Oświadczenia Radanych",
+    "t": "Zatwierdzenie protokołu z XXXIII Sesji Rady Miasta Kobyłka",
     "tag": "",
     "dok": 0
    },
    {
     "n": 5,
-    "t": "Zamknięcie XXXIII nadzwyczajnej sesji Rady Miasta Kobyłka",
+    "t": "Sprawozdanie Burmistrza Miasta Kobyłka z działalności między sesjami.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 6,
+    "t": "Sprawozdanie Przewodniczącej Rady Miasta Kobyłka z działalności między sesjami.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 7,
+    "t": "Wnioski Radnych z posiedzeń Komisji Stałych.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 8,
+    "t": "Pytania od mieszkańców.",
+    "tag": "Mieszkańcy",
+    "dok": 0
+   },
+   {
+    "n": 9,
+    "t": "Zmiana uchwały: Wieloletniej Prognozy Finansowej Miasta Kobyłka na lata 2026-2045.",
+    "tag": "Budżet i finanse",
+    "dok": 0
+   },
+   {
+    "n": 10,
+    "t": "Uchwała: zmiany budżetu Miasta Kobyłka na 2026 rok.",
+    "tag": "Budżet i finanse",
+    "dok": 0
+   },
+   {
+    "n": 11,
+    "t": "Uchwała: pokrycia części kosztów gospodarowania odpadami komunalnymi z dochodów własnych niepochodzących z pobranej opłaty za gospodarowanie odpadami komunalnymi w roku 2026.",
+    "tag": "Podatki i opłaty",
+    "dok": 0
+   },
+   {
+    "n": 12,
+    "t": "Uchwała: ustalenia wykazu wydatków niewygasających z upływem 2026 roku.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 13,
+    "t": "Uchwała: Wieloletniej Prognozy Finansowej Miasta Kobyłka na lata 2027-2045.",
+    "tag": "Budżet i finanse",
+    "dok": 0
+   },
+   {
+    "n": 14,
+    "t": "Uchwała budżetowa Miasta Kobyłka na 2027 rok (opinia RIO, opinia Komisji Finansowo-Budżetowej, poprawki Burmistrza)",
+    "tag": "Budżet i finanse",
+    "dok": 0
+   },
+   {
+    "n": 15,
+    "t": "Postulaty, Wnioski i Oświadczenia Radnych.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 16,
+    "t": "Uchwała: sprzedaży lokalu mieszkalnego w budynku wielorodzinnym, położonym w Kobyłce przy ul. Osiedlowej 6 wraz z udziałem w prawie własności nieruchomości wspólnej.",
+    "tag": "Plan i nieruchomości",
+    "dok": 0
+   },
+   {
+    "n": 17,
+    "t": "Uchwała: przystąpienia do sporządzenia miejscowego planu zagospodarowania przestrzennego terenu przy ul. ks. Józefa Poniatowskiego w Kobyłce (punkt zdjęto z porządku obrad)",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 18,
+    "t": "Zmiana uchwały: udzielenia pomocy finansowej Powiatowi Wołomińskiemu na zadanie o charakterze ponadgminnym w zakresie wprowadzenia zintegrowanego transportu zbiorowego dla mieszkańców Miasta Kobyłka, Miasta Zielonka i Gminy Wołomin.",
+    "tag": "Budżet i finanse",
+    "dok": 0
+   },
+   {
+    "n": 19,
+    "t": "Uchwała: wyrażenia zgody na zawarcie przez Miasto Kobyłka porozumienia z Gminą Radzymin dotyczącego powierzenia Gminie Radzymin zadania organizacji publicznego transportu zbiorowego w zakresie linii autobusowej łączącego obszar Gminy Radzymin z obszarem Miasta Kobyłka.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 20,
+    "t": "Uchwała: utworzenia Centrum Usług Wspólnych w Kobyłce i nadania statutu oraz organizacji wspólnej obsługi.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 21,
+    "t": "Uchwała: wprowadzenia „Regulaminu określającego wysokość oraz szczegółowe warunki przyznawania nauczycielom zatrudnionym w szkołach i przedszkolach prowadzonych przez Miasto Kobyłka dodatków: motywacyjnego, funkcyjnego, za warunki pracy oraz za wysługę lat”.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 22,
+    "t": "Zmiana uchwały: okresowych stypendiów sportowych Miasta Kobyłka.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 23,
+    "t": "Uchwała: przyjęcia programu promocji zdrowia polegającego na zapobieganiu chorobom i urazom w szkołach prowadzonych przez Miasto Kobyłka i udzielenia dotacji na jego realizację.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 24,
+    "t": "Uchwała: przedłużenia terminu rozpatrzenia skargi na działalność Burmistrza Miasta Kobyłka.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 25,
+    "t": "Uchwała: przedłużenia terminu rozpatrzenia skargi na działalność Burmistrza Miasta Kobyłka.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 26,
+    "t": "Uchwała: zlecenia Komisji Rewizyjnej przeprowadzenia kontroli nieprzewidzianej w planie pracy Komisji.",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 27,
+    "t": "Uchwała: ustanowienia roku 2027 \"Rokiem Kultury w Mieście Kobyłka\".",
+    "tag": "",
+    "dok": 0
+   },
+   {
+    "n": 28,
+    "t": "Zamknięcie XXXV sesji Rady Miasta Kobyłka.",
     "tag": "",
     "dok": 0
    }
-  ]
+  ],
+  "zrodlo": "BIP, porządek obrad po zmianach (eSesja niedostępna dla automatu 1.01.2027)"
  },
  "nagrania": [
   {
