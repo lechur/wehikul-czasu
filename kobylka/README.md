@@ -41,3 +41,9 @@ Radni: adres e-mail do przyjmowania spraw dopisuje się w `radni.json`.
 
 ## Adres publiczny: https://chiawiem.pl/stacja-kobylka/
 Od 15.11.2026 aplikacja jest udostępniana pod adresem chiawiem.pl/stacja-kobylka/ (kopia plików w repo `lechur/chiawiem`, folder `stacja-kobylka/`; wdrożenie na Hostinger następuje po pushu do `main`). Ten folder pozostaje źródłem. Po KAŻDEJ zmianie (także cotygodniowej aktualizacji danych) skopiuj pliki do `chiawiem/stacja-kobylka/` (bez `scripts/` i `README.md`, zachowaj tamtejszy `.htaccess`) i wypchnij oba repozytoria. Stary adres lechur.github.io/wehikul-czasu/kobylka/ działa dalej (zainstalowane ikony), ale w postach i kodzie QR podajemy nowy.
+
+## Licznik użycia (licznik.php)
+- Aplikacja wysyła na https://chiawiem.pl/stacja-kobylka/licznik.php same nazwy zdarzeń (np. `start_ikona`, `ekran_odpady`, `akcja_kalendarz`, `instalacja`, `akcja_polec`), paczką co 15 s i przy zamknięciu. Bez ciasteczek, bez zapisu w telefonie, bez identyfikatorów; licznik nie zapisuje IP ani przeglądarki. Przy „Nie śledź”/GPC nic nie wysyła.
+- Serwer zapisuje tylko liczby na dzień w `app/data/stacja-licznik.json` (poza internetem, poza Gitem), trzyma 400 dni. Zdarzenia spoza listy w `licznik.php` są pomijane – nowy ekran trzeba dopisać do `EKRANY`.
+- Raport: https://chiawiem.pl/stacja-kobylka/licznik.php?raport (sumy 7 i 30 dni, dzień po dniu). „Otwarcia” to uruchomienia aplikacji, nie liczba osób; „z ikony” = uruchomienia zainstalowanej aplikacji.
+- Test: `php scripts/test_licznik.php`.
