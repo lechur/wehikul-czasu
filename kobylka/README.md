@@ -52,7 +52,7 @@ Od 15.11.2026 aplikacja jest udostępniana pod adresem chiawiem.pl/stacja-kobylk
 - Test: `php scripts/test_licznik.php`.
 
 ## Moja okolica w liczbach (okolica.json)
-- Widok `#okolica` liczy w telefonie, ile przystanków, placów zabaw, latarni, ławek, przejść, sklepów, aptek, szkół itd. jest w promieniu 300/500/1000 m od wybranej ulicy (środek ulicy z `ulice_geo.json`) albo od położenia GPS (nigdzie niewysyłanego), i porównuje to z medianą dla środków wszystkich ulic Kobyłki. Przy brakach przycisk „Zapytaj radnego”.
+- Widok `#okolica` liczy w telefonie, ile przystanków, placów zabaw, przejść, sklepów, aptek, szkół itd. jest w promieniu 300/500/1000 m od wybranej ulicy (środek ulicy z `ulice_geo.json`) albo od położenia GPS (nigdzie niewysyłanego), i porównuje to z medianą dla środków wszystkich ulic Kobyłki. Gdy czegoś nie widać, przycisk „Zapytaj o to radnego”. Latarni, ławek i stojaków rowerowych celowo nie ma: w OSM są naniesione tylko miejscami.
 - Dane: `okolica.json` z OpenStreetMap (ODbL, © autorzy OpenStreetMap), generuje je `scripts/okolica_osm.py` (Overpass API). Co poniedziałek robi to workflow `.github/workflows/okolica.yml` i zapisuje plik na `main`; można też uruchomić ręcznie (Actions → „Okolica (OpenStreetMap)” → Run workflow). Skrypt nie zapisuje nic, gdy odpowiedź jest podejrzanie mała.
 - Wpis „Moja okolica w liczbach” w menu pokazuje się dopiero, gdy `okolica.json` istnieje. Plik nie jest w `CORE` w `sw.js` (service worker i tak buforuje go przy pierwszym użyciu).
 - W cotygodniowej kontroli: skopiuj `okolica.json` razem z resztą plików do `chiawiem/stacja-kobylka/`.

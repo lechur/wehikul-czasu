@@ -1,7 +1,7 @@
 name: Okolica (OpenStreetMap)
 
 # Co tydzień pobiera z OpenStreetMap punkty do widoku „Moja okolica w liczbach”
-# (przystanki, place zabaw, latarnie, ławki, przejścia, sklepy, apteki itd.) i zapisuje kobylka/okolica.json.
+# (przystanki, place zabaw, przejścia, sklepy, apteki itd.) i zapisuje kobylka/okolica.json.
 # Błąd skryptu (np. za mało punktów) = nic nie zapisane + mail z GitHuba.
 # Kopię na chiawiem.pl robi cotygodniowa kontrola aplikacji.
 
