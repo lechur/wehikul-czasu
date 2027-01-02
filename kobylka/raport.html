@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F4F6F9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0D131D" media="(prefers-color-scheme: dark)">
+<title>Stacja Kobyłka w liczbach</title>
+<link rel="icon" href="icon-192.png">
+<!-- Czytelny widok raportu licznika (licznik.php?raport). Tylko czyta dane, sam niczego nie liczy. Opis: README.md → „Licznik użycia”. -->
+<style>
+:root{--bg:#F4F6F9;--card:#fff;--ink:#14213D;--mut:#5B6577;--line:#E4E8EF;--soft:#EEF1F5;--acc:#0E7C6B;--tip:#14213D;--tipink:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0D131D;--card:#161F2E;--ink:#E7ECF4;--mut:#98A3B5;--line:#263247;--soft:#212C3F;--acc:#2DB39C;--tip:#E7ECF4;--tipink:#14213D;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom))}
+h1{font-size:26px;line-height:1.2;margin:0}h2{font-size:18px;margin:0}
+p{margin:4px 0 0}.mut{color:var(--mut);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#okres{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);border-radius:12px;padding:4px;margin:16px 0 12px}
+#okres button{border:0;background:none;border-radius:9px;min-height:44px;font-weight:600}
+#okres button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(20,33,61,.18)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.hero b{display:block;font-size:52px;line-height:1.1;font-weight:700}
+.kafle{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.kafle b{display:block;font-size:24px;line-height:1.2}.kafle span{display:block;font-size:13px;line-height:1.3;color:var(--mut)}
+.rzad{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:7px 0;width:100%;border:0;background:none;text-align:left;border-radius:6px}
+.rzad b{font-variant-numeric:tabular-nums}
+.tor{grid-column:1/-1;height:10px}.tor i{display:block;height:100%;min-width:3px;background:var(--acc);border-radius:0 4px 4px 0}
+.kol{position:relative;height:168px;margin:22px 0 0 34px;border-bottom:1px solid var(--mut)}
+.siatka{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.siatka span{position:absolute;right:calc(100% + 6px);top:-.7em;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
+.slupki{position:absolute;inset:0;display:flex}
+.slupki button{flex:1 1 0;min-width:0;height:100%;border:0;background:none;padding:0 1px;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.slupki i{display:block;width:100%;max-width:24px;background:var(--acc);border-radius:4px 4px 0 0}
+.slupki em{position:absolute;left:50%;transform:translateX(-50%);font-style:normal;font-weight:700;font-size:13px}
+.rzad:hover i,.slupki button:hover i,.rzad:focus-visible i,.slupki button:focus-visible i{filter:brightness(1.18)}
+.os{display:flex;margin:4px 0 0 34px;font-size:12px;color:var(--mut)}.os span{flex:1 1 0;min-width:0;display:flex;justify-content:center;white-space:nowrap}
+details{margin-top:10px;font-size:14px}summary{cursor:pointer;color:var(--mut);padding:8px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 0 6px 8px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;padding-left:0}th{font-weight:600;color:var(--mut);font-size:13px}
+#dymek{position:absolute;z-index:5;pointer-events:none;background:var(--tip);color:var(--tipink);border-radius:8px;padding:6px 10px;font-size:13px;line-height:1.3;max-width:220px}#dymek b{display:block;font-size:15px}
+#stan button{border:0;background:none;text-decoration:underline;padding:10px 4px;color:inherit}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+ <h1>Stacja Kobyłka w liczbach</h1>
+ <p class="mut" id="stan" role="status">Wczytuję dane…</p>
+ <div id="tresc" hidden>
+  <div id="okres" role="group" aria-label="Okres"><button data-o="1">Dziś</button><button data-o="7">7 dni</button><button data-o="30">30 dni</button></div>
+  <section class="card hero"><span>Otwarcia aplikacji</span><b id="otw"></b><p class="mut" id="otw-opis"></p>
+   <div class="kafle"><div><b id="ikona"></b><span>otwarć z ikony na telefonie</span></div><div><b id="inst"></b><span>instalacji, bez iPhone’ów*</span></div><div><b id="polec"></b><span>kliknięć „Poleć”</span></div></div></section>
+  <section class="card" id="k-dni"><h2>Otwarcia dzień po dniu</h2><p class="mut wn"></p><div class="w"></div></section>
+  <section class="card" id="k-godziny"><h2>O której godzinie</h2><p class="mut wn"></p><div class="w"></div></section>
+  <section class="card" id="k-zrodla"><h2>Skąd przychodzą</h2><p class="mut wn"></p><div class="w"></div></section>
+  <section class="card" id="k-system"><h2>Na czym otwierają</h2><p class="mut wn"></p><div class="w"></div></section>
+  <section class="card" id="k-ekrany"><h2>Co oglądają</h2><p class="mut wn"></p><div class="w"></div></section>
+  <section class="card" id="k-akcje"><h2>Co robią</h2><p class="mut wn"></p><div class="w"></div></section>
+  <section class="card mut"><b style="color:var(--ink)">Jak czytać te liczby</b>
+   <p>Otwarcia to nie liczba osób: jedna osoba może otworzyć aplikację kilka razy. Licznik nie zbiera danych osobowych i nie rozpoznaje powracających.</p>
+   <p>* iPhone nie zgłasza instalacji, więc liczba obejmuje tylko Androida i komputery.</p>
+   <p>„Nieznane” źródło to m.in. wpisany adres, zakładka, link z WhatsAppa albo starszy kod QR.</p>
+   <p id="od"></p></section>
+ </div>
+</main>
+<div id="dymek" hidden></div>
+<script>
+const URL_R='https://chiawiem.pl/stacja-kobylka/licznik.php?raport';
+const N={system:{android:'Android',iphone:'iPhone i iPad',komputer:'Komputer',inny:'Inne'},
+ zrodlo:{facebook:'Facebook',messenger:'Messenger',instagram:'Instagram',wyszukiwarka:'Wyszukiwarka',zyciepw:'zyciepw.pl',qr:'Kod QR',polec:'Link z „Poleć”',inna_strona:'Inna strona',nieznane:'Nieznane'},
+ ekran:{start:'Dziś (ekran główny)',odpady:'Odpady',kal:'Wydarzenia',firmy:'Firmy sąsiadów',odkryj:'Odkrywaj',zglos:'Zgłoś',sprawy:'Moje sprawy',dziki:'Dziki',mapazgl:'Mapa zgłoszeń',kom:'Komunikacja',budzet:'Budżet miasta',wniosekb:'Wniosek do budżetu',bo:'Budżet obywatelski',budowa:'Co się buduje obok',umowy:'Umowy Urzędu',miasto:'Miasto',menu:'Moje (menu)',urzad:'Urząd',rada:'Rada i radni',radny:'Profil radnego',srodowisko:'Środowisko i wyłączenia prądu',lokalnie:'Twoje pieniądze (zakupy lokalne)',wiecej:'Ważne telefony i o aplikacji'},
+ akcja:{polec:'Klikają „Poleć”',kalendarz:'Dodają termin do kalendarza',telefon:'Dzwonią',email:'Piszą e-mail',udostepnij:'Udostępniają wydarzenie lub sprawę'}};
+const $=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const lb=n=>n.toLocaleString('pl-PL'),pr=(a,b)=>b?(a&&a/b<.01?'<1%':Math.round(a/b*100)+'%'):'0%';
+const odm=(n,a,b,c)=>lb(n)+' '+(n===1?a:n%10>1&&n%10<5&&!(n%100>11&&n%100<15)?b:c),otwarc=n=>odm(n,'otwarcie','otwarcia','otwarć');
+const dd=s=>new Date(s+'T12:00:00Z'),dzien=(s,n)=>{const d=dd(s);d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);};
+const fmt=(s,o)=>dd(s).toLocaleDateString('pl-PL',{timeZone:'UTC',...o}),kr=s=>fmt(s,{day:'numeric',month:'numeric'}),dl=s=>fmt(s,{weekday:'long',day:'numeric',month:'long'});
+const otw=d=>(d.start_ikona||0)+(d.start_przegladarka||0);
+let R=null,okres=7;
+
+/* dymek: najechanie, fokus i dotknięcie */
+const dym=$('#dymek');
+function dymek(b,wart,opis){const p=()=>{dym.replaceChildren(el('b','',wart),document.createTextNode(opis));dym.hidden=false;const r=(b.querySelector('i')||b).getBoundingClientRect(),w=dym.offsetWidth;
+  dym.style.left=Math.max(8,Math.min(document.documentElement.clientWidth-w-8,r.left+r.width/2-w/2))+'px';dym.style.top=(r.top+scrollY-dym.offsetHeight-6)+'px';};
+ b.onpointerenter=b.onfocus=b.onclick=p;b.onpointerleave=b.onblur=()=>{dym.hidden=true;};b.setAttribute('aria-label',opis+': '+wart);}
+function tabela(nagl,wiersze){const d=el('details'),t=el('table');d.append(el('summary','','Pokaż tabelę'),t);const w=(x,k)=>{const r=el('tr');x.forEach(y=>r.append(el(k,'',y)));t.append(r);};w(nagl,'th');wiersze.forEach(x=>w(x,'td'));return d;}
+
+/* słupki poziome: [[nazwa, liczba]] malejąco; powyżej „ile” reszta jest w rozwinięciu */
+function poziome(box,lista,ile=8){const max=lista[0][1],suma=lista.reduce((a,x)=>a+x[1],0);
+ const rz=([n,v])=>{const b=el('button','rzad');b.type='button';const t=el('span','tor'),i=el('i');i.style.width=v/max*100+'%';t.append(i);b.append(el('span','',n),el('b','',lb(v)),t);dymek(b,lb(v)+' ('+pr(v,suma)+')',n);return b;};
+ const malo=lista.length-ile<2;box.append(...(malo?lista:lista.slice(0,ile)).map(rz));
+ if(!malo){const d=el('details');d.append(el('summary','','Pokaż pozostałe ('+(lista.length-ile)+')'),...lista.slice(ile).map(rz));box.append(d);}}
+
+/* słupki pionowe: [{x: podpis osi lub '', opis, v}] */
+function pionowe(box,dane){const m=Math.max(...dane.map(d=>d.v),1),p=10**Math.floor(Math.log10(m)),krok=Math.max(1,[.2,.5,1,2,5].map(k=>k*p).find(k=>m/k<=4)||p),gora=Math.ceil(m/krok)*krok;
+ const k=el('div','kol'),s=el('div','slupki'),o=el('div','os');
+ for(let y=krok;y<=gora+1e-9;y+=krok){const g=el('div','siatka');g.style.bottom=y/gora*100+'%';g.append(el('span','',lb(Math.round(y))));k.append(g);}
+ const naj=dane.findIndex(d=>d.v===m);
+ dane.forEach((d,n)=>{const b=el('button');b.type='button';if(d.v){const i=el('i');i.style.height=d.v/gora*100+'%';b.append(i);}
+  if(n===naj&&d.v){const e=el('em','',lb(d.v));e.style.bottom='calc('+d.v/gora*100+'% + 2px)';b.append(e);}
+  dymek(b,otwarc(d.v),d.opis);s.append(b);o.append(el('span','',d.x));});
+ k.append(s);box.append(k,o);}
+
+function karta(id,lista,wn,rys){const k=$(id),w=k.querySelector('.w');w.replaceChildren();k.querySelector('.wn').textContent=lista.length?wn():'Brak danych w tym okresie.';if(lista.length)rys(w);}
+function rysuj(){const dzis=R.stan.slice(0,10),od=dzien(dzis,1-okres),s={};
+ for(const[d,l]of Object.entries(R.dni))if(d>=od&&d<=dzis)for(const k in l)s[k]=(s[k]||0)+l[k];
+ const grupa=g=>Object.entries(s).filter(([k])=>k.startsWith(g+'_')).map(([k,v])=>[N[g][k.slice(g.length+1)]||k.slice(g.length+1),v]).sort((a,b)=>b[1]-a[1]),suma=l=>l.reduce((a,x)=>a+x[1],0);
+ dym.hidden=true;document.querySelectorAll('#okres button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.o===okres));
+ const start=Object.keys(R.dni).sort()[0]||dzis,od2=od<start?start:od,o=otw(s);
+ $('#otw').textContent=lb(o);$('#ikona').textContent=lb(s.start_ikona||0);$('#inst').textContent=lb(s.instalacja||0);$('#polec').textContent=lb(s.akcja_polec||0);
+ $('#otw-opis').textContent=okres===1?'dziś, '+dl(dzis):(od<start?'od uruchomienia licznika ':'od ')+kr(od2)+' do dziś';
+
+ const dni=[];for(let d=od2;d<=dzis;d=dzien(d,1))dni.push({d,v:otw(R.dni[d]||{})});
+ $('#k-dni').hidden=okres===1;const naj=dni.reduce((a,x)=>x.v>a.v?x:a,dni[0]),co=Math.ceil(dni.length/7);
+ karta('#k-dni',o?dni:[],()=>'Najwięcej: '+dl(naj.d)+', '+otwarc(naj.v)+'. Dzisiejszy dzień jeszcze trwa.',w=>{pionowe(w,dni.map((x,n)=>({x:(dni.length-1-n)%co?'':x.d===dzis?'dziś':kr(x.d),opis:dl(x.d),v:x.v})));
+  w.append(tabela(['Dzień','Otwarcia','Instalacje*'],[...dni].reverse().map(x=>[kr(x.d),lb(x.v),lb((R.dni[x.d]||{}).instalacja||0)])));});
+
+ const g=Array.from({length:24},(_,h)=>({h,v:s['godz_'+String(h).padStart(2,'0')]||0})),gn=g.reduce((a,x)=>x.v>a.v?x:a,g[0]),zakres=h=>h+':00–'+(h+1)+':00';
+ karta('#k-godziny',gn.v?g:[],()=>'Najwięcej między '+zakres(gn.h).replace('–',' a ')+': '+otwarc(gn.v)+'.',w=>{pionowe(w,g.map(x=>({x:x.h%6?'':x.h+':00',opis:zakres(x.h),v:x.v})));w.append(tabela(['Godzina','Otwarcia'],g.filter(x=>x.v).map(x=>[zakres(x.h),lb(x.v)])));});
+
+ const z=grupa('zrodlo'),y=grupa('system'),e=grupa('ekran'),a=grupa('akcja');
+ karta('#k-zrodla',z,()=>'Najczęściej: '+z[0][0]+', '+pr(z[0][1],suma(z))+' wejść przez przeglądarkę. Otwarć z ikony tu nie ma.',w=>poziome(w,z,9));
+ karta('#k-system',y,()=>y[0][0]+' to '+pr(y[0][1],suma(y))+' otwarć.',w=>poziome(w,y));
+ karta('#k-ekrany',e,()=>'Ile razy otwarto każdy dział. Jedna wizyta może objąć kilka działów.',w=>poziome(w,e));
+ karta('#k-akcje',a,()=>'Ile razy kliknięto.',w=>poziome(w,a));
+ const n=R.urzadzenia_zrodla_godziny_od;$('#od').textContent=n?'Godziny, źródła i urządzenia liczymy od '+kr(n)+', a resztę od '+kr(start)+', dlatego ich sumy mogą być mniejsze niż liczba otwarć.':'';}
+
+async function wczytaj(){const st=$('#stan');try{const r=await fetch(URL_R,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!j.stan)throw 0;if(!j.dni||Array.isArray(j.dni))j.dni={};R=j;
+  st.textContent='Stan: '+new Date(R.stan).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' ';$('#tresc').hidden=false;rysuj();
+ }catch(_){st.textContent=R?'Nie udało się odświeżyć, widać poprzednie dane. ':'Nie udało się wczytać danych. ';}
+ const b=el('button','','Odśwież');b.type='button';b.onclick=()=>{b.disabled=true;wczytaj();};st.append(b);}
+$('#okres').onclick=e=>{const b=e.target.closest('button');if(b){okres=+b.dataset.o;rysuj();}};
+addEventListener('resize',()=>{dym.hidden=true;});
+wczytaj();
+</script>
+</body>
+</html>

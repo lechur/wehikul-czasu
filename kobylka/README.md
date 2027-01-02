@@ -48,4 +48,5 @@ Od 15.11.2026 aplikacja jest udostępniana pod adresem chiawiem.pl/stacja-kobylk
 - Znaczniki w linkach: `?z=qr` (w `qr.png`) i `?z=polec` (przycisk „Poleć”) mają pierwszeństwo przed stroną wejścia; aplikacja od razu usuwa je z adresu. Kod QR sprzed v72 nie ma znacznika, więc liczy się jako „nieznane”. Na plakaty dawaj aktualny `qr.png`.
 - Serwer zapisuje tylko liczby na dzień w `app/data/stacja-licznik.json` (poza internetem, poza Gitem), trzyma 400 dni. Zdarzenia spoza listy w `licznik.php` są pomijane – nowy ekran trzeba dopisać do `EKRANY`.
 - Raport: https://chiawiem.pl/stacja-kobylka/licznik.php?raport (sumy 7 i 30 dni, dzień po dniu). „Otwarcia” to uruchomienia aplikacji, nie liczba osób; „z ikony” = uruchomienia zainstalowanej aplikacji.
+- Czytelny widok raportu z wykresami: https://chiawiem.pl/stacja-kobylka/raport.html (`raport.html`, noindex, bez linku w aplikacji; sam niczego nie liczy). Liczby bierze z `licznik.php?raport`. Nowy ekran lub kategorię dopisz też do nazw w stałej `N`. iPhone nie wysyła zdarzenia `instalacja`, więc ta liczba dotyczy tylko Androida i komputerów.
 - Test: `php scripts/test_licznik.php`.
