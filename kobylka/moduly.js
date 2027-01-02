@@ -751,8 +751,8 @@ function okRender(){
  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${W.map(w=>{const m=M[w.k.id],typ=m==null?'':(w.n>m?'powyżej typowego':w.n<m?'poniżej typowego':'typowo');
   const l2=w.n>0?`najbliższy: ${okOdl(w.d)}${w.nazwa?' · '+E(w.nazwa):''}`:`brak w promieniu · najbliższy: ${okOdl(w.d)}${w.nazwa?' · '+E(w.nazwa):''}`;
   return `<div class="card" style="margin:0"><div class="row"><b style="font-size:22px">${w.k.ik}</b><div class="grow"><b style="font-size:24px">${w.n}</b></div></div><div style="font-weight:600;margin-top:2px">${E(w.k.n)}</div><div class="mut" style="font-size:13px">${l2}</div>${m==null?'':`<div class="mut" style="font-size:13px">typowa ulica w mieście: ${m} (${typ})</div>`}</div>`;}).join('')}</div>
- ${luki.length?`<div class="card" style="margin-top:10px"><b>Czego brakuje w pobliżu</b><div class="mut" style="margin:6px 0 10px">${luki.map(k=>k.ik+' '+E(k.n.toLowerCase())).join(', ')}. Typowa ulica w Kobyłce ma w promieniu ${OKS.r} m co najmniej jeden taki punkt.</div><button class="btn sm gold" id="ok-radni">Zapytaj radnego o te braki</button></div>`:'<div class="card mut" style="margin-top:10px">W tym promieniu nie brakuje żadnej z mierzonych rzeczy, którą miałaby typowa ulica w mieście.</div>'}`;
- const br=Q('#ok-radni');if(br)br.onclick=()=>doRadnych('Braki w mojej okolicy: '+luki.map(k=>k.n.toLowerCase()).join(', '),okTekstRadni(OKS.p.opis,luki));
+ ${luki.length?`<div class="card" style="margin-top:10px"><b>Czego nie widać na mapie w pobliżu</b><div class="mut" style="margin:6px 0 10px">${luki.map(k=>k.ik+' '+E(k.n.toLowerCase())).join(', ')}. Typowa ulica w Kobyłce ma w promieniu ${OKS.r} m co najmniej jeden taki punkt.</div><button class="btn sm gold" id="ok-radni">Zapytaj o to radnego</button></div>`:'<div class="card mut" style="margin-top:10px">W tym promieniu jest wszystko, co z tej listy ma typowa ulica w mieście.</div>'}`;
+ const br=Q('#ok-radni');if(br)br.onclick=()=>doRadnych('Pytanie o moją okolicę: '+luki.map(k=>k.n.toLowerCase()).join(', '),okTekstRadni(OKS.p.opis,luki));
 }
 function okGps(){
  if(!navigator.geolocation){say('Telefon nie udostępnia lokalizacji.');return;}
@@ -768,7 +768,7 @@ async function okolicaInit(){
  const U=Object.keys(OKU).sort((a,b)=>a.localeCompare(b,'pl')),mojaU=LS('ulica');
  if(typeof mojaU==='string'&&OKU[mojaU])OKS.p={E:OKU[mojaU][0],N:OKU[mojaU][1],opis:'ul. '+mojaU+' (środek ulicy)'};
  box.innerHTML=`<h2>Moja okolica w liczbach</h2>
- <p class="mut">Ile przystanków, placów zabaw, latarni, ławek, sklepów i aptek masz w pobliżu domu, i jak wypada to na tle typowej ulicy w Kobyłce. Tam, gdzie czegoś brakuje, od razu zapytasz radnego.</p>
+ <p class="mut">Ile przystanków, placów zabaw, przejść, sklepów, aptek i szkół masz w pobliżu domu, i jak wypada to na tle typowej ulicy w Kobyłce. Jeśli czegoś nie widać na mapie, możesz od razu zapytać radnego.</p>
  <div class="card"><label for="ok-ul">Twoja ulica</label><select id="ok-ul"><option value="">– wybierz ulicę –</option>${U.map(u=>`<option value="${E(u)}"${OKS.p&&OKS.p.opis.indexOf('ul. '+u+' ')===0?' selected':''}>${E(u)}</option>`).join('')}</select>
   <div class="flex-wrap" style="margin-top:10px"><button class="btn sm line" id="ok-gps">📍 Zlokalizuj mnie</button></div>
   <label style="margin-top:10px">Promień</label><div class="flex-wrap" id="ok-r">${[300,500,1000].map(r=>`<button class="btn sm${r===OKS.r?'':' line'}" data-okr="${r}">${r} m</button>`).join('')}</div></div>

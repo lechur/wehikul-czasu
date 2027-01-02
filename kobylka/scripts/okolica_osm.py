@@ -21,14 +21,14 @@ PLIK = Path(__file__).resolve().parent.parent / 'okolica.json'
 BBOX = (52.305, 21.125, 52.380, 21.245)  # południe, zachód, północ, wschód
 SERWERY = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']
 
+# Bez latarni, ławek i stojaków rowerowych: w OSM naniesione tylko miejscami (2.01.2027: 97 z 288 ulic
+# miało „0 latarni” w promieniu 500 m), więc widok zgłaszałby braki, których nie ma.
 # id, nazwa (liczba mnoga, do kart), emoji, filtry Overpass (elementy: node i way/area -> środek)
 KATEGORIE = [
     ('przystanek', 'Przystanki', '🚏', ['["highway"="bus_stop"]', '["railway"~"^(halt|station)$"]']),
     ('plac_zabaw', 'Place zabaw', '🛝', ['["leisure"="playground"]']),
     ('boisko', 'Boiska', '⚽', ['["leisure"="pitch"]']),
     ('park', 'Parki i skwery', '🌳', ['["leisure"="park"]']),
-    ('latarnia', 'Latarnie uliczne', '💡', ['["highway"="street_lamp"]']),
-    ('lawka', 'Ławki', '🪑', ['["amenity"="bench"]']),
     ('przejscie', 'Przejścia dla pieszych', '🚸', ['["highway"="crossing"]["crossing"!="unmarked"]']),
     ('sklep', 'Sklepy spożywcze', '🛒', ['["shop"~"^(supermarket|convenience|greengrocer|bakery|butcher)$"]']),
     ('apteka', 'Apteki', '💊', ['["amenity"="pharmacy"]']),
@@ -36,7 +36,6 @@ KATEGORIE = [
     ('szkola', 'Szkoły', '🏫', ['["amenity"="school"]']),
     ('przedszkole', 'Przedszkola i żłobki', '🧸', ['["amenity"~"^(kindergarten|childcare)$"]']),
     ('paczkomat', 'Paczkomaty', '📦', ['["amenity"="parcel_locker"]']),
-    ('stojak_rowerowy', 'Stojaki rowerowe', '🚲', ['["amenity"="bicycle_parking"]']),
     ('bankomat', 'Bankomaty', '🏧', ['["amenity"="atm"]']),
     ('ladowarka', 'Ładowarki aut elektrycznych', '🔌', ['["amenity"="charging_station"]']),
 ]
@@ -81,10 +80,6 @@ def kategoria_elementu(tags):
         return 'boisko'
     if le == 'park':
         return 'park'
-    if h == 'street_lamp':
-        return 'latarnia'
-    if am == 'bench':
-        return 'lawka'
     if h == 'crossing' and t.get('crossing') != 'unmarked':
         return 'przejscie'
     if sh in ('supermarket', 'convenience', 'greengrocer', 'bakery', 'butcher'):
@@ -99,8 +94,6 @@ def kategoria_elementu(tags):
         return 'przedszkole'
     if am == 'parcel_locker':
         return 'paczkomat'
-    if am == 'bicycle_parking':
-        return 'stojak_rowerowy'
     if am == 'atm':
         return 'bankomat'
     if am == 'charging_station':
