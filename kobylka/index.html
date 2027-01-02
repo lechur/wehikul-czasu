@@ -582,7 +582,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
    <button class="btn gold wide" id="w-inst-btn" style="margin-top:10px">Zainstaluj</button>
    <div class="mut" style="margin-top:10px"><b>Android:</b> w Chrome menu ⋮ → „Zainstaluj aplikację”.<br><b>iPhone:</b> w Safari Udostępnij ⬆ → „Do ekranu początkowego”. Nie widać Udostępnij? Najpierw stuknij trzy kropki obok adresu.</div></div>
   <div class="card" style="text-align:center"><b>Poleć sąsiadom</b><p class="mut">Pokaż ten kod do zeskanowania aparatem albo wyślij link.</p><img src="qr.png" alt="Kod QR do aplikacji" style="width:200px;height:200px"><button class="btn wide" data-polec style="margin-top:10px">Wyślij link do aplikacji</button></div>
-  <h3 id="w-dane">Twoje dane</h3><div class="card mut"><b style="color:var(--ink)">Aplikacja nie wysyła Twoich danych na żaden serwer.</b> Liczymy tylko, ile razy otwierane są aplikacja i jej ekrany oraz ile razy ktoś dzwoni, pisze albo dodaje termin do kalendarza: same liczby na dzień, bez ciasteczek, bez identyfikatorów, licznik nie zapisuje adresu IP. Gdy w przeglądarce włączysz „Nie śledź”, nie liczymy nic. Sprawy, pisma i zdjęcia zostają w pamięci Twojego telefonu. Pismo do Urzędu wysyłasz sam(a): e-mailem, przez ePUAP lub gov.pl albo w kancelarii. Gdy przekazujesz sprawę radnemu, wysyłasz ją ze swojej skrzynki e-mail na służbowy adres radnego podany w BIP. Od tej chwili Twoje dane w tej sprawie przetwarza adresat. Wyczyszczenie danych przeglądarki usuwa sprawy z telefonu.<br><button class="btn sm line" id="del-data" style="margin-top:10px">Usuń moje dane z tego telefonu</button></div>
+  <h3 id="w-dane">Twoje dane</h3><div class="card mut"><b style="color:var(--ink)">Aplikacja nie wysyła Twoich danych na żaden serwer.</b> Liczymy tylko, ile razy otwierane są aplikacja i jej ekrany oraz ile razy ktoś dzwoni, pisze albo dodaje termin do kalendarza. Przy otwarciu liczymy też godzinę, rodzaj urządzenia (Android, iPhone albo komputer) i to, skąd ktoś trafił do aplikacji (np. Facebook, wyszukiwarka, kod QR). To same liczby na dzień, bez ciasteczek i bez identyfikatorów; licznik nie zapisuje adresu IP, nazwy przeglądarki ani adresu strony, z której ktoś przyszedł. Gdy w przeglądarce włączysz „Nie śledź”, nie liczymy nic. Sprawy, pisma i zdjęcia zostają w pamięci Twojego telefonu. Pismo do Urzędu wysyłasz sam(a): e-mailem, przez ePUAP lub gov.pl albo w kancelarii. Gdy przekazujesz sprawę radnemu, wysyłasz ją ze swojej skrzynki e-mail na służbowy adres radnego podany w BIP. Od tej chwili Twoje dane w tej sprawie przetwarza adresat. Wyczyszczenie danych przeglądarki usuwa sprawy z telefonu.<br><button class="btn sm line" id="del-data" style="margin-top:10px">Usuń moje dane z tego telefonu</button></div>
 <div class="card mut">Aplikacja mieszkańców i radnych Kobyłki. Inicjatywa radnej Edyty Zbieć, otwarta dla wszystkich radnych Rady Miasta. To nie jest usługa Urzędu Miasta Kobyłka. Pisma wysyłasz sam(a) albo przekazujesz wybranemu radnemu. Mapy: GUGiK (BDOT10k). Gwiazdy: HYG Database i Stellarium (CC BY-SA). Odpady i wydarzenia: kobylka.pl.</div>
 </section>
 </main>
@@ -648,12 +648,28 @@ function skyTick(){const t=Date.now();const m=moon(t);if($('#v-start').classList
 /* ===== nawigacja ===== */
 let _pop=false;window.addEventListener('popstate',e=>{_pop=true;go((e.state&&e.state.v)||'start');_pop=false;});
 /* Licznik użycia (licznik.php): wysyłamy same nazwy zdarzeń, np. "ekran_odpady". Bez ciasteczek, bez zapisu w telefonie,
-   bez identyfikatorów; licznik nie zapisuje adresu IP. Przy włączonym „Nie śledź” / GPC nic nie liczymy. */
+   bez identyfikatorów; licznik nie zapisuje adresu IP. Przy włączonym „Nie śledź” / GPC nic nie liczymy.
+   Rodzaj telefonu i źródło wejścia ustala telefon i wysyła samą kategorię (np. "zrodlo_facebook"), nigdy adres strony ani nazwę przeglądarki. Godzinę dopisuje serwer. */
 function licz(e){const L=licz.s||(licz.s=(()=>{const s={q:[],off:navigator.doNotTrack==='1'||window.doNotTrack==='1'||navigator.globalPrivacyControl===true||location.protocol!=='https:'};
   s.send=()=>{if(s.off||!s.q.length)return;const b=s.q.splice(0).join(',');try{if(!(navigator.sendBeacon&&navigator.sendBeacon('https://chiawiem.pl/stacja-kobylka/licznik.php',b)))fetch('https://chiawiem.pl/stacja-kobylka/licznik.php',{method:'POST',body:b,mode:'no-cors',keepalive:true}).catch(()=>{});}catch(_){}};
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')s.send();});addEventListener('pagehide',s.send);setInterval(s.send,15000);return s;})());
  if(!L.off&&L.q.length<30)L.q.push(e);}
-licz((matchMedia('(display-mode: standalone)').matches||navigator.standalone)?'start_ikona':'start_przegladarka');
+function liczSystem(){const u=navigator.userAgent;return /iphone|ipad|ipod/i.test(u)||(/macintosh/i.test(u)&&navigator.maxTouchPoints>1)?'iphone':/android/i.test(u)?'android':/windows|macintosh|linux|cros/i.test(u)?'komputer':'inny';}
+/* Źródło wejścia: znacznik ?z=qr / ?z=polec z naszych linków (od razu usuwany z adresu), potem strona, z której ktoś przyszedł. */
+function liczZrodlo(){const p=new URLSearchParams(location.search),z=p.get('z'),fb=p.has('fbclid');
+ if(z!==null){p.delete('z');const q=p.toString();history.replaceState(history.state,'',location.pathname+(q?'?'+q:'')+location.hash);}
+ if(z==='qr')return'qr';if(z==='polec')return'polec';
+ if((performance.getEntriesByType?.('navigation')[0]||{}).type==='reload')return'nieznane';
+ const u=navigator.userAgent,r=document.referrer;let h='';try{h=r?new URL(r).hostname.toLowerCase():'';}catch(_){}
+ const host=d=>h===d||h.endsWith('.'+d);
+ if(/Messenger|Orca-/i.test(u)||host('messenger.com')||h==='com.facebook.orca')return'messenger';
+ if(/Instagram/i.test(u)||host('instagram.com')||h==='com.instagram.android')return'instagram';
+ if(fb||/FBAN|FBAV|FB_IAB/.test(u)||host('facebook.com')||host('fb.com')||h==='com.facebook.katana')return'facebook';
+ if(/(^|\.)(google|bing|duckduckgo|ecosia|yahoo)\.[a-z.]+$/.test(h)&&!/^(mail|docs|drive|calendar)\./.test(h)||h==='com.google.android.googlequicksearchbox')return'wyszukiwarka';
+ if(host('zyciepw.pl'))return'zyciepw';
+ if(!h||r.startsWith(location.origin+location.pathname.replace(/[^/]*$/,'')))return'nieznane';
+ return'inna_strona';}
+{const ik=matchMedia('(display-mode: standalone)').matches||navigator.standalone;licz(ik?'start_ikona':'start_przegladarka');licz('system_'+liczSystem());const z=liczZrodlo();if(!ik)licz('zrodlo_'+z);}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href],button');if(!a)return;const u=a.getAttribute('href')||'';
  if(u.startsWith('mailto:'))licz('akcja_email');else if(u.startsWith('tel:'))licz('akcja_telefon');
  else if(/\.ics($|\?)|^webcal:|calendar\.google\.com|^data:text\/calendar/.test(u))licz('akcja_kalendarz');
@@ -1243,9 +1259,10 @@ Android: otwórz link w Chrome, stuknij trzy kropki ⋮ i wybierz „Zainstaluj 
 iPhone: otwórz link w Safari, stuknij Udostępnij (jeśli go nie widać, najpierw trzy kropki obok adresu), wybierz „Do ekranu początkowego” i „Dodaj”.
 
 Link do aplikacji:`;
-async function polec(){const d={title:'Aplikacja mieszkańca Kobyłki',text:POLEC_TXT,url:APP_URL};
+const POLEC_URL=APP_URL+'?z=polec';   // znacznik dla licznika; aplikacja usuwa go z adresu po otwarciu
+async function polec(){const d={title:'Aplikacja mieszkańca Kobyłki',text:POLEC_TXT,url:POLEC_URL};
  try{if(navigator.share){await navigator.share(d);return;}}catch(e){if(e.name==='AbortError')return;}
- try{await navigator.clipboard.writeText(d.text+'\n'+APP_URL);toast('Link i instrukcja skopiowane. Wklej je na Messengerze, WhatsAppie albo w grupie.');}catch(e){prompt('Skopiuj link:',APP_URL);}}
+ try{await navigator.clipboard.writeText(d.text+'\n'+POLEC_URL);toast('Link i instrukcja skopiowane. Wklej je na Messengerze, WhatsAppie albo w grupie.');}catch(e){prompt('Skopiuj link:',POLEC_URL);}}
 document.addEventListener('click',e=>{if(e.target.closest('[data-polec]'))polec();});
 const inApp=/FBAN|FBAV|FB_IAB|Instagram|Messenger|Line\/|wv\)/i.test(navigator.userAgent),iOS=/iphone|ipad/i.test(navigator.userAgent);
 function instUI(){const t=$('#w-inst-txt'),b=$('#w-inst-btn');
