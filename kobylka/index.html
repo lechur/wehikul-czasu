@@ -580,7 +580,7 @@ html.big .cats{grid-template-columns:repeat(2,1fr)}html.big canvas{max-width:100
   <h3 id="w-app">Aplikacja w Twoim telefonie</h3>
   <div class="card night" id="w-inst"><div class="row"><img src="icon-192.png" alt="" style="width:52px;height:52px;border-radius:12px"><div class="grow"><b>Zainstaluj aplikację</b><div class="mut" id="w-inst-txt">Ikona na ekranie telefonu, działa także bez internetu.</div></div></div>
    <button class="btn gold wide" id="w-inst-btn" style="margin-top:10px">Zainstaluj</button>
-   <div class="mut" style="margin-top:10px"><b>Android:</b> w Chrome menu ⋮ → „Zainstaluj aplikację”.<br><b>iPhone:</b> w Safari Udostępnij ⬆ → „Do ekranu początkowego”.</div></div>
+   <div class="mut" style="margin-top:10px"><b>Android:</b> w Chrome menu ⋮ → „Zainstaluj aplikację”.<br><b>iPhone:</b> w Safari Udostępnij ⬆ → „Do ekranu początkowego”. Nie widać Udostępnij? Najpierw stuknij trzy kropki obok adresu.</div></div>
   <div class="card" style="text-align:center"><b>Poleć sąsiadom</b><p class="mut">Pokaż ten kod do zeskanowania aparatem albo wyślij link.</p><img src="qr.png" alt="Kod QR do aplikacji" style="width:200px;height:200px"><button class="btn wide" data-polec style="margin-top:10px">Wyślij link do aplikacji</button></div>
   <h3 id="w-dane">Twoje dane</h3><div class="card mut"><b style="color:var(--ink)">Aplikacja nie wysyła Twoich danych na żaden serwer.</b> Liczymy tylko, ile razy otwierane są aplikacja i jej ekrany oraz ile razy ktoś dzwoni, pisze albo dodaje termin do kalendarza: same liczby na dzień, bez ciasteczek, bez identyfikatorów, licznik nie zapisuje adresu IP. Gdy w przeglądarce włączysz „Nie śledź”, nie liczymy nic. Sprawy, pisma i zdjęcia zostają w pamięci Twojego telefonu. Pismo do Urzędu wysyłasz sam(a): e-mailem, przez ePUAP lub gov.pl albo w kancelarii. Gdy przekazujesz sprawę radnemu, wysyłasz ją ze swojej skrzynki e-mail na służbowy adres radnego podany w BIP. Od tej chwili Twoje dane w tej sprawie przetwarza adresat. Wyczyszczenie danych przeglądarki usuwa sprawy z telefonu.<br><button class="btn sm line" id="del-data" style="margin-top:10px">Usuń moje dane z tego telefonu</button></div>
 <div class="card mut">Aplikacja mieszkańców i radnych Kobyłki. Inicjatywa radnej Edyty Zbieć, otwarta dla wszystkich radnych Rady Miasta. To nie jest usługa Urzędu Miasta Kobyłka. Pisma wysyłasz sam(a) albo przekazujesz wybranemu radnemu. Mapy: GUGiK (BDOT10k). Gwiazdy: HYG Database i Stellarium (CC BY-SA). Odpady i wydarzenia: kobylka.pl.</div>
@@ -1231,20 +1231,28 @@ $('#install-btn').onclick=async()=>{const t=$('#install-txt'),b=$('#install-btn'
  if(deferred&&!_inApp){deferred.prompt();const c=await deferred.userChoice;deferred=null;inst.style.display='none';if(c&&c.outcome!=='accepted')store('noinstall',1);return;}
  if(b.dataset.krok){inst.style.display='none';store('noinstall',1);return;}
  $('#install-q').textContent='Jak dodać ikonę';b.dataset.krok=1;b.textContent='Rozumiem';$('#install-x').hidden=true;
- t.innerHTML=_inApp?'Otwierasz aplikację w przeglądarce Facebooka. Stuknij menu ⋯ i wybierz „Otwórz w przeglądarce”, a potem dodaj ikonę z menu '+(_iOS?'Safari':'Chrome')+'.':_iOS?'1. Stuknij <b>Udostępnij ⬆</b> na dole ekranu.<br>2. Wybierz <b>„Do ekranu początkowego”</b>.<br>3. Potwierdź <b>Dodaj</b>.':'1. Otwórz menu przeglądarki <b>⋮</b>.<br>2. Wybierz <b>„Dodaj do ekranu głównego”</b> albo „Zainstaluj aplikację”.<br>3. Potwierdź.';};
+ t.innerHTML=_inApp?'Otwierasz aplikację w przeglądarce Facebooka. Stuknij menu ⋯ i wybierz „Otwórz w przeglądarce”, a potem dodaj ikonę z menu '+(_iOS?'Safari':'Chrome')+'.':_iOS?'1. Stuknij <b>Udostępnij ⬆</b>. Jeśli go nie widać, najpierw trzy kropki obok adresu.<br>2. Wybierz <b>„Do ekranu początkowego”</b>.<br>3. Potwierdź <b>Dodaj</b>.':'1. Otwórz menu przeglądarki <b>⋮</b>.<br>2. Wybierz <b>„Dodaj do ekranu głównego”</b> albo „Zainstaluj aplikację”.<br>3. Potwierdź.';};
 $('#install-x').onclick=()=>{inst.style.display='none';store('noinstall',1);};
 
 const APP_URL='https://chiawiem.pl/stacja-kobylka/';
-async function polec(){const d={title:'Aplikacja mieszkańca Kobyłki',text:'Kiedy wywóz śmieci, wydarzenia, sprawy do Urzędu i niebo nad Kobyłką. Bezpłatna aplikacja w telefonie:',url:APP_URL};
+// Link idzie osobno w polu url i komunikatory doklejają go na końcu, dlatego tekst kończy się słowami „Link do aplikacji:”.
+const POLEC_TXT=`Stacja Kobyłka: kiedy wywóz śmieci, wydarzenia, sprawy do Urzędu i niebo nad Kobyłką. Bezpłatna aplikacja w telefonie.
+
+Jak zainstalować:
+Android: otwórz link w Chrome, stuknij trzy kropki ⋮ i wybierz „Zainstaluj aplikację” albo „Dodaj do ekranu głównego”.
+iPhone: otwórz link w Safari, stuknij Udostępnij (jeśli go nie widać, najpierw trzy kropki obok adresu), wybierz „Do ekranu początkowego” i „Dodaj”.
+
+Link do aplikacji:`;
+async function polec(){const d={title:'Aplikacja mieszkańca Kobyłki',text:POLEC_TXT,url:APP_URL};
  try{if(navigator.share){await navigator.share(d);return;}}catch(e){if(e.name==='AbortError')return;}
- try{await navigator.clipboard.writeText(d.text+' '+APP_URL);toast('Link skopiowany. Wklej go na Messengerze, WhatsAppie albo w grupie.');}catch(e){prompt('Skopiuj link:',APP_URL);}}
+ try{await navigator.clipboard.writeText(d.text+'\n'+APP_URL);toast('Link i instrukcja skopiowane. Wklej je na Messengerze, WhatsAppie albo w grupie.');}catch(e){prompt('Skopiuj link:',APP_URL);}}
 document.addEventListener('click',e=>{if(e.target.closest('[data-polec]'))polec();});
 const inApp=/FBAN|FBAV|FB_IAB|Instagram|Messenger|Line\/|wv\)/i.test(navigator.userAgent),iOS=/iphone|ipad/i.test(navigator.userAgent);
 function instUI(){const t=$('#w-inst-txt'),b=$('#w-inst-btn');
  if(standalone){t.textContent='Aplikacja jest już zainstalowana na tym telefonie.';b.hidden=true;return;}
  if(inApp){t.textContent='Otwierasz aplikację w przeglądarce Facebooka. Żeby ją zainstalować, otwórz link w '+(iOS?'Safari':'Chrome')+': menu ⋯ → „Otwórz w przeglądarce”.';b.textContent='Skopiuj link';b.hidden=false;b.onclick=async()=>{try{await navigator.clipboard.writeText(APP_URL);toast('Link skopiowany. Wklej go w '+(iOS?'Safari':'Chrome')+'.');}catch(e){prompt('Skopiuj link:',APP_URL);}};return;}
  if(deferred){b.hidden=false;b.textContent='Zainstaluj';b.onclick=async()=>{deferred.prompt();await deferred.userChoice;deferred=null;instUI();};return;}
- b.hidden=true;t.textContent=iOS?'W Safari stuknij Udostępnij ⬆ i wybierz „Do ekranu początkowego”.':'W Chrome otwórz menu ⋮ i wybierz „Zainstaluj aplikację” (albo „Dodaj do ekranu głównego”).';}
+ b.hidden=true;t.textContent=iOS?'W Safari stuknij Udostępnij ⬆ (jeśli go nie widać, najpierw trzy kropki obok adresu) i wybierz „Do ekranu początkowego”.':'W Chrome otwórz menu ⋮ i wybierz „Zainstaluj aplikację” (albo „Dodaj do ekranu głównego”).';}
 window.addEventListener('beforeinstallprompt',()=>setTimeout(instUI,0));window.addEventListener('appinstalled',()=>{licz('instalacja');inst.style.display='none';toast('Gotowe! Aplikacja jest na ekranie telefonu.');});
 
 instUI();
