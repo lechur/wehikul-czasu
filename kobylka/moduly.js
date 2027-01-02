@@ -711,6 +711,77 @@ function umowyInit(){
   const em=(MK.DANE&&MK.DANE.urzad&&MK.DANE.urzad.email)||'urzad@kobylka.pl';location.href='mailto:'+em+'?subject='+encodeURIComponent(x.temat)+'&body='+encodeURIComponent(MK.mailBody?MK.mailBody(x.tresc):x.tresc);});
 }
 
-window.modGo=function(v){if(v==='mapazgl')zgInit(true);else if(v==='kom')komInit();else if(v==='budzet')budzetInit();else if(v==='wniosekb')wniosekbInit();else if(v==='bo')boInit();else if(v==='budowa')budowaInit();else if(v==='umowy')umowyInit();};
-const h0=(location.hash||'').slice(1);if(['kom','budzet','wniosekb','bo','mapazgl','budowa','umowy'].indexOf(h0)>=0)setTimeout(()=>{if(Q('#v-'+h0+'.on'))window.modGo(h0);},600);
+/* =====================================================================
+   MOJA OKOLICA W LICZBACH (okolica.json: punkty z OpenStreetMap, liczone w telefonie)
+   Położenie (GPS albo środek wybranej ulicy) nie jest nigdzie wysyłane.
+   ===================================================================== */
+let OK=null,OKE=null,OKU=null;const OKC={},OKS={r:+(LS('ok_r')||500),p:null};
+const okOdl=m=>m<1000?(Math.max(10,Math.round(m/10)*10))+' m':(m/1000).toLocaleString('pl-PL',{maximumFractionDigits:1})+' km';
+async function okDane(){
+ if(OK===null)OK=await load('okolica');
+ if(!OK||!Array.isArray(OK.kat)||!OK.kat.length)return false;
+ if(!OKE)OKE=OK.kat.map(k=>({id:k.id,n:k.n,ik:k.ik,p:k.pts.map(q=>{const e=EN(q[0],q[1]);return[e[0],e[1],q[2]||''];})}));
+ return true;}
+async function okUlice(){
+ if(OKU)return OKU;OKU={};const G=await load('ulice_geo');if(!G||!G.ulice||!G.origin10m)return OKU;const o=G.origin10m;
+ for(const nazwa of Object.keys(G.ulice)){const pts=G.ulice[nazwa];if(!pts||!pts.length)continue;
+  let mx=0,my=0;pts.forEach(q=>{mx+=q[0];my+=q[1];});mx/=pts.length;my/=pts.length;
+  let b=pts[0],bd=Infinity;pts.forEach(q=>{const d=(q[0]-mx)*(q[0]-mx)+(q[1]-my)*(q[1]-my);if(d<bd){bd=d;b=q;}});
+  OKU[nazwa]=[(b[0]+.5+o[0])*10,(b[1]+.5+o[1])*10];}
+ return OKU;}
+function okLicz(k,P,r){let n=0,bd=Infinity,bn='';const r2=r*r;
+ for(const q of k.p){const dx=q[0]-P[0],dy=q[1]-P[1],d=dx*dx+dy*dy;if(d<=r2)n++;if(d<bd){bd=d;bn=q[2];}}
+ return{n,d:Math.sqrt(bd),nazwa:bn};}
+function okMediany(r){ /* mediana liczby punktów w promieniu r dla środków wszystkich ulic miasta */
+ if(OKC[r])return OKC[r];const S=Object.values(OKU||{}),M={};
+ OKE.forEach(k=>{const r2=r*r,a=S.map(P=>{let n=0;for(const q of k.p){const dx=q[0]-P[0],dy=q[1]-P[1];if(dx*dx+dy*dy<=r2)n++;}return n;}).sort((x,y)=>x-y);
+  M[k.id]=a.length?a[Math.floor(a.length/2)]:null;});
+ return OKC[r]=M;}
+function okTekstRadni(opis,luki){
+ return 'Szanowni Państwo Radni,\n\nkorzystam z aplikacji „Stacja Kobyłka” (widok „Moja okolica w liczbach”). W promieniu '+OKS.r+' m od miejsca: '+opis+' nie widać: '+luki.map(x=>x.n.toLowerCase()).join(', ')+'. Typowa ulica w Kobyłce ma w tym promieniu co najmniej jeden taki punkt.\n\nDane pochodzą z OpenStreetMap i mogą być niepełne, dlatego proszę o sprawdzenie stanu faktycznego oraz o informację, czy w planach miasta są takie obiekty w mojej okolicy.\n\nMoje uwagi: (do uzupełnienia)';}
+function okRender(){
+ const box=Q('#ok-wynik');if(!box)return;
+ if(!OKS.p){box.innerHTML='<div class="card mut">Wybierz ulicę albo stuknij „Zlokalizuj mnie”, a policzę, co masz w pobliżu.</div>';return;}
+ const P=[OKS.p.E,OKS.p.N],M=okMediany(OKS.r),b=OK.bbox;
+ const poza=b&&OKS.p.lat!=null&&(OKS.p.lat<b[0]||OKS.p.lat>b[2]||OKS.p.lon<b[1]||OKS.p.lon>b[3]);
+ const W=OKE.map(k=>Object.assign({k},okLicz(k,P,OKS.r)));
+ const luki=W.filter(w=>w.n===0&&M[w.k.id]>=1).map(w=>w.k);
+ box.innerHTML=(poza?'<div class="card" style="background:var(--warnbg)">Jesteś poza Kobyłką i jej najbliższym otoczeniem, więc wyniki mogą być niepełne.</div>':'')+
+ `<div class="mut" style="margin:4px 0 8px">Promień ${OKS.r} m od: <b style="color:var(--ink)">${E(OKS.p.opis)}</b></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${W.map(w=>{const m=M[w.k.id],typ=m==null?'':(w.n>m?'powyżej typowego':w.n<m?'poniżej typowego':'typowo');
+  const l2=w.n>0?`najbliższy: ${okOdl(w.d)}${w.nazwa?' · '+E(w.nazwa):''}`:`brak w promieniu · najbliższy: ${okOdl(w.d)}${w.nazwa?' · '+E(w.nazwa):''}`;
+  return `<div class="card" style="margin:0"><div class="row"><b style="font-size:22px">${w.k.ik}</b><div class="grow"><b style="font-size:24px">${w.n}</b></div></div><div style="font-weight:600;margin-top:2px">${E(w.k.n)}</div><div class="mut" style="font-size:13px">${l2}</div>${m==null?'':`<div class="mut" style="font-size:13px">typowa ulica w mieście: ${m} (${typ})</div>`}</div>`;}).join('')}</div>
+ ${luki.length?`<div class="card" style="margin-top:10px"><b>Czego brakuje w pobliżu</b><div class="mut" style="margin:6px 0 10px">${luki.map(k=>k.ik+' '+E(k.n.toLowerCase())).join(', ')}. Typowa ulica w Kobyłce ma w promieniu ${OKS.r} m co najmniej jeden taki punkt.</div><button class="btn sm gold" id="ok-radni">Zapytaj radnego o te braki</button></div>`:'<div class="card mut" style="margin-top:10px">W tym promieniu nie brakuje żadnej z mierzonych rzeczy, którą miałaby typowa ulica w mieście.</div>'}`;
+ const br=Q('#ok-radni');if(br)br.onclick=()=>doRadnych('Braki w mojej okolicy: '+luki.map(k=>k.n.toLowerCase()).join(', '),okTekstRadni(OKS.p.opis,luki));
+}
+function okGps(){
+ if(!navigator.geolocation){say('Telefon nie udostępnia lokalizacji.');return;}
+ const b=Q('#ok-gps');b.disabled=true;b.textContent='Szukam…';const wroc=()=>{b.disabled=false;b.textContent='📍 Zlokalizuj mnie';};
+ navigator.geolocation.getCurrentPosition(p=>{wroc();const e=EN(p.coords.latitude,p.coords.longitude);OKS.p={E:e[0],N:e[1],lat:p.coords.latitude,lon:p.coords.longitude,opis:'Twoje położenie'};const s=Q('#ok-ul');if(s)s.value='';okRender();},
+  ()=>{wroc();say('Nie udało się ustalić położenia. Wybierz ulicę z listy.');},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});}
+async function okolicaInit(){
+ const box=Q('#v-okolica');if(box.dataset.ok)return;
+ box.innerHTML='<h2>Moja okolica w liczbach</h2><p class="mut">Wczytuję…</p>';
+ const ok=await okDane();
+ if(!ok){box.innerHTML='<h2>Moja okolica w liczbach</h2><div class="card mut">Dane tego widoku nie są jeszcze dostępne. Spróbuj później.</div>';return;}
+ await okUlice();box.dataset.ok=1;
+ const U=Object.keys(OKU).sort((a,b)=>a.localeCompare(b,'pl')),mojaU=LS('ulica');
+ if(typeof mojaU==='string'&&OKU[mojaU])OKS.p={E:OKU[mojaU][0],N:OKU[mojaU][1],opis:'ul. '+mojaU+' (środek ulicy)'};
+ box.innerHTML=`<h2>Moja okolica w liczbach</h2>
+ <p class="mut">Ile przystanków, placów zabaw, latarni, ławek, sklepów i aptek masz w pobliżu domu, i jak wypada to na tle typowej ulicy w Kobyłce. Tam, gdzie czegoś brakuje, od razu zapytasz radnego.</p>
+ <div class="card"><label for="ok-ul">Twoja ulica</label><select id="ok-ul"><option value="">– wybierz ulicę –</option>${U.map(u=>`<option value="${E(u)}"${OKS.p&&OKS.p.opis.indexOf('ul. '+u+' ')===0?' selected':''}>${E(u)}</option>`).join('')}</select>
+  <div class="flex-wrap" style="margin-top:10px"><button class="btn sm line" id="ok-gps">📍 Zlokalizuj mnie</button></div>
+  <label style="margin-top:10px">Promień</label><div class="flex-wrap" id="ok-r">${[300,500,1000].map(r=>`<button class="btn sm${r===OKS.r?'':' line'}" data-okr="${r}">${r} m</button>`).join('')}</div></div>
+ <div id="ok-wynik"></div>
+ <div class="card mut"><b style="color:var(--ink)">Skąd te liczby</b><br>Dane: © autorzy <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (licencja ODbL), stan na ${E(OK.stan||'?')}. To mapa tworzona przez ochotników: brak punktu może oznaczać, że nikt go jeszcze nie naniósł, a nie że go nie ma. Jeśli coś jest, a nie widać, <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">dopisz to na openstreetmap.org</a>. „Typowa ulica” to mediana wyników dla środków wszystkich ulic Kobyłki. Twoje położenie jest liczone tylko w telefonie i nigdzie nie jest wysyłane.</div>`;
+ Q('#ok-ul').onchange=e=>{const u=e.target.value;OKS.p=u&&OKU[u]?{E:OKU[u][0],N:OKU[u][1],opis:'ul. '+u+' (środek ulicy)'}:null;okRender();};
+ Q('#ok-gps').onclick=okGps;
+ Q('#ok-r').onclick=e=>{const b=e.target.closest('button[data-okr]');if(!b)return;OKS.r=+b.dataset.okr;LS('ok_r',OKS.r);QA('#ok-r button').forEach(x=>x.classList.toggle('line',x!==b));okRender();};
+ okRender();
+}
+/* Wpis w menu pokazujemy dopiero, gdy plik z danymi istnieje. */
+load('okolica').then(d=>{if(d&&Array.isArray(d.kat)&&d.kat.length){const b=Q('[data-go="okolica"]');if(b)b.style.display='';}});
+
+window.modGo=function(v){if(v==='mapazgl')zgInit(true);else if(v==='kom')komInit();else if(v==='budzet')budzetInit();else if(v==='wniosekb')wniosekbInit();else if(v==='bo')boInit();else if(v==='budowa')budowaInit();else if(v==='umowy')umowyInit();else if(v==='okolica')okolicaInit();};
+const h0=(location.hash||'').slice(1);if(['kom','budzet','wniosekb','bo','mapazgl','budowa','umowy','okolica'].indexOf(h0)>=0)setTimeout(()=>{if(Q('#v-'+h0+'.on'))window.modGo(h0);},600);
 })();

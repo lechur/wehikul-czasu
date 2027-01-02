@@ -1,0 +1,44 @@
+name: Okolica (OpenStreetMap)
+
+# Co tydzień pobiera z OpenStreetMap punkty do widoku „Moja okolica w liczbach”
+# (przystanki, place zabaw, latarnie, ławki, przejścia, sklepy, apteki itd.) i zapisuje kobylka/okolica.json.
+# Błąd skryptu (np. za mało punktów) = nic nie zapisane + mail z GitHuba.
+# Kopię na chiawiem.pl robi cotygodniowa kontrola aplikacji.
+
+on:
+  schedule:
+    - cron: '47 4 * * 1'   # poniedziałki, 4:47 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: okolica
+  cancel-in-progress: false
+
+jobs:
+  aktualizuj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Pobierz punkty z OpenStreetMap
+        run: python3 kobylka/scripts/okolica_osm.py
+
+      - name: Zapisz zmiany
+        run: |
+          if [ -z "$(git status --porcelain kobylka/okolica.json)" ]; then
+            echo "Bez zmian."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kobylka/okolica.json
+          git commit -m "Okolica: automatyczna aktualizacja danych OSM $(date +%F)"
+          git push

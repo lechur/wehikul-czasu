@@ -50,3 +50,9 @@ Od 15.11.2026 aplikacja jest udostępniana pod adresem chiawiem.pl/stacja-kobylk
 - Raport: https://chiawiem.pl/stacja-kobylka/licznik.php?raport (sumy 7 i 30 dni, dzień po dniu). „Otwarcia” to uruchomienia aplikacji, nie liczba osób; „z ikony” = uruchomienia zainstalowanej aplikacji.
 - Czytelny widok raportu z wykresami: https://chiawiem.pl/stacja-kobylka/raport.html (`raport.html`, noindex, bez linku w aplikacji; sam niczego nie liczy). Liczby bierze z `licznik.php?raport`. Nowy ekran lub kategorię dopisz też do nazw w stałej `N`. iPhone nie wysyła zdarzenia `instalacja`, więc ta liczba dotyczy tylko Androida i komputerów.
 - Test: `php scripts/test_licznik.php`.
+
+## Moja okolica w liczbach (okolica.json)
+- Widok `#okolica` liczy w telefonie, ile przystanków, placów zabaw, latarni, ławek, przejść, sklepów, aptek, szkół itd. jest w promieniu 300/500/1000 m od wybranej ulicy (środek ulicy z `ulice_geo.json`) albo od położenia GPS (nigdzie niewysyłanego), i porównuje to z medianą dla środków wszystkich ulic Kobyłki. Przy brakach przycisk „Zapytaj radnego”.
+- Dane: `okolica.json` z OpenStreetMap (ODbL, © autorzy OpenStreetMap), generuje je `scripts/okolica_osm.py` (Overpass API). Co poniedziałek robi to workflow `.github/workflows/okolica.yml` i zapisuje plik na `main`; można też uruchomić ręcznie (Actions → „Okolica (OpenStreetMap)” → Run workflow). Skrypt nie zapisuje nic, gdy odpowiedź jest podejrzanie mała.
+- Wpis „Moja okolica w liczbach” w menu pokazuje się dopiero, gdy `okolica.json` istnieje. Plik nie jest w `CORE` w `sw.js` (service worker i tak buforuje go przy pierwszym użyciu).
+- W cotygodniowej kontroli: skopiuj `okolica.json` razem z resztą plików do `chiawiem/stacja-kobylka/`.

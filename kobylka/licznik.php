@@ -21,7 +21,7 @@ date_default_timezone_set('Europe/Warsaw');
 
 const EKRANY = ['start', 'odpady', 'kal', 'firmy', 'odkryj', 'zglos', 'sprawy', 'dziki', 'mapazgl', 'kom',
     'budzet', 'wniosekb', 'bo', 'budowa', 'umowy', 'miasto', 'menu', 'urzad', 'rada', 'radny', 'srodowisko',
-    'lokalnie', 'wiecej'];
+    'lokalnie', 'wiecej', 'okolica'];
 const INNE = ['start_ikona', 'start_przegladarka', 'instalacja', 'akcja_email', 'akcja_telefon', 'akcja_kalendarz',
     'akcja_udostepnij', 'akcja_polec'];
 const SYSTEMY = ['android', 'iphone', 'komputer', 'inny'];   // iphone = także iPad
