@@ -43,28 +43,34 @@ KATEGORIE = [
 Z_NAZWA = {'plac_zabaw', 'park', 'szkola', 'przedszkole', 'apteka', 'przychodnia', 'sklep', 'boisko'}
 
 
-def zapytanie():
+def zapytanie(filtry):
     b = ','.join(str(x) for x in BBOX)
-    czesci = []
+    czesci = ''.join(f'nwr{f}({b});' for f in filtry)
+    return '[out:json][timeout:90];(' + czesci + ');out center tags qt;'
+
+
+def pobierz_wszystko():
+    # osobne, lekkie zapytanie na kategorię (jedno duże kończyło się 504)
+    elementy = []
     for _, _, _, filtry in KATEGORIE:
-        for f in filtry:
-            czesci.append(f'nwr{f}({b});')
-    return '[out:json][timeout:180];(' + ''.join(czesci) + ');out center tags qt;'
+        elementy += pobierz(filtry).get('elements', [])
+        time.sleep(3)
+    return {'elements': elementy}
 
 
-def pobierz():
-    dane = urllib.parse.urlencode({'data': zapytanie()}).encode()
+def pobierz(filtry):
+    dane = urllib.parse.urlencode({'data': zapytanie(filtry)}).encode()
     ostatni = None
     for url in SERWERY:
         for proba in range(2):
             try:
                 req = urllib.request.Request(url, data=dane, headers={
                     'User-Agent': 'okolica-osm/1.0'})
-                with urllib.request.urlopen(req, timeout=240) as r:
+                with urllib.request.urlopen(req, timeout=120) as r:
                     return json.load(r)
             except Exception as e:  # noqa: BLE001
                 ostatni = e
-                time.sleep(20)
+                time.sleep(10)
     raise SystemExit(f'Overpass nie odpowiedział: {ostatni}')
 
 
@@ -125,7 +131,7 @@ def zbuduj(odp):
 
 
 def main():
-    odp = pobierz()
+    odp = pobierz_wszystko()
     punkty = zbuduj(odp)
     razem = sum(len(v) for v in punkty.values())
     if razem < 300:
